@@ -9,7 +9,7 @@
       <url>https://nyobemichel.me/images/papermod-cover.png</url>
       <link>https://nyobemichel.me/images/papermod-cover.png</link>
     </image>
-    <generator>Hugo -- 0.165.0</generator>
+    <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
     <lastBuildDate>Wed, 02 Sep 2026 00:00:00 +0000</lastBuildDate>
@@ -552,6 +552,13 @@ kerbrute&lt;/p&gt;
     </item>
     <item>
       <title></title>
+      <link>https://nyobemichel.me/posts/articles/php2shell/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/articles/php2shell/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title></title>
       <link>https://nyobemichel.me/posts/azure/implement-multifactor-authentication-mfa/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nyobemichel.me/posts/azure/implement-multifactor-authentication-mfa/</guid>
@@ -559,31 +566,17 @@ kerbrute&lt;/p&gt;
     </item>
     <item>
       <title></title>
+      <link>https://nyobemichel.me/posts/azure/mfa-evasion/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/mfa-evasion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title></title>
       <link>https://nyobemichel.me/posts/black-friday/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nyobemichel.me/posts/black-friday/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;Dorothy followed her through many of the beautiful rooms in her castle.&lt;/p&gt;
-&lt;p&gt;The Witch bade her clean the pots and kettles and sweep the floor and keep the fire fed with wood.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href=&#34;https://cyberwarfare.live/&#34;&gt;https://cyberwarfare.live/&lt;/a&gt;
-&lt;a href=&#34;https://pwnedlabs.io/dashboard&#34;&gt;https://pwnedlabs.io/dashboard&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;font color=&#34;red&#34;&gt;This text is red!&lt;/font&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;#x26a0;&amp;#xfe0f; &lt;strong&gt;Warning:&lt;/strong&gt; Do not push the big red button.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;#x1f4dd; &lt;strong&gt;Note:&lt;/strong&gt; Sunrises are beautiful.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&amp;#x1f4a1; &lt;strong&gt;Tip:&lt;/strong&gt; Remember to appreciate the little things in life.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;⚠️ &lt;strong&gt;Attention&lt;/strong&gt; : Ceci est important&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;[!NOTE]
-Ceci est une remarque&lt;/p&gt;</description>
+      <description>&lt;p&gt;Hey, voici un site dédié au Black Friday et au Cyber Monday 2026. Je ne maîtrise pas tout, mais je me suis dit que ça pourrait vous intéresser&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
@@ -798,6 +791,14 @@ Ceci est une remarque&lt;/p&gt;</description>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nyobemichel.me/posts/certifications/sc-200/</guid>
       <description></description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://nyobemichel.me/posts/certifications/sc-300/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/sc-300/</guid>
+      <description>&lt;h1 id=&#34;microsoft-certifié--administrateur-didentité-et-daccès-associé&#34;&gt;Microsoft Certifié : Administrateur d&amp;rsquo;Identité et d&amp;rsquo;Accès Associé&lt;/h1&gt;
+&lt;p&gt;Expliquez les fonctionnalités de Microsoft Entra ID pour moderniser des solutions d’identité, implémenter des solutions hybrides et une gouvernance des identités.&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
@@ -1075,7 +1076,8 @@ nom : DC01&lt;/p&gt;
 	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Note mapping VMnet réel&lt;/strong&gt; : VMnet12→OPT5 (Red Team), VMnet13→OPT3 (SOC), VMnet14→OPT4 (DevOps)&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Note mapping VMnet réel&lt;/strong&gt; : VMnet12→OPT5 (Red Team), VMnet13→OPT3 (SOC), VMnet14→OPT4 (DevOps)&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title></title>
@@ -1420,6 +1422,13 @@ Nmap done: 1 IP address (1 host up) scanned in 195.90 seconds
     </item>
     <item>
       <title></title>
+      <link>https://nyobemichel.me/posts/outils/zap-fuzzer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/zap-fuzzer/</guid>
+      <description>&lt;p&gt;Le Fuzzer de ZAP s&amp;rsquo;appelle (ZAP Fuzzer). Il peut être très puissant pour le fuzzing de divers points de terminaison web, bien qu&amp;rsquo;il lui manque certaines des fonctionnalités fournies par Burp Intruder.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
       <link>https://nyobemichel.me/posts/penetrationtesting/attacking-common-applications/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nyobemichel.me/posts/penetrationtesting/attacking-common-applications/</guid>
@@ -1436,6 +1445,13 @@ est un scanner et un outil d&amp;rsquo;énumération automatisé pour WordPress.
 &lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;sudo wpscan --password-attack xmlrpc -t 20 -U john -P /usr/share/wordlists/rockyou.txt --url http://blog.inlanefreight.local
 &lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;splunk&#34;&gt;Splunk&lt;/h3&gt;
 &lt;p&gt;&lt;a href=&#34;https://github.com/0xjpuff/reverse_shell_splunk&#34;&gt;https://github.com/0xjpuff/reverse_shell_splunk&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/attaques-par-t%C3%A9l%C3%A9chargement-de-fichiers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/attaques-par-t%C3%A9l%C3%A9chargement-de-fichiers/</guid>
+      <description>&lt;h2 id=&#34;validation-côté-client&#34;&gt;Validation côté client&lt;/h2&gt;</description>
     </item>
     <item>
       <title></title>
@@ -1464,6 +1480,16 @@ est un scanner et un outil d&amp;rsquo;énumération automatisé pour WordPress.
 &lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;	sudo crackmapexec smb 172.16.5.5 -u forend -p Klmcargo2 --shares
 &lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;smbmap&#34;&gt;SMBMap&lt;/h2&gt;
 &lt;p&gt;SMBMap est excellent pour énumérer les partages SMB depuis un hôte d&amp;rsquo;attaque Linux. Il peut être utilisé pour obtenir une liste des partages, des permissions et du contenu des partages si accessible.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ge-windows/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ge-windows/</guid>
+      <description>&lt;h2 id=&#34;conscience-situationnelle&#34;&gt;Conscience situationnelle&lt;/h2&gt;
+&lt;p&gt;Dans n&amp;rsquo;importe quelle situation, que ce soit dans notre vie de tous les jours ou au cours d&amp;rsquo;un projet tel qu&amp;rsquo;un test d&amp;rsquo;intrusion réseau, il est toujours important de nous orienter dans l&amp;rsquo;espace et le temps.&lt;/p&gt;
+&lt;h3 id=&#34;informations-sur-le-réseau&#34;&gt;Informations sur le réseau&lt;/h3&gt;
+&lt;p&gt;La collecte d&amp;rsquo;informations sur le réseau est une partie cruciale de notre énumération. Nous pourrions découvrir que l&amp;rsquo;hôte est à double interface réseau (dual-homed) et que sa compromission pourrait nous permettre de nous déplacer latéralement vers une autre partie du réseau à laquelle nous ne pouvions pas accéder auparavant. Le terme « dual-homed » signifie que l&amp;rsquo;hôte ou le serveur appartient à deux ou plusieurs réseaux différents et, dans la plupart des cas, dispose de plusieurs interfaces réseau virtuelles ou physiques.&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
@@ -1497,6 +1523,22 @@ est un scanner et un outil d&amp;rsquo;énumération automatisé pour WordPress.
     </item>
     <item>
       <title></title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/pass-the-ticket-from-linux/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/pass-the-ticket-from-linux/</guid>
+      <description>&lt;h3 id=&#34;kerberos-sous-linux&#34;&gt;Kerberos sous Linux&lt;/h3&gt;
+&lt;p&gt;Windows et Linux utilisent le même processus pour demander un Ticket d&amp;rsquo;Octroi de Ticket (TGT) et un Ticket de Service (TGS).&lt;/p&gt;
+&lt;p&gt;realm - Vérifier si la machine Linux est jointe au domaine&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;realm list
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Trouver des fichiers KeyTab&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;find / -name *keytab* -ls 2&amp;gt;/dev/null
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;pass-the-certificate&#34;&gt;Pass the Certificate&lt;/h3&gt;
+&lt;p&gt;Fait référence à la technique consistant à utiliser des certificats X.509 pour obtenir des Tickets d&amp;rsquo;Octroi de Ticket (TGT)&lt;/p&gt;
+&lt;h4 id=&#34;attaque-par-relais-ntlm-sur-ad-cs-esc8&#34;&gt;Attaque par relais NTLM sur AD CS (ESC8)&lt;/h4&gt;
+&lt;p&gt;est une attaque par relais NTLM (NTLM relay attack) ciblant un point de terminaison HTTP d&amp;rsquo;AD CS. AD CS prend en charge plusieurs méthodes d&amp;rsquo;inscription, y compris l&amp;rsquo;inscription web (web enrollment), qui s&amp;rsquo;effectue par défaut via HTTP. Une autorité de certification (certificate authority) configurée pour autoriser l&amp;rsquo;inscription web héberge généralement l&amp;rsquo;application suivante à l&amp;rsquo;adresse /CertSrv :&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
       <link>https://nyobemichel.me/posts/penetrationtesting/pivotement-tunnelage-et-redirection-de-ports/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nyobemichel.me/posts/penetrationtesting/pivotement-tunnelage-et-redirection-de-ports/</guid>
@@ -1513,6 +1555,20 @@ est un scanner et un outil d&amp;rsquo;énumération automatisé pour WordPress.
     </item>
     <item>
       <title></title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/pivoting-comme-un-pro/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/pivoting-comme-un-pro/</guid>
+      <description>&lt;h1 id=&#34;quest-ce-que-le-pivotement-&#34;&gt;Qu&amp;rsquo;est-ce que le pivotement ?&lt;/h1&gt;
+&lt;p&gt;Le pivotement est une technique qui consiste à utiliser une machine compromise au sein d&amp;rsquo;un réseau cible comme point de départ pour progresser plus profondément dans cet environnement.&lt;/p&gt;
+&lt;h1 id=&#34;énumération&#34;&gt;Énumération&lt;/h1&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;arp -a : Lister le cache ARP (qui est connu de l&amp;#39;hôte compromis)
+ip a / ifconfig : Obtenir les adresses IP internes.
+netstat -an : Vérifier les services d&amp;#39;écoute internes.
+nmap -sT -sV &amp;lt;sous-réseau&amp;gt; : Analyse depuis l&amp;#39;intérieur.
+&lt;/code&gt;&lt;/pre&gt;</description>
+    </item>
+    <item>
+      <title></title>
       <link>https://nyobemichel.me/posts/penetrationtesting/redaction-du-rapport/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nyobemichel.me/posts/penetrationtesting/redaction-du-rapport/</guid>
@@ -1524,13 +1580,6 @@ Un scan externe est réalisé du point de vue d&amp;rsquo;un utilisateur anonyme
     </item>
     <item>
       <title></title>
-      <link>https://nyobemichel.me/posts/penetrationtesting/sans-titre/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/posts/penetrationtesting/sans-titre/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
       <link>https://nyobemichel.me/posts/redteam/infrastructure-c2/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://nyobemichel.me/posts/redteam/infrastructure-c2/</guid>
@@ -1539,7 +1588,7 @@ Un scan externe est réalisé du point de vue d&amp;rsquo;un utilisateur anonyme
 Votre nom              : Service Admin
 Your server&amp;rsquo;s name     : mgmt-core-01
 Nom d&amp;rsquo;utilisateur      : svcmgmt
-Mot de passe           : (voir ci-dessous)&lt;/p&gt;
+Mot de passe           : looooooodddd&lt;/p&gt;
 &lt;p&gt;Votre nom              : Service Proxy
 Your server&amp;rsquo;s name     : proxy-eu-01
 Nom d&amp;rsquo;utilisateur      : svcproxy
@@ -1562,6 +1611,35 @@ Mot de passe           : (différent du teamserver)&lt;/p&gt;
 &lt;/ol&gt;
 &lt;h3 id=&#34;installation-et-configuration-dadaptixc2&#34;&gt;Installation et configuration d&amp;rsquo;AdaptixC2&lt;/h3&gt;
 &lt;p&gt;Installez et configurez le framework AdaptixC2 sur Kali Linux, y compris l&amp;rsquo;agent avancé Kharon, la collection Extension-Kit BOF, et préparez l&amp;rsquo;infrastructure C2 pour les opérations d&amp;rsquo;équipe rouge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://nyobemichel.me/posts/redteam/introduction-au-red-teaming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/redteam/introduction-au-red-teaming/</guid>
+      <description>&lt;p&gt;Le Red Teaming est le processus d&amp;rsquo;utilisation de tactiques, de techniques et de procédures (TTP) pour imiter une menace réelle, dans le but de mesurer l&amp;rsquo;efficacité des personnes, des processus et des technologies utilisés pour défendre un environnement.&lt;/p&gt;
+&lt;h2 id=&#34;tactiques-techniques-et-procédures&#34;&gt;Tactiques, techniques et procédures&lt;/h2&gt;
+&lt;h2 id=&#34;cycle-de-vie-dune-attaque&#34;&gt;Cycle de vie d&amp;rsquo;une attaque&lt;/h2&gt;
+&lt;p&gt;Reconnaissance – repérer une cible et identifier les vecteurs d&amp;rsquo;attaque potentiels.
+Armement – ​​développer une charge utile malveillante.
+Livraison – développer un moyen de livrer la charge utile.
+Exploitation - l&amp;rsquo;attaque initiale consistant à livrer la charge utile armée.
+Installation - installation d&amp;rsquo;un logiciel malveillant persistant sur la cible.
+Commandement et contrôle – établir un moyen de contrôler les cibles compromises.
+Actions sur les objectifs - atteindre l&amp;rsquo;objectif opérationnel (dégradation, vol de données, etc.).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://nyobemichel.me/posts/redteam/logiciels-malveillants/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://nyobemichel.me/posts/redteam/logiciels-malveillants/</guid>
+      <description>&lt;h1 id=&#34;structure-de-fichier-pe&#34;&gt;structure de fichier PE&lt;/h1&gt;
+&lt;h3 id=&#34;dos-header&#34;&gt;DOS header&lt;/h3&gt;
+&lt;p&gt;La plupart de ses membres ne sont plus utilisés, mais les deux plus importants sont :&lt;/p&gt;
+&lt;p&gt;e_magie
+Il s&amp;rsquo;agit du premier membre, un mot de 2 octets. Sa valeur est toujours 4D 5A , soit MZ en ASCII. C&amp;rsquo;est simplement une signature marquant le début du PE&lt;/p&gt;
+&lt;p&gt;e_lfanew
+Il s&amp;rsquo;agit du dernier membre, de type LONG (4 octets). Il contient un décalage par rapport à la signature PE au début des en-têtes NT.&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
@@ -1634,7 +1712,8 @@ Mot de passe           : (différent du teamserver)&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;h3 id=&#34;12-objectifs-de-la-mise-en-place-dopnsense&#34;&gt;1.2. Objectifs de la mise en place d&amp;rsquo;OPNsense&lt;/h3&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Sécurisation du réseau, filtrage du trafic, segmentation (VLAN), accès distant (VPN), etc.&lt;/p&gt;</description>
+&lt;p&gt;Sécurisation du réseau, filtrage du trafic, segmentation (VLAN), accès distant (VPN), etc.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title></title>
