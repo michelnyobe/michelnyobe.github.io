@@ -63,3 +63,6 @@ Il peut également configurer le groupe pour qu'il accepte automatiquement tous 
 Microsoft Entra External ID combine des solutions performantes pour collaborer avec des personnes extérieures à votre organisation. Grâce à ces fonctionnalités, vous pouvez autoriser des identités externes à accéder en toute sécurité à vos applications et ressources.
 
 Faca494214
+
+
+Jubo571963

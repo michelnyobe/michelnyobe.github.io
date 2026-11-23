@@ -5,7 +5,7 @@
 Votre nom              : Service Admin
 Your server's name     : mgmt-core-01
 Nom d'utilisateur      : svcmgmt
-Mot de passe           : (voir ci-dessous)
+Mot de passe           : looooooodddd
 
 Votre nom              : Service Proxy
 Your server's name     : proxy-eu-01

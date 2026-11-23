@@ -54,3 +54,4 @@ Les fonctionnalités de téléversement de fichiers sont omniprésentes dans la 
 Empoisonnement de journaux (Log Poisoning)
 
 #### Analyse Automatisée
+cyberchef  best platforme encoder 

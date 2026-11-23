@@ -48,3 +48,16 @@ Quatre éléments HTML sont généralement utilisés pour modifier l'apparence p
 - Texte de la page DOM.innerHTML
 
 creation d'un serveur web php -S 127.0.0.1:8080
+
+#  Détournement de session
+## Détection de XSS aveugle
+
+Une vulnérabilité XSS aveugle se produit lorsque la vulnérabilité est engagée sur une page à laquelle nous n'avons pas accès.
+
+https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XSS%20Injection#blind-xss
+
+```
+mkdir /tmp/tmpserver
+ cd /tmp/tmpserver
+ sudo php -S 0.0.0.0:80
+```

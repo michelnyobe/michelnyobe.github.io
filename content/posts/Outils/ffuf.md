@@ -78,3 +78,7 @@ ffuf -w /opt/SecLists/Discovery/Web-Content/burp-parameter-names.txt:FUZZ -u htt
 [12:40:06:269] [225108:00036f56] [INFO][com.freerdp.channels.drdynvc.client] - [dvcman_load_addin]: Loading Dynamic Vi│/admin.php?FUZZ=key -fs 986
 
 ```
+
+```
+ffuf -w /usr/share/seclists/Fuzzing/LFI/LFI-Jhaddix.txt:FUZZ -u 'http://154.57.164.73:39307/index.php?view=FUZZ' -fs 1935
+```

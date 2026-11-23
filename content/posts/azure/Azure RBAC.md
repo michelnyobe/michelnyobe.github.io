@@ -8,9 +8,38 @@ summary: ""
 showToc: true
 tocOpen: true
 ---
+
+Le contrôle RBAC Azure est un système d’autorisation basé sur [Azure Resource Manager](https://learn.microsoft.com/fr-fr/azure/azure-resource-manager/management/overview) qui permet une gestion affinée de l’accès aux ressources Azure.
+
 Le contrôle d'accès aux ressources avec Azure RBAC consiste à attribuer des rôles Azure. Il s'agit d'un concept essentiel à comprendre : c'est ainsi que les autorisations sont appliquées. L'attribution d'un rôle se compose de trois éléments : le principal de sécurité, la définition du rôle et l'étendue.
 
+## ## Fonctionnement d’Azure RBAC
+
 Une définition de rôle est un ensemble d'autorisations. On l'appelle généralement simplement un rôle. Une définition de rôle répertorie les actions pouvant être effectuées, telles que la lecture, l'écriture et la suppression. Les rôles peuvent être de haut niveau, comme celui de propriétaire, ou spécifiques, comme celui de lecteur de machine virtuelle.
+
+###  Principal de sécurité
+
+Un _principal de sécurité_ est un objet qui représente un utilisateur, un groupe, un principal de service ou une identité managée demandant l’accès à des ressources Azure. Vous pouvez attribuer un rôle à l’un de ces principaux de sécurité.
+
+![[Pasted image 20260913171852.png]]
+
+### Définition de rôle
+
+Une _définition de rôle_ est une collection d’autorisations. Elle est généralement simplement appelée _rôle_. Une définition de rôle liste les actions qui peuvent être effectuées, comme lire, écrire et supprimer.
+
+![[Pasted image 20260913171948.png]]
+
+### Étendue
+
+_Étendue_ représente l’ensemble des ressources auxquelles l’accès s’applique. Lorsque vous attribuez un rôle, vous pouvez restreindre les actions autorisées en définissant une étendue.
+
+Dans Azure, vous pouvez spécifier une étendue à quatre niveaux : [groupe d’administration](https://learn.microsoft.com/fr-fr/azure/governance/management-groups/overview), abonnement, [groupe de ressources](https://learn.microsoft.com/fr-fr/azure/azure-resource-manager/management/overview#resource-groups) ou ressource.
+
+### Affectations de rôles
+
+Une _attribution de rôle_ est le processus d’attachement d’une définition de rôle à un utilisateur, un groupe, un principal de service ou une identité managée au niveau d’une étendue spécifique pour accorder des accès.
+
+
 ## Comment Azure RBAC détermine si un utilisateur a accès à une ressource
 
 Voici les étapes générales utilisées par Azure RBAC pour déterminer si vous avez accès à une ressource. Ces étapes s'appliquent à Azure Resource Manager ou aux services de plan de données intégrés à Azure RBAC. Elles sont utiles pour résoudre un problème d'accès.
@@ -28,3 +57,7 @@ Voici les étapes générales utilisées par Azure RBAC pour déterminer si vous
 7. Si l'utilisateur ne dispose pas d'un rôle pour l'action correspondant à la portée demandée, l'accès n'est pas autorisé. Dans le cas contraire, toutes les conditions sont évaluées.
 8. Si l'attribution de rôle comprend des conditions, celles-ci sont évaluées. Sinon, l'accès est autorisé.
 9. Si les conditions sont remplies, l'accès est autorisé. Sinon, l'accès est refusé.
+
+https://learn.microsoft.com/fr-fr/azure/role-based-access-control/overview
+https://learn.microsoft.com/fr-fr/azure/azure-resource-manager/management/overview
+https://learn.microsoft.com/fr-fr/azure/role-based-access-control/built-in-roles

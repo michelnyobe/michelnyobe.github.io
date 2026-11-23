@@ -1,0 +1,1 @@
+Le Fuzzer de ZAP s'appelle (ZAP Fuzzer). Il peut être très puissant pour le fuzzing de divers points de terminaison web, bien qu'il lui manque certaines des fonctionnalités fournies par Burp Intruder.
