@@ -1,13 +1,14 @@
 ---
 title: "Transferts de fichiers"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Comme nous l'avons vu précédemment, les attaques sans fichier utilisent certaines fonctions du système d'exploitation pour télécharger la charge utile et…"
 showToc: true
 tocOpen: true
 ---
+
 # Méthodes de transfert de fichiers Windows
 ## Méthode PowerShell DownloadFile
 

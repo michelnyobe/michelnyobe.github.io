@@ -1,7 +1,7 @@
 ---
 title: "identité dans Microsoft Entra ID"
-date: 2026-11-12
-draft: true
+date: 2026-11-12T10:00:00+01:00
+draft: false
 tags: ["intra ID", "AZURE"]
 categories: ["entra ID"]
 summary: "La dernière section ouvre le concept de Confiance Zéro et la façon dont elle doit être appliquée à vos solutions d’identité"

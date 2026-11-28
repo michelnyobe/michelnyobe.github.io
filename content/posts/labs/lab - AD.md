@@ -1,3 +1,14 @@
+---
+title: "lab - AD"
+date: 2026-04-08T10:00:00+02:00
+draft: false
+tags: ["lab", "pentest"]
+categories: ["Labs"]
+summary: "nom du domaine : nyoma.local departement / OU"
+showToc: true
+tocOpen: true
+---
+
 # Etapes
 1. Configurer le controleur de Domaine (DC01)
 nom du domaine : nyoma.local

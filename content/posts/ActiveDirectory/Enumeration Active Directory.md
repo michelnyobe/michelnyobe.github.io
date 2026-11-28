@@ -1,6 +1,6 @@
 ---
 title: Reconnaissance Active Directory avec PowerView
-date: 2025-05-05
+date: 2025-05-05T10:00:00+02:00
 draft: false
 tags:
   - Active
@@ -12,6 +12,7 @@ tags:
 categories:
   - Cybersecurity
   - Red Team
+summary: ""
 showToc: true
 tocOpen: true
 ---

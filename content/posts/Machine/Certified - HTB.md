@@ -1,13 +1,14 @@
 ---
 title: "Certified - HTB"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["writeup", "CTF", "hackthebox"]
+categories: ["writeup"]
+summary: "python3 bloodyAD.py --host \"10.10.11.41\" -d \"certified.htb\" -u \"judith.mader\" -p \"judith09\" set owner management judith.mader"
 showToc: true
 tocOpen: true
 ---
+
 # Enumeration
 ## Nmap 
 

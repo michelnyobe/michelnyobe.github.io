@@ -1,10 +1,10 @@
 ---
 title: "Azure RBAC"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Azure", "Entra ID", "cloud"]
+categories: ["Cloud", "Azure"]
+summary: "Le contrôle RBAC Azure est un système d’autorisation basé sur Azure Resource Manager qui permet une gestion affinée de l’accès aux ressources Azure."
 showToc: true
 tocOpen: true
 ---

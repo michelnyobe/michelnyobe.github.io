@@ -1,13 +1,14 @@
 ---
 title: "Active Directory"
-date: 2025-08-01
-draft: true
+date: 2025-08-01T10:00:00+02:00
+draft: false
 tags: ["Microsoft", "Active Directory", "roadmap"]
 categories: ["AD"]
-summary: ""
+summary: "Kill chain Active Directory Enumeration & Attacks Active Directory LDAP Active Directory BloodHound Windows Lateral Movement Using CrackMapExec Kerberos…"
 showToc: true
 tocOpen: true
 ---
+
 Kill chain 
 Active Directory Enumeration & Attacks
 Active Directory LDAP

@@ -1,13 +1,14 @@
 ---
 title: "Prolab - Mythical"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["lab", "pentest"]
+categories: ["Labs"]
+summary: "Ce laboratoire de l'opérateur I de l'équipe rouge exposera les joueurs à"
 showToc: true
 tocOpen: true
 ---
+
 Ce laboratoire de l'opérateur I de l'équipe rouge exposera les joueurs à :
 
 Énumération

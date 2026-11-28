@@ -1,10 +1,10 @@
 ---
 title: "Shell et payloads"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Les fonctions d'exécution système en PHP , telles que shellexec(), exec(), system()et passthru(), peuvent être utilisées abusivement pour obtenir l'exécution…"
 showToc: true
 tocOpen: true
 ---

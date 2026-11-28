@@ -2,12 +2,13 @@
 title: "Prérequis pour un test de pénétration part1"
 date: 2025-05-06T10:00:00+02:00
 draft: false
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "Methodologie", "pentester"]
+tags: ["blog"]
+categories: ["Blog"]
 summary: "Une vue d'ensemble structurée des prérequis et méthodologies à maîtriser avant de réaliser un test d’intrusion."
 showToc: true
 tocOpen: true
 ---
+
 Avant de se lancer dans un test de pénétration, plusieurs `crucial prerequisites`éléments doivent être établis pour garantir un engagement réussi, légal et professionnel. Ces éléments fondamentaux protègent à la fois le testeur de pénétration et le client tout en maximisant la valeur de l'évaluation. Ces éléments peuvent être, sans s'y limiter :
 
 - Autorisation légale et documentation

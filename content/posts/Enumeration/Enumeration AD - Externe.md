@@ -1,10 +1,10 @@
 ---
-title: "Enumeration - SMTP"
+title: "Enumeration AD - Externe"
 date: 2025-05-07T10:00:00+02:00
-draft: true
+draft: false
 tags: ["Enumeration", "Active Directory"]
 categories: ["Enumeration"]
-summary: "SMTP"
+summary: ""
 showToc: true
 tocOpen: true
 ---

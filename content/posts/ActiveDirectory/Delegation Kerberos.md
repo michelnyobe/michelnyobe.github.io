@@ -1,13 +1,14 @@
 ---
 title: "Delegation Kerberos"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Active Directory", "pentest", "red team"]
+categories: ["Active Directory", "Red Team"]
+summary: "La délégation Kerberos est un paramètre de délégation qui permet aux applications de demander des informations d’identification d’accès à l’utilisateur final…"
 showToc: true
 tocOpen: true
 ---
+
 ## Qu’est-ce que la délégation Kerberos ?
 
 La délégation Kerberos est un paramètre de délégation qui permet aux applications de demander des informations d’identification d’accès à l’utilisateur final pour accéder aux ressources pour le compte de l’utilisateur d’origine.

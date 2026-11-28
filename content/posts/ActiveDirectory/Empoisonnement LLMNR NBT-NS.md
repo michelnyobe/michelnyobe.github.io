@@ -1,6 +1,6 @@
 ---
 title: "Empoisonnement LLMNR NBT-NS"
-date: 2026-07-30
+date: 2026-07-30T10:00:00+02:00
 draft: false
 tags: ["pentest", "Active Directory", "Responder", "CPTS"]
 categories: ["CPTS", "pentester","AD"]

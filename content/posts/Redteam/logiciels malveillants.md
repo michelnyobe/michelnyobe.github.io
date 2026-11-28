@@ -1,3 +1,14 @@
+---
+title: "logiciels malveillants"
+date: 2026-11-23T10:00:00+01:00
+draft: false
+tags: ["red team"]
+categories: ["Red Team"]
+summary: "La plupart de ses membres ne sont plus utilisés, mais les deux plus importants sont"
+showToc: true
+tocOpen: true
+---
+
 # structure de fichier PE
 ### DOS header
 La plupart de ses membres ne sont plus utilisés, mais les deux plus importants sont :

@@ -1,13 +1,14 @@
 ---
 title: "JWT attack"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Web", "pentest"]
+categories: ["Web"]
+summary: "Les JWT étant principalement utilisés dans les mécanismes d'authentification, de gestion de session et de contrôle d'accès"
 showToc: true
 tocOpen: true
 ---
+
 JWT ( json web token )
 
 ![[Pasted image 20250707104217.png]]

@@ -1,13 +1,14 @@
 ---
-title: "Abuse GPO"
+title: "CRTA - Cyberwarfare"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["lab", "pentest"]
+categories: ["Labs"]
+summary: "L'objectif principal de cette opération Red Team est d'évaluer la sécurité de l'environnement de l'entreprise."
 showToc: true
 tocOpen: true
 ---
+
 L'objectif principal de cette opération Red Team est d'évaluer la sécurité de l'environnement de l'entreprise. Cette mission vise à identifier les vulnérabilités et les erreurs de configuration de l'environnement AD et à formuler des recommandations concrètes pour renforcer la sécurité de l'infrastructure.
 
 

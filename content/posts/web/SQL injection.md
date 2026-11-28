@@ -1,13 +1,14 @@
 ---
 title: "SQL injection"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Web", "pentest"]
+categories: ["Web"]
+summary: "Elle consiste à utiliser le même canal de communication pour l'injection et la récupération des données."
 showToc: true
 tocOpen: true
 ---
+
 # In-band SQL Injection
 Elle consiste à utiliser le même canal de communication pour l'injection et la récupération des données.
 ## Injection SQL basée sur les erreurs

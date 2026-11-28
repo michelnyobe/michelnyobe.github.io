@@ -1,3 +1,14 @@
+---
+title: "Enumération des contrôles de sécurité"
+date: 2026-09-02T10:00:00+02:00
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "« living off the land » (exploiter les ressources locales)"
+showToc: true
+tocOpen: true
+---
+
 « living off the land » (exploiter les ressources locales) 
 
 # Enumeration acec authentification - Linux

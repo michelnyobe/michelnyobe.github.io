@@ -1,13 +1,14 @@
 ---
 title: "Year of the Rabbit"
 date: 2026-04-19T10:00:00+02:00
-draft: true
+draft: false
 tags: ["pentest", "FTP", "challenge"]
-categories: ["Red Team", "pentester"]
-summary: ""
+categories: ["writeup"]
+summary: "j'ai trois ports ouverts , 21 , 22 et 80"
 showToc: true
 tocOpen: true
 ---
+
 # enumeration 
 # nmap 
 

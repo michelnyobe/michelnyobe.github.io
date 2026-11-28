@@ -1,7 +1,12 @@
 ---
 title: Liste des formations
-date: 2025-10-30
-draft: true
+date: 2025-10-30T10:00:00+02:00
+draft: false
+tags: ["formation"]
+categories: ["Formations"]
+summary: ""
+showToc: true
+tocOpen: true
 ---
 
 - Apprendre a Apprendre 

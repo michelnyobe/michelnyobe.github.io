@@ -1,10 +1,10 @@
 ---
-title: "Key Vault"
-date: 2025-06-30
+title: "AWS - Hacking"
+date: 2025-06-30T10:00:00+02:00
 draft: false
-tags: ["azure", "security", "key vault"]
-categories: ["azure"]
-summary: "key vault"
+tags: ["roadmap"]
+categories: ["Roadmap"]
+summary: ""
 showToc: true
 tocOpen: true
 ---

@@ -1,7 +1,12 @@
 ---
 title: Les formations
 date: 2025-10-30T00:00:00+01:00
-draft: true
+draft: false
+tags: ["formation", "appcoursestack"]
+categories: ["Formations"]
+summary: ""
+showToc: true
+tocOpen: true
 description: Liste des formations proposées
 ---
 

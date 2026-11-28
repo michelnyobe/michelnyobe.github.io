@@ -1,10 +1,10 @@
 ---
 title: "pass the ticket"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Active Directory", "pentest", "red team"]
+categories: ["Active Directory", "Red Team"]
+summary: "Dans cette attaque, nous utilisons un ticket Kerberos volé pour nous déplacer latéralement au lieu d'un hash de mot de passe NTLM."
 showToc: true
 tocOpen: true
 ---

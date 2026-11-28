@@ -1,13 +1,14 @@
 ---
 title: "identité et l'accès avec Entra"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Azure", "Entra ID", "cloud"]
+categories: ["Cloud", "Azure"]
+summary: "Pour afficher les utilisateurs Microsoft Entra, sélectionnez l' entrée « Utilisateurs » sous « Identité », puis ouvrez la vue « Tous les utilisateurs » ."
 showToc: true
 tocOpen: true
 ---
+
 ## Objectifs d'apprentissage
 
 Dans ce module, vous :

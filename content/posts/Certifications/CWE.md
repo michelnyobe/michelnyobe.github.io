@@ -1,10 +1,10 @@
 ---
-title: "CRTA"
+title: "CWE"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["certification"]
+categories: ["Certifications"]
+summary: "Liste des tâches et compétences à réviser, organisée par domaine (basée sur les 20 modules du Web Penetration Tester path, ex-Bug Bounty Hunter)."
 showToc: true
 tocOpen: true
 ---

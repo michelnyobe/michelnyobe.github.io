@@ -1,13 +1,14 @@
 ---
 title: "Attaquer mes services"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Le protocole SMB (Server Message Block) est un protocole de communication conçu pour permettre le partage d'accès aux fichiers et aux imprimantes entre les…"
 showToc: true
 tocOpen: true
 ---
+
 # Attacking SMB
 Le protocole SMB (Server Message Block) est un protocole de communication conçu pour permettre le partage d'accès aux fichiers et aux imprimantes entre les nœuds d'un réseau.
 

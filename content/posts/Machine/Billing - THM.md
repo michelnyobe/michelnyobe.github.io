@@ -1,13 +1,14 @@
 ---
 title: "Billing"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["writeup", "CTF", "tryhackme"]
+categories: ["writeup"]
+summary: "22/tcp open ssh syn-ack ttl 62 OpenSSH 9.2p1 Debian 2+deb12u6 (protocol 2.0) 80/tcp open http syn-ack ttl 62 Apache httpd 2.4.62 ((Debian)) 3306/tcp open mysql…"
 showToc: true
 tocOpen: true
 ---
+
 # Enumeration
 ## Nmap
 

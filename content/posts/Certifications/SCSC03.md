@@ -1,3 +1,14 @@
+---
+title: "SCSC03"
+date: 2026-05-04T10:00:00+02:00
+draft: false
+tags: ["certification"]
+categories: ["Certifications"]
+summary: "Pour : Michel Date de départ : 29 avril 2026 Cible : réussir l'examen SCS-C03 (lancé décembre 2025) — 750/1000 minimum, 170 min, ~65 questions"
+showToc: true
+tocOpen: true
+---
+
 # Roadmap de préparation — AWS Certified Security – Specialty (SCS-C03)
 
 **Pour :** Michel **Date de départ :** 29 avril 2026 **Cible :** réussir l'examen **SCS-C03** (lancé décembre 2025) — 750/1000 minimum, 170 min, ~65 questions

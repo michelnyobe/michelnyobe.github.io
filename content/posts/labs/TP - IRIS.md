@@ -1,3 +1,14 @@
+---
+title: "TP - IRIS"
+date: 2026-04-20T10:00:00+02:00
+draft: false
+tags: ["lab", "pentest"]
+categories: ["Labs"]
+summary: "ip : 192.168.17.136 system : windows server 2019 nom du domaine : nyom.local"
+showToc: true
+tocOpen: true
+---
+
 # Installation du lab Active Directory 
 ## Creation des VM et preparation  de l'infrastructure 
  ### DC01 

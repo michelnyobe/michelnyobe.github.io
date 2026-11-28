@@ -1,7 +1,7 @@
 ---
 title: "Bug Bounty"
-date: 2025-08-01
-draft: true
+date: 2025-08-01T10:00:00+02:00
+draft: false
 tags: ["bug bounty", "Web hacking", "autoapprentissage"]
 categories: ["Web"]
 summary: "Attaue Web"

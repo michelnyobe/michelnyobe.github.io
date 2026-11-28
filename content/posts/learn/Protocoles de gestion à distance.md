@@ -1,6 +1,6 @@
 ---
 title: "Protocoles de gestion à distance"
-date: 2025-06-30
+date: 2025-06-30T10:00:00+02:00
 draft: false
 tags: ["Linux", "CPTS HTB", "linux"]
 categories: ["CPTS HTB"]
@@ -8,6 +8,7 @@ summary: "Protocoles de gestion à distance Linux"
 showToc: true
 tocOpen: true
 ---
+
 Dans le monde des distributions Linux et windows, il existe de nombreuses façons de gérer les serveurs à distance. 
 
 # SSH

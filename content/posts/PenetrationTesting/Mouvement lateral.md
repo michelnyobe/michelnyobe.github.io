@@ -1,20 +1,14 @@
 ---
 title: Mouvement lateral
-date: 2026-07-26
-draft: true
-tags:
-  - pentest
-  - Active Directory
-  - Responder
-  - CPTS
-categories:
-  - CPTS
-  - pentester
-  - AD
-summary: ""
+date: 2026-07-26T10:00:00+02:00
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Il s'agit de la forme la plus directe de déplacement latéral : l'exécution de commandes sur un hôte distant à l'aide des protocoles d'administration Windows…"
 showToc: true
 tocOpen: true
 ---
+
 Les trois piliers du mouvement latéral
 
 Exécution à distance

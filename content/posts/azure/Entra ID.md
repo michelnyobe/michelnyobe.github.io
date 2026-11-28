@@ -1,17 +1,14 @@
 ---
 title: Entra ID
 date: 2025-06-21T20:00:00+02:00
-draft: true
-tags:
-  - resources
-  - lien
-  - autoapprentissage
-categories:
-  - resources
+draft: false
+tags: ["Azure", "Entra ID", "cloud"]
+categories: ["Cloud", "Azure"]
 summary: Entra ID
 showToc: true
 tocOpen: true
 ---
+
 # Qu'est-ce que Microsoft Entra ID ?
 
 Microsoft Entra ID est un service cloud pour la gestion des identité et des accès que des employés peuvent utiliser pour accéder  a des ressources externes .

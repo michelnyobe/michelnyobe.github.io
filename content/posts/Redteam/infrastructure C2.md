@@ -1,3 +1,14 @@
+---
+title: "infrastructure C2"
+date: 2026-08-01T10:00:00+02:00
+draft: false
+tags: ["red team"]
+categories: ["Red Team"]
+summary: "teamserver Votre nom : Service Admin Your server's name : mgmt-core-01 Nom d'utilisateur : svcmgmt Mot de passe : looooooodddd"
+showToc: true
+tocOpen: true
+---
+
  listen 
 
 

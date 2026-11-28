@@ -1,10 +1,10 @@
 ---
-title: "AS-REP roasting"
-date: 2025-08-01
-draft: true
-tags: ["AD", "kerberos", "autoapprentissage"]
-categories: ["AD"]
-summary: "Entra ID"
+title: "penetration Testing"
+date: 2025-08-01T10:00:00+02:00
+draft: false
+tags: ["formation"]
+categories: ["Formations"]
+summary: "Penetration Testing Process Network Enumeration with Nmap Footprinting File Transfers Using the Metasploit Framework SQL Injection Fundamentals Cross-Site…"
 showToc: true
 tocOpen: true
 ---

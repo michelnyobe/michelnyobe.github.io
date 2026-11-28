@@ -1,3 +1,14 @@
+---
+title: "AD"
+date: 2026-08-01T10:00:00+02:00
+draft: false
+tags: ["lab", "pentest"]
+categories: ["Labs"]
+summary: "nous avons mis sur une vm un parefeu OPNSense ip add : 10.10.0.10 nom : DC01"
+showToc: true
+tocOpen: true
+---
+
 # configuration du reseau 
 ## Créer les VMnets dans VMware
 

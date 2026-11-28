@@ -1,13 +1,14 @@
 ---
 title: "GNS3"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Outils", "Pentester"]
+categories: ["Outils"]
+summary: "NM-1FE-TX (FastEthernet, 1 port) NM-4T (Serial, 4 ports) NM-16ESW (Ethernet switch module, 16 ports) GT96100-FE (2 integrated ports, automatically used)…"
 showToc: true
 tocOpen: true
 ---
+
 # card Support 
 
 Card Support:

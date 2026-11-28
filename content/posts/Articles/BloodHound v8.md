@@ -1,6 +1,6 @@
 ---
 title: "BloodHound v8"
-date: 2025-08-03
+date: 2025-08-03T10:00:00+02:00
 draft: false
 tags: ["Active Directory", "BloodHound", "SpecterOps", "Red Team", "Cybersecurity", "Reconnaissance", "Neo4j"]
 categories: ["Tools", "Offensive Security", "AD Enumeration"]

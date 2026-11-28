@@ -1,7 +1,7 @@
 ---
 title: Conditional Access
-date: 2025-06-30
-draft: true
+date: 2025-06-30T10:00:00+02:00
+draft: false
 tags:
   - azure
   - Hacking
@@ -9,7 +9,7 @@ tags:
   - IAM
 categories:
   - azure
-summary: Azure managed identities
+summary: "Pendant longtemps, la sécurité informatique des entreprises reposait sur un modèle simple : le périmètre réseau."
 showToc: true
 tocOpen: true
 ---

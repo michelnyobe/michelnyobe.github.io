@@ -1,5 +1,13 @@
-
-
+---
+title: "OPNsense"
+date: 2026-08-01T10:00:00+02:00
+draft: false
+tags: ["SOC", "Blue Team"]
+categories: ["SOC"]
+summary: "Décrire le contexte du déploiement réseau au sein de l'agence : besoins, situation existante, raisons du projet."
+showToc: true
+tocOpen: true
+---
 
 ## Sommaire
 

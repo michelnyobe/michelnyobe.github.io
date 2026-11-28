@@ -1,13 +1,14 @@
 ---
 title: "Art apprendre"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["formation", "appcoursestack"]
+categories: ["Formations"]
+summary: "comprendre qu’apprendre n’est pas une question de quantité de temps, mais de méthode et de régularité"
 showToc: true
 tocOpen: true
 ---
+
 sommaire 
 - introduction
 - pourquoi apprendre a apprendre 

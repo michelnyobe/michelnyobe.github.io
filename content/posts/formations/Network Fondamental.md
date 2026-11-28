@@ -1,10 +1,10 @@
 ---
-title: "AS-REP roasting"
-date: 2025-08-01
+title: "Network Fondamental"
+date: 2025-08-01T10:00:00+02:00
 draft: true
-tags: ["AD", "kerberos", "autoapprentissage"]
-categories: ["AD"]
-summary: "Entra ID"
+tags: ["formation"]
+categories: ["Formations"]
+summary: ""
 showToc: true
 tocOpen: true
 ---

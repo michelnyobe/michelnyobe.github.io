@@ -1,3 +1,14 @@
+---
+title: "Pass The ticket from Linux"
+date: 2026-11-23T10:00:00+01:00
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Windows et Linux utilisent le même processus pour demander un Ticket d'Octroi de Ticket (TGT) et un Ticket de Service (TGS)."
+showToc: true
+tocOpen: true
+---
+
 ### Kerberos sous Linux 
 
 Windows et Linux utilisent le même processus pour demander un Ticket d'Octroi de Ticket (TGT) et un Ticket de Service (TGS). 

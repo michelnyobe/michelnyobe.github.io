@@ -1,13 +1,14 @@
 ---
 title: "DNS inverse"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["réseaux", "fondamentaux"]
+categories: ["Fondamentaux"]
+summary: "Le DNS inverse (rDNS) convertit les adresses IP en noms de domaine grâce aux enregistrements PTR."
 showToc: true
 tocOpen: true
 ---
+
 # Qu'est-ce que le DNS inverse ?
 
 Le DNS inverse (rDNS) convertit les adresses IP en noms de domaine grâce aux enregistrements PTR.

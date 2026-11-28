@@ -2,12 +2,13 @@
 title: "Abuse GPO"
 date: 2026-03-06T10:00:00+02:00
 draft: false
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+tags: ["Active Directory", "pentest", "red team"]
+categories: ["Active Directory", "Red Team"]
+summary: "Active Directory (AD) reste, en 2026, le pilier de l'authentification et de l'autorisation dans la majorité des entreprises."
 showToc: true
 tocOpen: true
 ---
+
 ## 1. Introduction
 
 Active Directory (AD) reste, en 2026, le pilier de l'authentification et de l'autorisation dans la majorité des entreprises. Au cœur de cette infrastructure, les **Group Policy Objects (GPO)** offrent aux administrateurs un mécanisme centralisé pour pousser des configurations à des milliers de machines en quelques minutes : déploiement logiciel, scripts de démarrage, paramètres de sécurité, tâches planifiées, modifications de registre, etc.

@@ -1,13 +1,14 @@
 ---
 title: "Abusing Active Directory ACLs"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Active Directory", "pentest", "red team"]
+categories: ["Active Directory", "Red Team"]
+summary: "exploitation des vulnérabilités du contrôle d'accès Windows/Active Directory pour l'élévation des privilèges, la persistance et les mouvements latéraux."
 showToc: true
 tocOpen: true
 ---
+
  exploitation des vulnérabilités du contrôle d'accès Windows/Active Directory pour l'élévation des privilèges, la persistance et les mouvements latéraux. Couvre les techniques offensives d'abus des ACL, l'analyse BloodHound et les méthodes de renforcement défensif pour les équipes de sécurité des entreprises.
  Une liste de contrôle d'accès (ACL) est une liste d' entrées de contrôle d'accès (ACE). Chaque ACE d'une ACL identifie un administrateur et spécifie les droits d'accès autorisés, refusés ou audités pour cet administrateur. Le descripteur de sécurité d'un objet sécurisable peut contenir deux types d'ACL : une DACL et une SACL .
  Une liste de contrôle d'accès discrétionnaire (DACL) identifie les personnes autorisées ou non à accéder à un objet sécurisable. Lorsqu'un processus tente d'accéder à un objet sécurisable, le système vérifie les ACE de la DACL de l'objet afin de déterminer s'il doit y accéder.

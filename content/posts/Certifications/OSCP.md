@@ -1,10 +1,10 @@
 ---
 title: "OSCP"
 date: 2025-04-29T20:00:00+02:00
-draft: true
-tags: ["hackthebox", "writeup"]
-categories: ["writeup"]
-summary: "Difficulte : esay"
+draft: false
+tags: ["certification"]
+categories: ["Certifications"]
+summary: "Liste des tâches et compétences à réviser, basée sur le syllabus officiel PEN-200 (24 modules)."
 showToc: true
 tocOpen: true
 ---

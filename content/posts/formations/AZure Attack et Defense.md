@@ -1,7 +1,7 @@
 ---
 title: "Azure Attack et Defense"
-date: 2025-08-01
-draft: true
+date: 2025-08-01T10:00:00+02:00
+draft: false
 tags: ["Azure", "Microsoft", "Entra ID", "Cloud Security", "Pentest", "Autoapprentissage"]
 categories: ["Formation", "Sécurité offensive", "Cloud"]
 summary: "Découvrez les techniques d'attaque et de défense dans Azure, en explorant Entra ID, la sécurité des identités, et les bonnes pratiques pour renforcer votre posture cloud."

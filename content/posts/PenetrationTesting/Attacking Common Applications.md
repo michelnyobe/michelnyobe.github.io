@@ -1,3 +1,13 @@
+---
+title: "Attacking Common Applications"
+date: 2026-09-02T10:00:00+02:00
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "WPScan est un scanner et un outil d'énumération automatisé pour WordPress."
+showToc: true
+tocOpen: true
+---
 
 https://github.com/RedSiege/EyeWitness
 

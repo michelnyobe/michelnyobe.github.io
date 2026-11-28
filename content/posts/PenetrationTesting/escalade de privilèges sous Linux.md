@@ -1,3 +1,14 @@
+---
+title: "escalade de privilèges sous Linux"
+date: 2026-09-02T10:00:00+02:00
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "L'énumération est la clé de l'escalade de privilèges."
+showToc: true
+tocOpen: true
+---
+
 # Information Gathering
 ## Enumeration de l'environnement 
 

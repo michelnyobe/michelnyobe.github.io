@@ -1,3 +1,14 @@
+---
+title: "CARTP"
+date: 2026-05-04T10:00:00+02:00
+draft: false
+tags: ["certification"]
+categories: ["Certifications"]
+summary: "Liste des compétences et tâches à maîtriser pour la certification Certified Azure Red Team Professional (CARTP®) — Altered Security."
+showToc: true
+tocOpen: true
+---
+
 # ✅ Checklist de préparation CARTP
 
 Liste des compétences et tâches à maîtriser pour la certification **Certified Azure Red Team Professional (CARTP®)** — Altered Security.

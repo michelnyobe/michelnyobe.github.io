@@ -1,3 +1,14 @@
+---
+title: "Escalade de privilège Windows"
+date: 2026-11-23T10:00:00+01:00
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Dans n'importe quelle situation, que ce soit dans notre vie de tous les jours ou au cours d'un projet tel qu'un test d'intrusion réseau, il est toujours…"
+showToc: true
+tocOpen: true
+---
+
 ##  Conscience situationnelle
 
 Dans n'importe quelle situation, que ce soit dans notre vie de tous les jours ou au cours d'un projet tel qu'un test d'intrusion réseau, il est toujours important de nous orienter dans l'espace et le temps.

@@ -1,13 +1,14 @@
 ---
 title: "Anonforce - THM"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["writeup", "CTF", "tryhackme"]
+categories: ["writeup"]
+summary: "21/tcp open ftp syn-ack ttl 62 vsftpd 3.0.3 22/tcp open ssh syn-ack ttl 62 OpenSSH 7.2p2 Ubuntu 4ubuntu2.8 (Ubuntu Linux; protocol 2.0) Service Info: OSs…"
 showToc: true
 tocOpen: true
 ---
+
 # enumeration 
 ## Nmap
 

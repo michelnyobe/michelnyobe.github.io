@@ -1,7 +1,7 @@
 ---
 title: "Nexus "
-date: 2026-08-12
-draft: true
+date: 2026-08-12T10:00:00+02:00
+draft: false
 tags: ["pentest", "red team"]
 categories: ["HTB", "pentester"]
 summary: ""

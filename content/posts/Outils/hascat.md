@@ -1,6 +1,6 @@
 ---
 title: "hascat"
-date: 2026-01-02
+date: 2026-01-02T10:00:00+01:00
 draft: false
 tags: ["Outils", "Pentester"]
 categories: ["Outils"]
@@ -8,6 +8,7 @@ summary: "hascat"
 showToc: true
 tocOpen: true
 ---
+
 Hashcat est un outil de craquage de mots de passe réputé pour Linux, Windows et macOS. Logiciel propriétaire de 2009 à 2015, il est désormais libre de droits.
 https://hashcat.net/hashcat/
 

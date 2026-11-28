@@ -1,13 +1,14 @@
 ---
 title: "vulnerabilités web"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
+draft: false
+tags: ["Web", "pentest"]
+categories: ["Web"]
 summary: ""
 showToc: true
 tocOpen: true
 ---
+
 1. XSS
 2. Improper Access Control - Generic 
 3. Information Disclosure

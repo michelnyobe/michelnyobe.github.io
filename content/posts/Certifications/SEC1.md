@@ -1,13 +1,14 @@
 ---
 title: "SEC 1"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["certification"]
+categories: ["Certifications"]
+summary: "Validez l'identité du système et vérifiez les comptes utilisateurs et les configurations des groupes locaux."
 showToc: true
 tocOpen: true
 ---
+
 Validez l'identité du système et vérifiez les comptes utilisateurs et les configurations des groupes locaux.
 
 Vérifiez les autorisations d'accès aux fichiers critiques et la configuration des dossiers partagés.

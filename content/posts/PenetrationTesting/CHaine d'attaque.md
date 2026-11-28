@@ -1,10 +1,10 @@
 ---
-title: "Methodologie"
-date: 2026-08-01
-draft: true
+title: "CHaine d'attaque"
+date: 2026-08-01T10:00:00+02:00
+draft: false
 tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CPTS", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+categories: ["Pentest"]
+summary: "Utilisation de CrackMapExec avec des identifiants valides"
 showToc: true
 tocOpen: true
 ---

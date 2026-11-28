@@ -1,3 +1,14 @@
+---
+title: "IDOR"
+date: 2026-09-02T10:00:00+02:00
+draft: false
+tags: ["Web", "pentest"]
+categories: ["Web"]
+summary: "Les vulnérabilités de type Références directes d'objet non sécurisées (IDOR - Insecure Direct Object References) comptent parmi les vulnérabilités web les plus…"
+showToc: true
+tocOpen: true
+---
+
 Les vulnérabilités de type Références directes d'objet non sécurisées (IDOR - Insecure Direct Object References) comptent parmi les vulnérabilités web les plus courantes et peuvent avoir un impact significatif sur l'application web vulnérable. 
 
 ### Identifier les IDOR

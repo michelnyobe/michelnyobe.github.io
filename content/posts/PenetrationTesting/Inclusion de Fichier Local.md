@@ -2,9 +2,9 @@
 title: "Inclusion de Fichier Local"
 date: 2025-05-07T15:00:00+02:00
 draft: false
-tags: ["Outils", "Pentester"]
-categories: ["Outils"]
-summary: "SQLMAp"
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Il existe quatre différents types de filtres disponibles, qui sont"
 showToc: true
 tocOpen: true
 ---

@@ -1,3 +1,14 @@
+---
+title: "Pivotement, tunnelage et redirection de ports"
+date: 2026-08-01T10:00:00+02:00
+draft: false
+tags: ["pentest", "CPTS"]
+categories: ["Pentest"]
+summary: "Il existe de nombreux termes différents pour décrire un hôte compromis que nous pouvons utiliser pour pivoter (pivot) vers un segment de réseau auparavant…"
+showToc: true
+tocOpen: true
+---
+
 # Introduction au Pivoting, au Tunneling et à la Redirection de Port
 
 Il existe de nombreux termes différents pour décrire un hôte compromis que nous pouvons utiliser pour pivoter (pivot) vers un segment de réseau auparavant inaccessible. Certains des plus courants sont :

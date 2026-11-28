@@ -1,6 +1,6 @@
 ---
 title: "Azure Hacking"
-date: 2025-07-18
+date: 2025-07-18T10:00:00+02:00
 draft: false
 tags: ["azure", "security", "Hacking"]
 categories: ["azure"]

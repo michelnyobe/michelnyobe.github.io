@@ -1,10 +1,10 @@
 ---
 title: "CPTS-HTB"
 date: 2025-04-29T20:00:00+02:00
-draft: true
-tags: ["hackthebox", "writeup"]
-categories: ["writeup"]
-summary: "Difficulte : esay"
+draft: false
+tags: ["certification"]
+categories: ["Certifications"]
+summary: "Liste des tâches et compétences à réviser, organisée par domaine (basée sur les 28 modules du Penetration Tester path)."
 showToc: true
 tocOpen: true
 ---

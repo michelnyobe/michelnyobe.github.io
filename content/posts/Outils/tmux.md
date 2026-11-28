@@ -1,3 +1,14 @@
+---
+title: "tmux"
+date: 2026-09-02T10:00:00+02:00
+draft: false
+tags: ["Outils", "Pentester"]
+categories: ["Outils"]
+summary: "Il est essentiel que nous journalisions toutes les tentatives de scan et d'attaque et que nous conservions les sorties brutes des outils autant que possible."
+showToc: true
+tocOpen: true
+---
+
 ## Journalisation
 
 Il est essentiel que nous journalisions toutes les tentatives de scan et d'attaque et que nous conservions les sorties brutes des outils autant que possible. Cela nous aidera grandement au moment de la rédaction du rapport.

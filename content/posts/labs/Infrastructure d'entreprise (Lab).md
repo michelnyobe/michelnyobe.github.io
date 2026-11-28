@@ -1,10 +1,10 @@
 ---
 title: "Infrastructure d'entreprise"
-date: 2025-08-21
-draft: true
-tags: ["Active Directory", "blog", "SID", "attaques", "windows"]
-categories: ["Active Directory"]
-summary: "Un identificateur de sécurité (SID) est essentiel dans la gestion des accès et de la sécurité dans les systèmes Windows. Découvrez comment il fonctionne, son rôle dans l'authentification et sa structure binaire."
+date: 2025-08-21T10:00:00+02:00
+draft: false
+tags: ["lab", "pentest"]
+categories: ["Labs"]
+summary: "Ton lab avec 2 forêts + trust est parfait pour ça."
 showToc: true
 tocOpen: true
 ---

@@ -1,7 +1,7 @@
 ---
 title: Azure Labs
-date: 2025-06-30
-draft: true
+date: 2025-06-30T10:00:00+02:00
+draft: false
 tags:
   - Azure
   - Labs

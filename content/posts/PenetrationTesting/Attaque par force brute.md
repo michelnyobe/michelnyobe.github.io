@@ -1,6 +1,6 @@
 ---
 title: "Attaque par force brute"
-date: 2026-08-13
+date: 2026-08-13T10:00:00+02:00
 draft: false
 tags: ["CPTS", "Pentester"]
 categories: ["CPTS"]

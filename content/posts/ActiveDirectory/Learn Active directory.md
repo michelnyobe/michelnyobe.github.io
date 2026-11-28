@@ -1,13 +1,14 @@
 ---
 title: "Learn Active directory"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["Active Directory", "pentest", "red team"]
+categories: ["Active Directory", "Red Team"]
+summary: "creer un controller de domaine creer des maitre d'operation creation des objets securité dans active directory les forets dans AD creation des certificats"
 showToc: true
 tocOpen: true
 ---
+
 creer un controller de domaine 
 creer des maitre d'operation 
 creation des objets 

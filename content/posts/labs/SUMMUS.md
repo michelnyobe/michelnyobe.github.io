@@ -1,13 +1,14 @@
 ---
 title: "SUMMUS"
 date: 2026-03-06T10:00:00+02:00
-draft: true
-tags: ["pentest", "Active Directory", "PowerView", "reconnaissance", "CRTP", "red team"]
-categories: ["Red Team", "pentester"]
-summary: ""
+draft: false
+tags: ["lab", "pentest"]
+categories: ["Labs"]
+summary: "Notre laboratoire de certification est structuré pour tester les compétences pratiques et stratégiques requises pour fonctionner comme un véritable laboratoire…"
 showToc: true
 tocOpen: true
 ---
+
 SUMMUS: Extreme Red Teamer Lab
 https://extremeredlab.0x29a.it/redteamlabs
 
