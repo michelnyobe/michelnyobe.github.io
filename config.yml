@@ -54,10 +54,10 @@ languages:
       profileMode:
         enabled: true
         title: Michel Nyobe
-        imageUrl: "https://github.com/michelnyobe.png"
+        imageUrl: "/images/luffy.png"
         imageWidth: 140
         imageHeight: 140
-        imageTitle: Michel Nyobe
+        imageTitle: "Luffy — photo Rjcastillo, CC BY-SA 4.0, via Wikimedia Commons"
         subtitle: "☄️ Active Directory Attack And Defense  | ☁️ Cloud Hacking | IAM  | 📱 Offensive security "
         buttons:
           - name: Blog
