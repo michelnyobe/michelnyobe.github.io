@@ -57,22 +57,21 @@ https://www.root-me.org/vladimirlarass
 
 ## Expériences
 
-#### 🛡️ Ingénieur Sécurité – **ATOS** (04/2026 – maintenant)
-- 
+#### 🛡️ Ingénieur Sécurité – **ATOS** 
 
-#### 🛡️ Développeur Logiciels de Sécurité – **ENIX** (07/2023 – 01/2024)
+#### 🛡️ Développeur Logiciels de Sécurité – **ENIX**
 - Développement de scripts (Next.js, GraphQL)
 - Administration d’Active Directory, Wazuh, [**PowerShell**](https://nyobemichel.me/Articles/Powershell/)
 
-#### 🔐 DevSecOps – **TDR Consulting** (05/2022 – 07/2023)
+#### 🔐 DevSecOps – **TDR Consulting** 
 - Sécurisation des chaînes CI/CD : Docker, Kubernetes, Jenkins
 - Projets : [Uptiimum.tech](https://uptiimum.tech), [IFPCE Africa](https://e-learning.ifpce-africa.tech)
 
-#### 🧠 Ingénieur Sécurité (Stage) – **Backbone Corp** (08/2021 – 10/2021)
+#### 🧠 Ingénieur Sécurité  – **Backbone Corp** 
 - Configuration de serveurs, sauvegarde (Zabbix, Bacula)
 - Python, documentation technique
 
-#### 💻 Technicien Support Informatique (Stage) – **ENEO** (07/2019 – 10/2019)
+#### 💻 Technicien Support Informatique – **ENEO** 
 - Administration réseau (Cisco), Active Directory
 - Virtualisation : VMware, Proxmox
 

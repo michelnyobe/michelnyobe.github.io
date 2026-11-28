@@ -1,0 +1,26 @@
+# Sujets d'articles à rédiger
+
+Format : `- [ ] Titre | dossier` (dossier = sous-dossier de content/posts/).
+La tâche planifiée prend chaque jour le premier sujet non coché, rédige l'article en brouillon et coche la ligne.
+Ajoute, retire ou réordonne les lignes librement.
+
+- [ ] Microsoft Sentinel : premiers pas avec le SIEM cloud d'Azure | soc
+- [ ] Les journaux d'événements Windows essentiels pour un SOC | soc
+- [ ] Sysmon : installation et configuration pour la détection | soc
+- [ ] Azure Policy : gouverner et auditer ses ressources | azure
+- [ ] Microsoft Defender for Cloud : posture de sécurité et recommandations | azure
+- [ ] AWS IAM : utilisateurs, rôles et politiques expliqués | AWS
+- [ ] AWS CloudTrail et GuardDuty : journaliser et détecter dans AWS | AWS
+- [ ] Le modèle OSI et TCP/IP pour les pentesteurs | fondamentaux
+- [ ] VLAN et segmentation réseau : principes et bonnes pratiques | fondamentaux
+- [ ] Durcir un contrôleur de domaine Active Directory | ActiveDirectory
+- [ ] Le modèle d'administration en tiers (Tiering) dans Active Directory | ActiveDirectory
+- [ ] Détecter le Kerberoasting avec les journaux Windows | ActiveDirectory
+- [ ] OWASP Top 10 : vue d'ensemble pour débutants | web
+- [ ] Les en-têtes de sécurité HTTP (CSP, HSTS, X-Frame-Options) | web
+- [ ] Rédiger un rapport de test d'intrusion clair et actionnable | PenetrationTesting
+- [ ] Wireshark : analyser le trafic réseau pas à pas | Outils
+- [ ] Introduction à la réponse à incident selon le NIST SP 800-61 | soc
+- [ ] Docker : bonnes pratiques de sécurité des conteneurs | devsecops
+- [ ] Intégrer un scan SAST dans une pipeline CI/CD | devsecops
+- [ ] Préparer une certification en cybersécurité : méthode et organisation | Certifications

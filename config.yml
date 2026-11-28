@@ -54,8 +54,10 @@ languages:
       profileMode:
         enabled: true
         title: Michel Nyobe
-        imageUrl: "https://raw.githubusercontent.com/googlefonts/noto-emoji/master/svg/emoji_u1f9d1_1f3fb_200d_1f4bb.svg"
-        imageTitle: ProfileMode image
+        imageUrl: "https://github.com/michelnyobe.png"
+        imageWidth: 140
+        imageHeight: 140
+        imageTitle: Michel Nyobe
         subtitle: "☄️ Active Directory Attack And Defense  | ☁️ Cloud Hacking | IAM  | 📱 Offensive security "
         buttons:
           - name: Blog
