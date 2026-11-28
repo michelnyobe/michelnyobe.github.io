@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>HTB on larass0x04</title>
+    <link>https://nyobemichel.me/categories/htb/</link>
+    <description>Recent content in HTB on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Wed, 12 Aug 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/categories/htb/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nexus </title>
+      <link>https://nyobemichel.me/posts/machine/nexus---htb/</link>
+      <pubDate>Wed, 12 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/machine/nexus---htb/</guid>
+      <description>&lt;h1 id=&#34;service-enumeration-research&#34;&gt;Service Enumeration Research&lt;/h1&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;==&lt;/span&gt;nmap -sC -sV 10.129.96.150 -vv -Pn &amp;gt; nmap.txt&lt;span class=&#34;o&#34;&gt;==&lt;/span&gt;  
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;22/tcp open  ssh     syn-ack ttl &lt;span class=&#34;m&#34;&gt;63&lt;/span&gt; OpenSSH 9.6p1 Ubuntu 3ubuntu13.16 &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;Ubuntu Linux&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; protocol 2.0&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;80/tcp open  http    syn-ack ttl &lt;span class=&#34;m&#34;&gt;63&lt;/span&gt; nginx 1.24.0 &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;Ubuntu&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;credentials&#34;&gt;Credentials&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;mailto:j.matthew@nexus.htb&#34;&gt;j.matthew@nexus.htb&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;ad-enumeration-research&#34;&gt;AD Enumeration Research&lt;/h1&gt;
+&lt;h2 id=&#34;web-enumeration&#34;&gt;WEb Enumeration&lt;/h2&gt;
+&lt;p&gt;nexus.htb&lt;/p&gt;
+&lt;p&gt;![[Pasted image 20260812124819.png]]&lt;/p&gt;
+&lt;h2 id=&#34;enumération-des-noms-de-domaines&#34;&gt;Enumération des noms de domaines&lt;/h2&gt;</description>
+    </item>
+  </channel>
+</rss>

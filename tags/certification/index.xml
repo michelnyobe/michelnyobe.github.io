@@ -12,14 +12,103 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Wed, 13 Aug 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0100</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/certification/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SC-300</title>
+      <link>https://nyobemichel.me/posts/certifications/sc-300/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/sc-300/</guid>
+      <description>Expliquez les fonctionnalités de Microsoft Entra ID pour moderniser des solutions d’identité, implémenter des solutions hybrides et une gouvernance des…</description>
+    </item>
+    <item>
+      <title>AZ 800</title>
+      <link>https://nyobemichel.me/posts/certifications/az-800/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/az-800/</guid>
+      <description>Les objets suivants existent dans le domaine racine de la forêt</description>
+    </item>
+    <item>
+      <title>CARTP</title>
+      <link>https://nyobemichel.me/posts/certifications/cartp/</link>
+      <pubDate>Mon, 04 May 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/cartp/</guid>
+      <description>Liste des compétences et tâches à maîtriser pour la certification Certified Azure Red Team Professional (CARTP®) — Altered Security.</description>
+    </item>
+    <item>
+      <title>SCSC03</title>
+      <link>https://nyobemichel.me/posts/certifications/scsc03/</link>
+      <pubDate>Mon, 04 May 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/scsc03/</guid>
+      <description>Pour : Michel Date de départ : 29 avril 2026 Cible : réussir l&amp;rsquo;examen SCS-C03 (lancé décembre 2025) — 750/1000 minimum, 170 min, ~65 questions</description>
+    </item>
+    <item>
+      <title>CRTA</title>
+      <link>https://nyobemichel.me/posts/certifications/crta/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/crta/</guid>
+      <description>&lt;h1 id=&#34;sommaire&#34;&gt;sommaire&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;initial Access&lt;/li&gt;
+&lt;li&gt;network pivoting&lt;/li&gt;
+&lt;li&gt;Cross Site Scripting&lt;/li&gt;
+&lt;li&gt;SQL Injection&lt;/li&gt;
+&lt;li&gt;Code Injection vulnerability&lt;/li&gt;
+&lt;li&gt;File inclusion&lt;/li&gt;
+&lt;li&gt;Brute Force website parameters/fields&lt;/li&gt;
+&lt;li&gt;File Upload vulnerability&lt;/li&gt;
+&lt;li&gt;Metasploit post-exploitation&lt;/li&gt;
+&lt;li&gt;Domain enumeration&lt;/li&gt;
+&lt;li&gt;Kerberoasting&lt;/li&gt;
+&lt;li&gt;DCSYNC Attack&lt;/li&gt;
+&lt;li&gt;Unconstrained Delegation&lt;/li&gt;
+&lt;li&gt;Golden Ticket Attack&lt;/li&gt;
+&lt;li&gt;Silver Ticket Attack&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;tools :
+whois&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CWE</title>
+      <link>https://nyobemichel.me/posts/certifications/cwe/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/cwe/</guid>
+      <description>Liste des tâches et compétences à réviser, organisée par domaine (basée sur les 20 modules du Web Penetration Tester path, ex-Bug Bounty Hunter).</description>
+    </item>
+    <item>
+      <title>SEC 1</title>
+      <link>https://nyobemichel.me/posts/certifications/sec1/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/sec1/</guid>
+      <description>Validez l&amp;rsquo;identité du système et vérifiez les comptes utilisateurs et les configurations des groupes locaux.</description>
+    </item>
     <item>
       <title>AZ-500 : Azure Security Engineer</title>
       <link>https://nyobemichel.me/posts/learn/az-500/</link>
-      <pubDate>Wed, 13 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 13 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/learn/az-500/</guid>
       <description>la certification Microsoft Certified: Azure Security Engineer Associate (AZ-500)</description>
+    </item>
+    <item>
+      <title>AZ500</title>
+      <link>https://nyobemichel.me/posts/certifications/az500/</link>
+      <pubDate>Tue, 29 Apr 2025 20:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/az500/</guid>
+      <description>⚠️ À retenir d&amp;rsquo;emblée : l&amp;rsquo;examen AZ-500 est officiellement retiré le 31 août 2026 à 23h59 (heure centrale US).</description>
+    </item>
+    <item>
+      <title>CPTS-HTB</title>
+      <link>https://nyobemichel.me/posts/certifications/cpts/</link>
+      <pubDate>Tue, 29 Apr 2025 20:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/cpts/</guid>
+      <description>Liste des tâches et compétences à réviser, organisée par domaine (basée sur les 28 modules du Penetration Tester path).</description>
+    </item>
+    <item>
+      <title>OSCP</title>
+      <link>https://nyobemichel.me/posts/certifications/oscp/</link>
+      <pubDate>Tue, 29 Apr 2025 20:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/certifications/oscp/</guid>
+      <description>Liste des tâches et compétences à réviser, basée sur le syllabus officiel PEN-200 (24 modules).</description>
     </item>
   </channel>
 </rss>

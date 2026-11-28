@@ -12,139 +12,279 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Wed, 02 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0100</lastBuildDate>
     <atom:link href="https://nyobemichel.me/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Reseaux</title>
-      <link>https://nyobemichel.me/categories/reseaux/</link>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/reseaux/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>CPTS</title>
-      <link>https://nyobemichel.me/categories/cpts/</link>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/cpts/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>AD</title>
-      <link>https://nyobemichel.me/categories/ad/</link>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/ad/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Pentester</title>
-      <link>https://nyobemichel.me/categories/pentester/</link>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/pentester/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Red Team</title>
-      <link>https://nyobemichel.me/categories/red-team/</link>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/red-team/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>WEB</title>
-      <link>https://nyobemichel.me/categories/web/</link>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/web/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Methodologie</title>
-      <link>https://nyobemichel.me/categories/methodologie/</link>
-      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/categories/methodologie/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Attaques AD</title>
-      <link>https://nyobemichel.me/categories/attaques-ad/</link>
-      <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/attaques-ad/</guid>
+      <title>Certifications</title>
+      <link>https://nyobemichel.me/categories/certifications/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/categories/certifications/</guid>
       <description></description>
     </item>
     <item>
       <title>Outils</title>
       <link>https://nyobemichel.me/categories/outils/</link>
-      <pubDate>Fri, 02 Jan 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
       <guid>https://nyobemichel.me/categories/outils/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pentest</title>
+      <link>https://nyobemichel.me/categories/pentest/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/categories/pentest/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Red Team</title>
+      <link>https://nyobemichel.me/categories/red-team/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/categories/red-team/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Entra ID</title>
+      <link>https://nyobemichel.me/categories/entra-id/</link>
+      <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/categories/entra-id/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Labs</title>
+      <link>https://nyobemichel.me/categories/labs/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/labs/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reseaux</title>
+      <link>https://nyobemichel.me/categories/reseaux/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/reseaux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Web</title>
+      <link>https://nyobemichel.me/categories/web/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/web/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CPTS</title>
+      <link>https://nyobemichel.me/categories/cpts/</link>
+      <pubDate>Thu, 13 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/cpts/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>HTB</title>
+      <link>https://nyobemichel.me/categories/htb/</link>
+      <pubDate>Wed, 12 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/htb/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pentester</title>
+      <link>https://nyobemichel.me/categories/pentester/</link>
+      <pubDate>Wed, 12 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/pentester/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Roadmap</title>
+      <link>https://nyobemichel.me/categories/roadmap/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/roadmap/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SOC</title>
+      <link>https://nyobemichel.me/categories/soc/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/soc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AD</title>
+      <link>https://nyobemichel.me/categories/ad/</link>
+      <pubDate>Thu, 30 Jul 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/ad/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Writeup</title>
+      <link>https://nyobemichel.me/categories/writeup/</link>
+      <pubDate>Sun, 19 Apr 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/writeup/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Active Directory</title>
+      <link>https://nyobemichel.me/categories/active-directory/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/active-directory/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AWS</title>
+      <link>https://nyobemichel.me/categories/aws/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/aws/</guid>
       <description></description>
     </item>
     <item>
       <title>Azure</title>
       <link>https://nyobemichel.me/categories/azure/</link>
-      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/categories/azure/</guid>
       <description></description>
     </item>
     <item>
       <title>Cloud</title>
       <link>https://nyobemichel.me/categories/cloud/</link>
-      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/categories/cloud/</guid>
       <description></description>
     </item>
     <item>
-      <title>Cybersecurity</title>
-      <link>https://nyobemichel.me/categories/cybersecurity/</link>
-      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/cybersecurity/</guid>
+      <title>Enumeration</title>
+      <link>https://nyobemichel.me/categories/enumeration/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/enumeration/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Evasion AV/EDR</title>
+      <link>https://nyobemichel.me/categories/evasion-av/edr/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/evasion-av/edr/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fondamentaux</title>
+      <link>https://nyobemichel.me/categories/fondamentaux/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/fondamentaux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Forensic</title>
+      <link>https://nyobemichel.me/categories/forensic/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/forensic/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Formations</title>
+      <link>https://nyobemichel.me/categories/formations/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/formations/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Malware</title>
+      <link>https://nyobemichel.me/categories/malware/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/malware/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Microsoft</title>
+      <link>https://nyobemichel.me/categories/microsoft/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/microsoft/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MITRE</title>
+      <link>https://nyobemichel.me/categories/mitre/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/mitre/</guid>
       <description></description>
     </item>
     <item>
       <title>Resources</title>
       <link>https://nyobemichel.me/categories/resources/</link>
-      <pubDate>Wed, 13 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/categories/resources/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Blog</title>
+      <link>https://nyobemichel.me/categories/blog/</link>
+      <pubDate>Thu, 29 Jan 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/categories/blog/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Attaques AD</title>
+      <link>https://nyobemichel.me/categories/attaques-ad/</link>
+      <pubDate>Wed, 28 Jan 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/categories/attaques-ad/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cybersecurity</title>
+      <link>https://nyobemichel.me/categories/cybersecurity/</link>
+      <pubDate>Mon, 18 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/cybersecurity/</guid>
       <description></description>
     </item>
     <item>
       <title>AD Enumeration</title>
       <link>https://nyobemichel.me/categories/ad-enumeration/</link>
-      <pubDate>Sun, 03 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 03 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/categories/ad-enumeration/</guid>
       <description></description>
     </item>
     <item>
       <title>Offensive Security</title>
       <link>https://nyobemichel.me/categories/offensive-security/</link>
-      <pubDate>Sun, 03 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 03 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/categories/offensive-security/</guid>
       <description></description>
     </item>
     <item>
       <title>Tools</title>
       <link>https://nyobemichel.me/categories/tools/</link>
-      <pubDate>Sun, 03 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 03 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/categories/tools/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Formation</title>
+      <link>https://nyobemichel.me/categories/formation/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/formation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sécurité Défensive</title>
+      <link>https://nyobemichel.me/categories/s%C3%A9curit%C3%A9-d%C3%A9fensive/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/s%C3%A9curit%C3%A9-d%C3%A9fensive/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sécurité Offensive</title>
+      <link>https://nyobemichel.me/categories/s%C3%A9curit%C3%A9-offensive/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/s%C3%A9curit%C3%A9-offensive/</guid>
       <description></description>
     </item>
     <item>
       <title>CPTS HTB</title>
       <link>https://nyobemichel.me/categories/cpts-htb/</link>
-      <pubDate>Mon, 30 Jun 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/categories/cpts-htb/</guid>
       <description></description>
     </item>
     <item>
-      <title>Enumeration</title>
-      <link>https://nyobemichel.me/categories/enumeration/</link>
-      <pubDate>Sat, 21 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/categories/enumeration/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Blog</title>
-      <link>https://nyobemichel.me/categories/blog/</link>
-      <pubDate>Mon, 12 May 2025 10:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/categories/blog/</guid>
+      <title>Methodologie</title>
+      <link>https://nyobemichel.me/categories/methodologie/</link>
+      <pubDate>Tue, 06 May 2025 15:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/methodologie/</guid>
       <description></description>
     </item>
     <item>
@@ -162,17 +302,10 @@
       <description></description>
     </item>
     <item>
-      <title>Active Directory</title>
-      <link>https://nyobemichel.me/categories/active-directory/</link>
-      <pubDate>Mon, 05 May 2025 19:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/categories/active-directory/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Writeup</title>
-      <link>https://nyobemichel.me/categories/writeup/</link>
-      <pubDate>Sat, 03 May 2025 20:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/categories/writeup/</guid>
+      <title>Certification</title>
+      <link>https://nyobemichel.me/categories/certification/</link>
+      <pubDate>Tue, 29 Apr 2025 20:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/categories/certification/</guid>
       <description></description>
     </item>
   </channel>

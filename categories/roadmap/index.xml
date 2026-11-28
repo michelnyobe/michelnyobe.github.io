@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Roadmap on larass0x04</title>
+    <link>https://nyobemichel.me/categories/roadmap/</link>
+    <description>Recent content in Roadmap on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Sat, 01 Aug 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/categories/roadmap/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPTS</title>
+      <link>https://nyobemichel.me/posts/roadmap/cpts/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/roadmap/cpts/</guid>
+      <description>&lt;h1 id=&#34;introduction-et-base-ok&#34;&gt;Introduction et base ok&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Penetration Testing Process  ok&lt;/li&gt;
+&lt;li&gt;Getting Started ok&lt;/li&gt;
+&lt;li&gt;Introduction to Networking ok&lt;/li&gt;
+&lt;li&gt;Linux Fundamentals ok&lt;/li&gt;
+&lt;li&gt;Windows Fundamentals ok&lt;/li&gt;
+&lt;li&gt;Introduction to Windows CLI&lt;/li&gt;
+&lt;li&gt;Introduction to Active Directory ok&lt;/li&gt;
+&lt;li&gt;Introduction to Web Applications ok&lt;/li&gt;
+&lt;li&gt;Web Requests ok&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;reconnaissance-et-enumeration-ok&#34;&gt;Reconnaissance et enumeration ok&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Network Enumeration with Nmap ok&lt;/li&gt;
+&lt;li&gt;Footprinting ok&lt;/li&gt;
+&lt;li&gt;Information Gathering - Web Edition ok&lt;/li&gt;
+&lt;li&gt;File Transfers ok&lt;/li&gt;
+&lt;li&gt;Vulnerability Assessment ok&lt;/li&gt;
+&lt;li&gt;Shells &amp;amp; Payloads ok&lt;/li&gt;
+&lt;li&gt;Using the Metasploit Framework ok&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;exploitation--mouvement-latéral&#34;&gt;Exploitation &amp;amp; Mouvement Latéral&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Password Attacks&lt;/li&gt;
+&lt;li&gt;Attacking Common Services ok&lt;/li&gt;
+&lt;li&gt;Pivoting, Tunneling, and Port Forwarding&lt;/li&gt;
+&lt;li&gt;Active Directory Enumeration &amp;amp; Attacks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;web-exploitation&#34;&gt;Web Exploitation&lt;/h1&gt;
+&lt;p&gt;Using Web Proxies
+21. Attacking Web Applications with Ffuf
+22. Login Brute Forcing
+23. SQL Injection Fundamentals ok
+24. SQLMap Essentials
+25. Cross-Site Scripting (XSS)
+26. File Inclusion
+27. File Upload Attacks
+28. Command Injections
+29. Web Attacks
+30. Attacking Common Applications&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Active Directory - Hacking</title>
+      <link>https://nyobemichel.me/posts/roadmap/active-directory---hacking/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/roadmap/active-directory---hacking/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AWS - Hacking</title>
+      <link>https://nyobemichel.me/posts/roadmap/aws---hacking/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/roadmap/aws---hacking/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Web Hacking</title>
+      <link>https://nyobemichel.me/posts/roadmap/web-hacking/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/roadmap/web-hacking/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

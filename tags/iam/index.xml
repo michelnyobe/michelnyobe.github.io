@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>IAM on larass0x04</title>
+    <link>https://nyobemichel.me/tags/iam/</link>
+    <description>Recent content in IAM on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Fri, 01 Aug 2025 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/tags/iam/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AWS Attack and Defense: Stratégies offensives et défensives dans le cloud</title>
+      <link>https://nyobemichel.me/posts/formations/aws-attack-and-defense/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/aws-attack-and-defense/</guid>
+      <description>Explorez les techniques d&amp;rsquo;attaque et de défense sur AWS : reconnaissance, exploitation, élévation de privilèges, détection et mitigation.</description>
+    </item>
+    <item>
+      <title>Azure Labs</title>
+      <link>https://nyobemichel.me/posts/azure/labs/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/labs/</guid>
+      <description>Labs pratiques sur Azure pour la sécurité, l&amp;rsquo;IAM.</description>
+    </item>
+    <item>
+      <title>Azure managed identities</title>
+      <link>https://nyobemichel.me/posts/azure/azure-managed-identities/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/azure-managed-identities/</guid>
+      <description>Azure managed identities</description>
+    </item>
+    <item>
+      <title>Conditional Access</title>
+      <link>https://nyobemichel.me/posts/azure/conditional-access/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/conditional-access/</guid>
+      <description>Pendant longtemps, la sécurité informatique des entreprises reposait sur un modèle simple : le périmètre réseau.</description>
+    </item>
+  </channel>
+</rss>

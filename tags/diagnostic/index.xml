@@ -12,12 +12,12 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Mon, 18 Aug 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 18 Aug 2025 10:00:00 +0200</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/diagnostic/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Comprendre Azure Network Watcher : Supervision, Diagnostic et Analyse du Trafic</title>
       <link>https://nyobemichel.me/posts/azure/network-watcher/</link>
-      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 18 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/azure/network-watcher/</guid>
       <description>Un guide complet sur Azure Network Watcher : supervision du réseau, outils de diagnostic et analyse du trafic pour mieux surveiller et sécuriser vos environnements IaaS.</description>
     </item>

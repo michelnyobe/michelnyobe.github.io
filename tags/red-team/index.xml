@@ -12,54 +12,278 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Tue, 02 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0100</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/red-team/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Burpsuite</title>
-      <link>https://nyobemichel.me/posts/outils/burpsuite/</link>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/posts/outils/burpsuite/</guid>
-      <description>&lt;h1 id=&#34;web-fuzzer&#34;&gt;Web fuzzer&lt;/h1&gt;
-&lt;h2 id=&#34;burp-intruder&#34;&gt;Burp Intruder&lt;/h2&gt;</description>
+      <title>Introduction au Red Teaming</title>
+      <link>https://nyobemichel.me/posts/redteam/introduction-au-red-teaming/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/redteam/introduction-au-red-teaming/</guid>
+      <description>Le Red Teaming est le processus d&amp;rsquo;utilisation de tactiques, de techniques et de procédures (TTP) pour imiter une menace réelle, dans le but de mesurer…</description>
+    </item>
+    <item>
+      <title>logiciels malveillants</title>
+      <link>https://nyobemichel.me/posts/redteam/logiciels-malveillants/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/redteam/logiciels-malveillants/</guid>
+      <description>La plupart de ses membres ne sont plus utilisés, mais les deux plus importants sont</description>
+    </item>
+    <item>
+      <title>Nexus </title>
+      <link>https://nyobemichel.me/posts/machine/nexus---htb/</link>
+      <pubDate>Wed, 12 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/machine/nexus---htb/</guid>
+      <description>&lt;h1 id=&#34;service-enumeration-research&#34;&gt;Service Enumeration Research&lt;/h1&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;o&#34;&gt;==&lt;/span&gt;nmap -sC -sV 10.129.96.150 -vv -Pn &amp;gt; nmap.txt&lt;span class=&#34;o&#34;&gt;==&lt;/span&gt;  
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;22/tcp open  ssh     syn-ack ttl &lt;span class=&#34;m&#34;&gt;63&lt;/span&gt; OpenSSH 9.6p1 Ubuntu 3ubuntu13.16 &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;Ubuntu Linux&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; protocol 2.0&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;80/tcp open  http    syn-ack ttl &lt;span class=&#34;m&#34;&gt;63&lt;/span&gt; nginx 1.24.0 &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;Ubuntu&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;credentials&#34;&gt;Credentials&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;mailto:j.matthew@nexus.htb&#34;&gt;j.matthew@nexus.htb&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;ad-enumeration-research&#34;&gt;AD Enumeration Research&lt;/h1&gt;
+&lt;h2 id=&#34;web-enumeration&#34;&gt;WEb Enumeration&lt;/h2&gt;
+&lt;p&gt;nexus.htb&lt;/p&gt;
+&lt;p&gt;![[Pasted image 20260812124819.png]]&lt;/p&gt;
+&lt;h2 id=&#34;enumération-des-noms-de-domaines&#34;&gt;Enumération des noms de domaines&lt;/h2&gt;</description>
+    </item>
+    <item>
+      <title>CHaine d&#39;attaque</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/chaine-dattaque/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/chaine-dattaque/</guid>
+      <description>Utilisation de CrackMapExec avec des identifiants valides</description>
+    </item>
+    <item>
+      <title>infrastructure C2</title>
+      <link>https://nyobemichel.me/posts/redteam/infrastructure-c2/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/redteam/infrastructure-c2/</guid>
+      <description>teamserver Votre nom : Service Admin Your server&amp;rsquo;s name : mgmt-core-01 Nom d&amp;rsquo;utilisateur : svcmgmt Mot de passe : looooooodddd</description>
     </item>
     <item>
       <title>Abuse GPO</title>
       <link>https://nyobemichel.me/posts/activedirectory/abuse-gpo/</link>
       <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/abuse-gpo/</guid>
-      <description>&lt;h2 id=&#34;1-introduction&#34;&gt;1. Introduction&lt;/h2&gt;
-&lt;p&gt;Active Directory (AD) reste, en 2026, le pilier de l&amp;rsquo;authentification et de l&amp;rsquo;autorisation dans la majorité des entreprises. Au cœur de cette infrastructure, les &lt;strong&gt;Group Policy Objects (GPO)&lt;/strong&gt; offrent aux administrateurs un mécanisme centralisé pour pousser des configurations à des milliers de machines en quelques minutes : déploiement logiciel, scripts de démarrage, paramètres de sécurité, tâches planifiées, modifications de registre, etc.
-Cette puissance fait des GPO un vecteur d&amp;rsquo;attaque redoutable. Une seule délégation mal configurée , un héritage de helpdesk, un oubli post-migration, un script legacy  peut transformer un compte utilisateur sans aucun privilège apparent en **Domain Admin **. Pire encore : l&amp;rsquo;attaque se déroule via des mécanismes natifs et légitimes du système, ce qui rend la détection extrêmement difficile sans une instrumentation adéquate.&lt;/p&gt;</description>
+      <description>Active Directory (AD) reste, en 2026, le pilier de l&amp;rsquo;authentification et de l&amp;rsquo;autorisation dans la majorité des entreprises.</description>
     </item>
     <item>
-      <title>Abuse GPO</title>
-      <link>https://nyobemichel.me/posts/soc/gestion-des-incidents/</link>
+      <title>Abusing Active Directory ACLs</title>
+      <link>https://nyobemichel.me/posts/activedirectory/abusing-active-directory-acls/</link>
       <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/posts/soc/gestion-des-incidents/</guid>
-      <description>Une vue d&amp;rsquo;ensemble structurée des prérequis et méthodologies à maîtriser avant de réaliser un test d’intrusion.</description>
+      <guid>https://nyobemichel.me/posts/activedirectory/abusing-active-directory-acls/</guid>
+      <description>exploitation des vulnérabilités du contrôle d&amp;rsquo;accès Windows/Active Directory pour l&amp;rsquo;élévation des privilèges, la persistance et les mouvements latéraux.</description>
+    </item>
+    <item>
+      <title>AD Red Team</title>
+      <link>https://nyobemichel.me/posts/activedirectory/certified-ad-red-team-specialist/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/certified-ad-red-team-specialist/</guid>
+      <description>&lt;h1 id=&#34;introduction-ad&#34;&gt;introduction AD&lt;/h1&gt;
+&lt;h1 id=&#34;active-directory-securite&#34;&gt;Active directory securite&lt;/h1&gt;
+&lt;h4 id=&#34;schema--global-catalog-ntds-abuse&#34;&gt;Schema , Global catalog NTDS Abuse&lt;/h4&gt;
+&lt;h1 id=&#34;active-directory-certificate-service&#34;&gt;Active Directory Certificate Service&lt;/h1&gt;
+&lt;h1 id=&#34;exchange-server&#34;&gt;Exchange Server&lt;/h1&gt;
+&lt;h1 id=&#34;lab&#34;&gt;lab&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.cloudns.net/blog/reverse-dns-ptr-record/&#34;&gt;https://www.cloudns.net/blog/reverse-dns-ptr-record/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ADCS Attack</title>
+      <link>https://nyobemichel.me/posts/activedirectory/adcs-attack/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/adcs-attack/</guid>
+      <description>AD CS est un rôle serveur qui fonctionne comme l&amp;rsquo;implémentation de l&amp;rsquo;infrastructure à clés publiques PKI de Microsoft.</description>
+    </item>
+    <item>
+      <title>Attaque AD</title>
+      <link>https://nyobemichel.me/posts/activedirectory/attaquesad/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/attaquesad/</guid>
+      <description>&lt;p&gt;je vais lister quelques attaues AD&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;[[Enumeration Active Directory]]&lt;/li&gt;
+&lt;li&gt;[[Kerberoasting]]&lt;/li&gt;
+&lt;li&gt;[[AS-REP roasting]]&lt;/li&gt;
+&lt;li&gt;[[Overpass-the-Hash]]&lt;/li&gt;
+&lt;li&gt;[[Pass-the-Ticket]]&lt;/li&gt;
+&lt;li&gt;[[Golden Ticket]]&lt;/li&gt;
+&lt;li&gt;[[Silver Ticket]]&lt;/li&gt;
+&lt;li&gt;[[Skeleton Key]]&lt;/li&gt;
+&lt;li&gt;[[Kerberos Delegation Abuse]]
+-[[Unconstrained Delegation]]
+&lt;ul&gt;
+&lt;li&gt;[[Constrained Delegation]]&lt;/li&gt;
+&lt;li&gt;[[Resource-Based Constrained Delegation]] (RBCD)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;[[Pass-The-Hash]]&lt;/li&gt;
+&lt;li&gt;NTLM Relay&lt;/li&gt;
+&lt;li&gt;SMB Relay&lt;/li&gt;
+&lt;li&gt;LDAP Relay&lt;/li&gt;
+&lt;li&gt;HTTP Relay&lt;/li&gt;
+&lt;li&gt;SMB Signing bypass&lt;/li&gt;
+&lt;li&gt;Password spraying&lt;/li&gt;
+&lt;li&gt;Brute force (rare en réel mais conceptuellement)&lt;/li&gt;
+&lt;li&gt;Credential dumping&lt;/li&gt;
+&lt;li&gt;Token impersonation&lt;/li&gt;
+&lt;li&gt;SID History abuse&lt;/li&gt;
+&lt;li&gt;Service Account abuse&lt;/li&gt;
+&lt;li&gt;Local Admin password reuse&lt;/li&gt;
+&lt;li&gt;LAPS misconfiguration abuse&lt;/li&gt;
+&lt;li&gt;DCSync&lt;/li&gt;
+&lt;li&gt;DCShadow&lt;/li&gt;
+&lt;li&gt;NTDS.dit extraction&lt;/li&gt;
+&lt;li&gt;SYSTEM hive abuse&lt;/li&gt;
+&lt;li&gt;SYSVOL abuse&lt;/li&gt;
+&lt;li&gt;GPP Passwords&lt;/li&gt;
+&lt;li&gt;AD database offline extraction&lt;/li&gt;
+&lt;li&gt;GPO abuse&lt;/li&gt;
+&lt;li&gt;Modification de scripts de logon&lt;/li&gt;
+&lt;li&gt;Scheduled tasks via GPO&lt;/li&gt;
+&lt;li&gt;Startup scripts malveillants&lt;/li&gt;
+&lt;li&gt;Abuse des permissions GPO&lt;/li&gt;
+&lt;li&gt;Forest Trust abuse&lt;/li&gt;
+&lt;li&gt;External Trust abuse&lt;/li&gt;
+&lt;li&gt;Child → Parent escalation&lt;/li&gt;
+&lt;li&gt;SID Filtering bypass&lt;/li&gt;
+&lt;li&gt;Trust account compromise&lt;/li&gt;
+&lt;li&gt;SMB lateral movement&lt;/li&gt;
+&lt;li&gt;WMI lateral movement&lt;/li&gt;
+&lt;li&gt;WinRM lateral movement&lt;/li&gt;
+&lt;li&gt;PsExec-like techniques&lt;/li&gt;
+&lt;li&gt;RDP abuse&lt;/li&gt;
+&lt;li&gt;Scheduled Tasks remote&lt;/li&gt;
+&lt;li&gt;Service creation abuse&lt;/li&gt;
+&lt;li&gt;Golden Ticket persistence&lt;/li&gt;
+&lt;li&gt;ACL backdoor&lt;/li&gt;
+&lt;li&gt;GPO persistence&lt;/li&gt;
+&lt;li&gt;AdminSDHolder abuse&lt;/li&gt;
+&lt;li&gt;Shadow Credentials persistence&lt;/li&gt;
+&lt;li&gt;Service account persistence&lt;/li&gt;
+&lt;li&gt;DCShadow persistence&lt;/li&gt;
+&lt;li&gt;Living Off The Land (LOLBins)&lt;/li&gt;
+&lt;li&gt;Bypass AMSI&lt;/li&gt;
+&lt;li&gt;Bypass PowerShell logging&lt;/li&gt;
+&lt;li&gt;Evasion EDR via AD paths&lt;/li&gt;
+&lt;li&gt;Time-based attacks&lt;/li&gt;
+&lt;li&gt;Token manipulation&lt;/li&gt;
+&lt;li&gt;[[BadSuccessor]]&lt;/li&gt;
+&lt;li&gt;[[Bypassing WDECK]]&lt;/li&gt;
+&lt;li&gt;[[DPAPI abuse]]&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Dcsync Attaque</title>
       <link>https://nyobemichel.me/posts/activedirectory/dcsync-attaque/</link>
       <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/dcsync-attaque/</guid>
-      <description>&lt;h3 id=&#34;quest-ce-que-dcsync-&#34;&gt;Qu&amp;rsquo;est-ce que DCSync ?&lt;/h3&gt;
-&lt;p&gt;DCSync est une technique d&amp;rsquo;attaque post-exploitation qui permet à un attaquant de &lt;strong&gt;récupérer les hashes de mots de passe&lt;/strong&gt; (NTLM, Kerberos keys, historiques) de &lt;strong&gt;n&amp;rsquo;importe quel compte&lt;/strong&gt; d&amp;rsquo;un domaine Active Directory — y compris le compte ultime : &lt;strong&gt;krbtgt&lt;/strong&gt; — sans jamais exécuter de code sur un contrôleur de domaine.&lt;/p&gt;
-&lt;p&gt;L&amp;rsquo;attaque a été popularisée par Benjamin Delpy (auteur de Mimikatz) et Vincent Le Toux en 2015. Son originalité : elle ne nécessite &lt;strong&gt;aucun accès physique ou RDP&lt;/strong&gt; sur le DC. L&amp;rsquo;attaquant se fait passer pour un contrôleur de domaine légitime et demande une réplication.&lt;/p&gt;</description>
+      <description>DCSync est une technique d&amp;rsquo;attaque post-exploitation qui permet à un attaquant de récupérer les hashes de mots de passe (NTLM, Kerberos keys, historiques) de…</description>
+    </item>
+    <item>
+      <title>Delegation Kerberos</title>
+      <link>https://nyobemichel.me/posts/activedirectory/delegation-kerberos/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/delegation-kerberos/</guid>
+      <description>La délégation Kerberos est un paramètre de délégation qui permet aux applications de demander des informations d’identification d’accès à l’utilisateur final…</description>
+    </item>
+    <item>
+      <title>Enumeration linux AD</title>
+      <link>https://nyobemichel.me/posts/activedirectory/enumeration-linux-ad/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/enumeration-linux-ad/</guid>
+      <description>Les services de domaine Active Directory (AD DS) et leurs services associés constituent la base des réseaux d&amp;rsquo;entreprise exécutant des systèmes d&amp;rsquo;exploitation…</description>
+    </item>
+    <item>
+      <title>evasion AV-EDR</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/techniques-pratiques-d%C3%A9vasion-av-edr/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/techniques-pratiques-d%C3%A9vasion-av-edr/</guid>
+      <description>La détection basée sur les signatures s’appuie sur des modèles connus de code malveillant (chaînes binaires, hachages ou séquences d’instructions spécifiques)…</description>
+    </item>
+    <item>
+      <title>Golden ticket</title>
+      <link>https://nyobemichel.me/posts/activedirectory/golden-ticket/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/golden-ticket/</guid>
+      <description>L&amp;rsquo;attaque Golden Ticket permet aux attaquants de falsifier et de signer des TGT en utilisant le hachage du mot de passe du compte krbtgt.</description>
+    </item>
+    <item>
+      <title>intoduction Antivirus</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/introduction-antivirus/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/introduction-antivirus/</guid>
+      <description>La détection dynamique est une approche plus avancée et plus complexe que la détection statique.</description>
+    </item>
+    <item>
+      <title>Introduction a EDR</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/introduction-a-edr/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/introduction-a-edr/</guid>
+      <description>Endpoint Detection and Response ( EDR ) est une solution de sécurité conçue pour surveiller, détecter et contrer les menaces avancées au niveau des terminaux.</description>
+    </item>
+    <item>
+      <title>Introduction Active Directory</title>
+      <link>https://nyobemichel.me/posts/activedirectory/introduction-active-directory/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/introduction-active-directory/</guid>
+      <description>Active Directory Domain Services (AD DS) et ses services connexes constituent la base des réseaux d’entreprise qui exécutent des systèmes d’exploitation…</description>
+    </item>
+    <item>
+      <title>kerberoasting ciblé</title>
+      <link>https://nyobemichel.me/posts/activedirectory/kerberoasting-cibl%C3%A9/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/kerberoasting-cibl%C3%A9/</guid>
+      <description>Cet abus peut survenir lors du contrôle d&amp;rsquo;un objet doté d&amp;rsquo;un GenericAll, GenericWrdddtechnique est appelée Kerberoasting ciblé.Cet abus peut survenir lors du…</description>
+    </item>
+    <item>
+      <title>Learn Active directory</title>
+      <link>https://nyobemichel.me/posts/activedirectory/learn-active-directory/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/learn-active-directory/</guid>
+      <description>creer un controller de domaine creer des maitre d&amp;rsquo;operation creation des objets securité dans active directory les forets dans AD creation des certificats</description>
+    </item>
+    <item>
+      <title>Obfuscation principe</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/obfuscation-principe/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/obfuscation-principe/</guid>
+      <description>L&amp;rsquo;obfuscation est largement utilisée dans de nombreux domaines liés aux logiciels pour protéger la propriété intellectuelle ( PI ) et d&amp;rsquo;autres informations…</description>
+    </item>
+    <item>
+      <title>pass the hash</title>
+      <link>https://nyobemichel.me/posts/activedirectory/pass-the-hash/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/pass-the-hash/</guid>
+      <description>L&amp;rsquo;attaque « Pass the Hash » est répandue dans les environnements Windows.</description>
+    </item>
+    <item>
+      <title>pass the ticket</title>
+      <link>https://nyobemichel.me/posts/activedirectory/pass-the-ticket/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/pass-the-ticket/</guid>
+      <description>Dans cette attaque, nous utilisons un ticket Kerberos volé pour nous déplacer latéralement au lieu d&amp;rsquo;un hash de mot de passe NTLM.</description>
+    </item>
+    <item>
+      <title>windows internal</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/windows-internal/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/windows-internal/</guid>
+      <description>La mémoire virtuelle est un élément essentiel du fonctionnement interne de Windows et de ses interactions.</description>
     </item>
     <item>
       <title>BloodHound v8</title>
       <link>https://nyobemichel.me/posts/articles/bloodhound-v8/</link>
-      <pubDate>Sun, 03 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 03 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/articles/bloodhound-v8/</guid>
       <description>Explore BloodHound v8, an advanced Active Directory mapping tool used by Red Teams to identify attack paths. Discover its setup, graph-based architecture, and new security and management features.</description>
     </item>
     <item>
-      <title>Prérequis pour un test de pénétration part1</title>
-      <link>https://nyobemichel.me/posts/pr%C3%A9requis-pour-un-test-de-p%C3%A9n%C3%A9tration/</link>
-      <pubDate>Tue, 06 May 2025 10:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/posts/pr%C3%A9requis-pour-un-test-de-p%C3%A9n%C3%A9tration/</guid>
-      <description>Une vue d&amp;rsquo;ensemble structurée des prérequis et méthodologies à maîtriser avant de réaliser un test d’intrusion.</description>
+      <title>AWS Attack and Defense: Stratégies offensives et défensives dans le cloud</title>
+      <link>https://nyobemichel.me/posts/formations/aws-attack-and-defense/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/aws-attack-and-defense/</guid>
+      <description>Explorez les techniques d&amp;rsquo;attaque et de défense sur AWS : reconnaissance, exploitation, élévation de privilèges, détection et mitigation.</description>
     </item>
   </channel>
 </rss>

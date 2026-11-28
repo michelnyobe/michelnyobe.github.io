@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Labs on larass0x04</title>
+    <link>https://nyobemichel.me/categories/labs/</link>
+    <description>Recent content in Labs on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Wed, 02 Sep 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/categories/labs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Certified Active Directory PenTest (CADP)</title>
+      <link>https://nyobemichel.me/posts/labs/certified-active-directory-pentest-cadp/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/certified-active-directory-pentest-cadp/</guid>
+      <description>Bienvenue dans le laboratoire CADP — un environnement de test d’intrusion Active Directory multi-forêts conçu pour simuler un réseau d’entreprise réel.</description>
+    </item>
+    <item>
+      <title>Lab automatisé</title>
+      <link>https://nyobemichel.me/posts/labs/lab-automatis%C3%A9/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/lab-automatis%C3%A9/</guid>
+      <description>Infrastructure as Code (IaC) — le cœur de l&amp;rsquo;automatisation.</description>
+    </item>
+    <item>
+      <title>AD</title>
+      <link>https://nyobemichel.me/posts/labs/ad/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/ad/</guid>
+      <description>nous avons mis sur une vm un parefeu OPNSense ip add : 10.10.0.10 nom : DC01</description>
+    </item>
+    <item>
+      <title>TP - IRIS</title>
+      <link>https://nyobemichel.me/posts/labs/tp---iris/</link>
+      <pubDate>Mon, 20 Apr 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/tp---iris/</guid>
+      <description>ip : 192.168.17.136 system : windows server 2019 nom du domaine : nyom.local</description>
+    </item>
+    <item>
+      <title>lab - AD</title>
+      <link>https://nyobemichel.me/posts/labs/lab---ad/</link>
+      <pubDate>Wed, 08 Apr 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/lab---ad/</guid>
+      <description>nom du domaine : nyoma.local departement / OU</description>
+    </item>
+    <item>
+      <title>AD lab</title>
+      <link>https://nyobemichel.me/posts/labs/ad-lab-live---pirates/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/ad-lab-live---pirates/</guid>
+      <description>&lt;h1 id=&#34;enumeration&#34;&gt;Enumeration&lt;/h1&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;nmap -sn 10.2.10.0/24
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;10.2.10.10
+10.2.10.11
+10.2.10.12
+10.2.10.13
+10.2.10.99
+10.2.10.254&lt;/p&gt;
+&lt;h1 id=&#34;blackpearl&#34;&gt;BLACKPEARL&lt;/h1&gt;
+&lt;p&gt;ip : 10.2.10.10&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>canto</title>
+      <link>https://nyobemichel.me/posts/labs/vulnerable-canto-wordpress-plugin/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/vulnerable-canto-wordpress-plugin/</guid>
+      <description>En tant que membre de l&amp;rsquo;équipe rouge de Secure Corp, votre mission est d&amp;rsquo;exploiter une vulnérabilité dans un plugin WordPress utilisé pour la gestion des…</description>
+    </item>
+    <item>
+      <title>CRTA - Cyberwarfare</title>
+      <link>https://nyobemichel.me/posts/labs/crta----cyberwarfare/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/crta----cyberwarfare/</guid>
+      <description>L&amp;rsquo;objectif principal de cette opération Red Team est d&amp;rsquo;évaluer la sécurité de l&amp;rsquo;environnement de l&amp;rsquo;entreprise.</description>
+    </item>
+    <item>
+      <title>Mailseervice</title>
+      <link>https://nyobemichel.me/posts/labs/mailservice/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/mailservice/</guid>
+      <description>Kali Jump machine: Server: 10.0.5.200 User: red Password: I&amp;rsquo;mthebest</description>
+    </item>
+    <item>
+      <title>Prolab - Mythical</title>
+      <link>https://nyobemichel.me/posts/labs/pro-lab-mythical-htb/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/pro-lab-mythical-htb/</guid>
+      <description>Ce laboratoire de l&amp;rsquo;opérateur I de l&amp;rsquo;équipe rouge exposera les joueurs à</description>
+    </item>
+    <item>
+      <title>SUMMUS</title>
+      <link>https://nyobemichel.me/posts/labs/summus/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/summus/</guid>
+      <description>Notre laboratoire de certification est structuré pour tester les compétences pratiques et stratégiques requises pour fonctionner comme un véritable laboratoire…</description>
+    </item>
+    <item>
+      <title>Trust Bank Breach</title>
+      <link>https://nyobemichel.me/posts/labs/trust-bank-breach/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/trust-bank-breach/</guid>
+      <description>In this Red Team exercise, students will simulate a financially motivated Advanced Persistent Threat (APT) attack against &amp;ldquo;Trust Bank,&amp;rdquo; aiming to compromise…</description>
+    </item>
+    <item>
+      <title>Infrastructure d&#39;entreprise</title>
+      <link>https://nyobemichel.me/posts/labs/infrastructure-dentreprise-lab/</link>
+      <pubDate>Thu, 21 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/infrastructure-dentreprise-lab/</guid>
+      <description>Ton lab avec 2 forêts + trust est parfait pour ça.</description>
+    </item>
+  </channel>
+</rss>

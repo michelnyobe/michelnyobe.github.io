@@ -12,14 +12,42 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Fri, 18 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Aug 2025 10:00:00 +0200</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/hacking/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AWS Attack and Defense: Stratégies offensives et défensives dans le cloud</title>
+      <link>https://nyobemichel.me/posts/formations/aws-attack-and-defense/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/aws-attack-and-defense/</guid>
+      <description>Explorez les techniques d&amp;rsquo;attaque et de défense sur AWS : reconnaissance, exploitation, élévation de privilèges, détection et mitigation.</description>
+    </item>
     <item>
       <title>Azure Hacking</title>
       <link>https://nyobemichel.me/posts/roadmap/azure-hacking/</link>
-      <pubDate>Fri, 18 Jul 2025 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Jul 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/roadmap/azure-hacking/</guid>
       <description>Azure Hacking</description>
+    </item>
+    <item>
+      <title>Azure managed identities</title>
+      <link>https://nyobemichel.me/posts/azure/azure-managed-identities/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/azure-managed-identities/</guid>
+      <description>Azure managed identities</description>
+    </item>
+    <item>
+      <title>Conditional Access</title>
+      <link>https://nyobemichel.me/posts/azure/conditional-access/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/conditional-access/</guid>
+      <description>Pendant longtemps, la sécurité informatique des entreprises reposait sur un modèle simple : le périmètre réseau.</description>
+    </item>
+    <item>
+      <title>Key Vault hacking</title>
+      <link>https://nyobemichel.me/posts/azure/hacking-key-vault/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/hacking-key-vault/</guid>
+      <description>key vault</description>
     </item>
   </channel>
 </rss>

@@ -12,56 +12,204 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Mon, 18 Aug 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 12 Nov 2026 10:00:00 +0100</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/azure/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>identité dans Microsoft Entra ID</title>
+      <link>https://nyobemichel.me/posts/azure/identit%C3%A9-dans-microsoft-entra-id/</link>
+      <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/identit%C3%A9-dans-microsoft-entra-id/</guid>
+      <description>La dernière section ouvre le concept de Confiance Zéro et la façon dont elle doit être appliquée à vos solutions d’identité</description>
+    </item>
+    <item>
+      <title>Mise en œuvre d&#39;une solution de gestion des identités</title>
+      <link>https://nyobemichel.me/posts/labs/lab-1-mise-en-%C5%93uvre-dune-solution-de-gestion-des-identit%C3%A9s/</link>
+      <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/lab-1-mise-en-%C5%93uvre-dune-solution-de-gestion-des-identit%C3%A9s/</guid>
+      <description>&lt;h3 id=&#34;exercice-1---créer-un-nouvel-utilisateur-et-tester-ses-droits-dadministrateur-dapplication&#34;&gt;Exercice 1 - Créer un nouvel utilisateur et tester ses droits d&amp;rsquo;administrateur d&amp;rsquo;application&lt;/h3&gt;
+&lt;h4 id=&#34;tâche-1---ajouter-un-nouvel-utilisateur&#34;&gt;Tâche 1 - Ajouter un nouvel utilisateur&lt;/h4&gt;</description>
+    </item>
+    <item>
+      <title>AD FS</title>
+      <link>https://nyobemichel.me/posts/azure/active-directory-federation-services-ad-fs/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/active-directory-federation-services-ad-fs/</guid>
+      <description>Les services de fédération Active Directory (AD FS) permettent la gestion des identités et des accès fédérés en partageant les identités numériques et les…</description>
+    </item>
+    <item>
+      <title>Authentification sans mot de passe</title>
+      <link>https://nyobemichel.me/posts/azure/authentification-sans-mot-de-passe-pour-microsoft-entra-id/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/authentification-sans-mot-de-passe-pour-microsoft-entra-id/</guid>
+      <description>Chaque organisation a des besoins différents en matière d&amp;rsquo;authentification.</description>
+    </item>
+    <item>
+      <title>AZ-500</title>
+      <link>https://nyobemichel.me/posts/azure/s%C3%A9curiser-la-mise-en-r%C3%A9seau---az-500/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/s%C3%A9curiser-la-mise-en-r%C3%A9seau---az-500/</guid>
+      <description>Le réseau virtuel Azure est un service qui fournit le bloc de construction fondamental de votre réseau privé dans Azure.</description>
+    </item>
+    <item>
+      <title>Azure Kubernetes Service</title>
+      <link>https://nyobemichel.me/posts/azure/azure-kubernetes-service/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/azure-kubernetes-service/</guid>
+      <description>Azure Kubernetes Service (AKS) est un service Kubernetes managé permettant de déployer et de gérer des applications conteneurisées.</description>
+    </item>
+    <item>
+      <title>Azure RBAC</title>
+      <link>https://nyobemichel.me/posts/azure/azure-rbac/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/azure-rbac/</guid>
+      <description>Le contrôle RBAC Azure est un système d’autorisation basé sur Azure Resource Manager qui permet une gestion affinée de l’accès aux ressources Azure.</description>
+    </item>
+    <item>
+      <title>Enumeration Azure</title>
+      <link>https://nyobemichel.me/posts/azure/enumeration---azure/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/enumeration---azure/</guid>
+      <description>Conn tez-vous au portail Azure après avoir effectué des attaques réussies</description>
+    </item>
+    <item>
+      <title>Gouvernance de Microsoft Entra ID</title>
+      <link>https://nyobemichel.me/posts/azure/gouvernance-de-microsoft-entra-id/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/gouvernance-de-microsoft-entra-id/</guid>
+      <description>Microsoft Entra ID Governance est une solution de gouvernance des identités qui permet aux organisations d&amp;rsquo;améliorer leur productivité, de renforcer leur…</description>
+    </item>
+    <item>
+      <title>identité et l&#39;accès avec Entra</title>
+      <link>https://nyobemichel.me/posts/azure/identit%C3%A9s-et-lacc%C3%A8s-avec-microsoft-entra/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/identit%C3%A9s-et-lacc%C3%A8s-avec-microsoft-entra/</guid>
+      <description>Pour afficher les utilisateurs Microsoft Entra, sélectionnez l&amp;rsquo; entrée « Utilisateurs » sous « Identité », puis ouvrez la vue « Tous les utilisateurs » .</description>
+    </item>
+    <item>
+      <title>methode de connexion Azure</title>
+      <link>https://nyobemichel.me/posts/azure/methode-de-connexion-azure/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/methode-de-connexion-azure/</guid>
+      <description>La synchronisation du hachage du mot de passe est l&amp;rsquo;une des méthodes de connexion utilisées pour obtenir une identité hybride.</description>
+    </item>
+    <item>
+      <title>Microsoft entra Cloud sync</title>
+      <link>https://nyobemichel.me/posts/azure/microsoft-entra-cloud-sync/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/microsoft-entra-cloud-sync/</guid>
+      <description>Microsoft Entra Cloud Sync est une nouvelle offre Microsoft conçue pour répondre à vos besoins en matière d&amp;rsquo;identité hybride et synchroniser vos utilisateurs…</description>
+    </item>
+    <item>
+      <title>Microsoft Entra connect</title>
+      <link>https://nyobemichel.me/posts/azure/microsoft-entra-connect/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/microsoft-entra-connect/</guid>
+      <description>Microsoft Entra Connect est une application Microsoft sur site conçue pour répondre à vos objectifs d’identité hybride.</description>
+    </item>
+    <item>
+      <title>Microsoft Entra PIM</title>
+      <link>https://nyobemichel.me/posts/azure/microsoft-entra-privileged-identity-management/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/microsoft-entra-privileged-identity-management/</guid>
+      <description>La gestion des identités privilégiées (Privileged Identity Management) permet l&amp;rsquo;activation des rôles en fonction du temps et des approbations afin de réduire…</description>
+    </item>
+    <item>
+      <title>Microsoft Entra Verified ID</title>
+      <link>https://nyobemichel.me/posts/azure/microsoft-entra-verified-id/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/microsoft-entra-verified-id/</guid>
+      <description>La solution d&amp;rsquo;identifiants vérifiables de Microsoft utilise des identifiants décentralisés (DID) pour signer de manière cryptographique afin de prouver qu&amp;rsquo;une…</description>
+    </item>
+    <item>
+      <title>securiser les ressources dans Azure</title>
+      <link>https://nyobemichel.me/posts/azure/securiser-les-ressources/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/securiser-les-ressources/</guid>
+      <description>Ce module est conçu pour fournir aux administrateurs les connaissances et les compétences nécessaires pour planifier et mettre en œuvre des mesures de sécurité…</description>
+    </item>
+    <item>
+      <title>Zero trust</title>
+      <link>https://nyobemichel.me/posts/azure/zero-trust/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/zero-trust/</guid>
+      <description>Zero Trust est un nouveau modèle de sécurité qui présuppose une violation et vérifie chaque requête comme si elle provenait d&amp;rsquo;un réseau non contrôlé.</description>
+    </item>
     <item>
       <title>Comprendre Azure Network Watcher : Supervision, Diagnostic et Analyse du Trafic</title>
       <link>https://nyobemichel.me/posts/azure/network-watcher/</link>
-      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 18 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/azure/network-watcher/</guid>
       <description>Un guide complet sur Azure Network Watcher : supervision du réseau, outils de diagnostic et analyse du trafic pour mieux surveiller et sécuriser vos environnements IaaS.</description>
     </item>
     <item>
       <title>AZ-500 : Azure Security Engineer</title>
       <link>https://nyobemichel.me/posts/learn/az-500/</link>
-      <pubDate>Wed, 13 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 13 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/learn/az-500/</guid>
       <description>la certification Microsoft Certified: Azure Security Engineer Associate (AZ-500)</description>
     </item>
     <item>
+      <title>Implement multifactor authentication (MFA)</title>
+      <link>https://nyobemichel.me/posts/azure/implement-multifactor-authentication-mfa/</link>
+      <pubDate>Thu, 07 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/implement-multifactor-authentication-mfa/</guid>
+      <description>L&amp;rsquo;authentification multifacteur est un processus qui demande à l&amp;rsquo;utilisateur des éléments d&amp;rsquo;identification supplémentaires lors de la connexion.</description>
+    </item>
+    <item>
+      <title>Azure Attack et Defense</title>
+      <link>https://nyobemichel.me/posts/formations/azure-attack-et-defense/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/azure-attack-et-defense/</guid>
+      <description>Découvrez les techniques d&amp;rsquo;attaque et de défense dans Azure, en explorant Entra ID, la sécurité des identités, et les bonnes pratiques pour renforcer votre posture cloud.</description>
+    </item>
+    <item>
       <title>Azure Hacking</title>
       <link>https://nyobemichel.me/posts/roadmap/azure-hacking/</link>
-      <pubDate>Fri, 18 Jul 2025 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Jul 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/roadmap/azure-hacking/</guid>
       <description>Azure Hacking</description>
     </item>
     <item>
-      <title>Active Directory - Hacking</title>
-      <link>https://nyobemichel.me/posts/roadmap/active-directory---hacking/</link>
-      <pubDate>Mon, 30 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/posts/roadmap/active-directory---hacking/</guid>
-      <description>key vault</description>
+      <title>Azure Labs</title>
+      <link>https://nyobemichel.me/posts/azure/labs/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/labs/</guid>
+      <description>Labs pratiques sur Azure pour la sécurité, l&amp;rsquo;IAM.</description>
+    </item>
+    <item>
+      <title>Azure managed identities</title>
+      <link>https://nyobemichel.me/posts/azure/azure-managed-identities/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/azure-managed-identities/</guid>
+      <description>Azure managed identities</description>
+    </item>
+    <item>
+      <title>Conditional Access</title>
+      <link>https://nyobemichel.me/posts/azure/conditional-access/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/conditional-access/</guid>
+      <description>Pendant longtemps, la sécurité informatique des entreprises reposait sur un modèle simple : le périmètre réseau.</description>
     </item>
     <item>
       <title>Key Vault</title>
       <link>https://nyobemichel.me/posts/azure/key-vault/</link>
-      <pubDate>Mon, 30 Jun 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/azure/key-vault/</guid>
       <description>key vault</description>
     </item>
     <item>
-      <title>Key Vault</title>
-      <link>https://nyobemichel.me/posts/roadmap/aws---hacking/</link>
-      <pubDate>Mon, 30 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/posts/roadmap/aws---hacking/</guid>
+      <title>Key Vault hacking</title>
+      <link>https://nyobemichel.me/posts/azure/hacking-key-vault/</link>
+      <pubDate>Mon, 30 Jun 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/hacking-key-vault/</guid>
       <description>key vault</description>
     </item>
     <item>
-      <title>Key Vault</title>
-      <link>https://nyobemichel.me/posts/roadmap/web-hacking/</link>
-      <pubDate>Mon, 30 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/posts/roadmap/web-hacking/</guid>
-      <description>key vault</description>
+      <title>Entra ID</title>
+      <link>https://nyobemichel.me/posts/azure/entra-id/</link>
+      <pubDate>Sat, 21 Jun 2025 20:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/entra-id/</guid>
+      <description>Entra ID</description>
     </item>
   </channel>
 </rss>

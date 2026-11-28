@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Intra ID on larass0x04</title>
+    <link>https://nyobemichel.me/tags/intra-id/</link>
+    <description>Recent content in Intra ID on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Thu, 12 Nov 2026 10:00:00 +0100</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/tags/intra-id/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>identité dans Microsoft Entra ID</title>
+      <link>https://nyobemichel.me/posts/azure/identit%C3%A9-dans-microsoft-entra-id/</link>
+      <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/azure/identit%C3%A9-dans-microsoft-entra-id/</guid>
+      <description>La dernière section ouvre le concept de Confiance Zéro et la façon dont elle doit être appliquée à vos solutions d’identité</description>
+    </item>
+    <item>
+      <title>Mise en œuvre d&#39;une solution de gestion des identités</title>
+      <link>https://nyobemichel.me/posts/labs/lab-1-mise-en-%C5%93uvre-dune-solution-de-gestion-des-identit%C3%A9s/</link>
+      <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/labs/lab-1-mise-en-%C5%93uvre-dune-solution-de-gestion-des-identit%C3%A9s/</guid>
+      <description>&lt;h3 id=&#34;exercice-1---créer-un-nouvel-utilisateur-et-tester-ses-droits-dadministrateur-dapplication&#34;&gt;Exercice 1 - Créer un nouvel utilisateur et tester ses droits d&amp;rsquo;administrateur d&amp;rsquo;application&lt;/h3&gt;
+&lt;h4 id=&#34;tâche-1---ajouter-un-nouvel-utilisateur&#34;&gt;Tâche 1 - Ajouter un nouvel utilisateur&lt;/h4&gt;</description>
+    </item>
+  </channel>
+</rss>

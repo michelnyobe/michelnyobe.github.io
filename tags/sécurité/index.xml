@@ -12,12 +12,19 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Wed, 28 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 06 Mar 2026 10:00:00 +0200</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/s%C3%A9curit%C3%A9/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modele de securité</title>
+      <link>https://nyobemichel.me/posts/microsoft/modele-de-securit%C3%A9/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/microsoft/modele-de-securit%C3%A9/</guid>
+      <description>c&amp;rsquo;est un systeme d&amp;rsquo;exploitation developpé par microsoft Windows a été lancé le 20 novembre 1985 par Microsoft.</description>
+    </item>
     <item>
       <title>Maîtriser l&#39;AS-REP Roasting : De la Vulnérabilité au Crack de Mot de Passe</title>
       <link>https://nyobemichel.me/posts/activedirectory/as-rep-roasting/</link>
-      <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 28 Jan 2026 10:00:00 +0100</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/as-rep-roasting/</guid>
       <description>Découvrez le fonctionnement de l&amp;rsquo;attaque AS-REP Roasting, comment identifier les comptes vulnérables et les méthodes pour s&amp;rsquo;en protéger efficacement.</description>
     </item>

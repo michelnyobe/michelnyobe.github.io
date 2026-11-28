@@ -3,199 +3,766 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nyobemichel.me/categories/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/cisco/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/certification/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/encapsulation/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/reseaux/encapsulation-hdlc/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/hdlc/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/categories/reseaux/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/reseaux/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/wan/</loc>
-    <lastmod>2026-09-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/attaque-par-force-brute/</loc>
-    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/categories/cpts/</loc>
-    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/categories/certifications/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/cpts/</loc>
-    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/outils/medusa/</loc>
-    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ge-windows/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/pentester/</loc>
-    <lastmod>2026-08-13T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/redteam/introduction-au-red-teaming/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/active-directory/</loc>
-    <lastmod>2026-07-30T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/ad/</loc>
-    <lastmod>2026-07-30T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/redteam/logiciels-malveillants/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/activedirectory/empoisonnement-llmnr-nbt-ns/</loc>
-    <lastmod>2026-07-30T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/categories/outils/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/outils/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/pass-the-ticket-from-linux/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/pentest/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/pentest/</loc>
-    <lastmod>2026-07-30T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/pentester/</loc>
-    <lastmod>2026-07-30T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/pentester/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/responder/</loc>
-    <lastmod>2026-07-30T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/pivoting-comme-un-pro/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/bscp/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/outils/burpsuite/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/powerview/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/reconnaissance/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/categories/red-team/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/red-team/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/web/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/certifications/sc-300/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/zap-fuzzer/</loc>
+    <lastmod>2026-11-23T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/azure/</loc>
+    <lastmod>2026-11-12T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/entra-id/</loc>
+    <lastmod>2026-11-12T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/identit%C3%A9-dans-microsoft-entra-id/</loc>
+    <lastmod>2026-11-12T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/intra-id/</loc>
+    <lastmod>2026-11-12T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/lab-1-mise-en-%C5%93uvre-dune-solution-de-gestion-des-identit%C3%A9s/</loc>
+    <lastmod>2026-11-12T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/attacking-common-applications/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/certified-active-directory-pentest-cadp/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/cisco/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/encapsulation/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/reseaux/encapsulation-hdlc/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/enum%C3%A9ration-des-contr%C3%B4les-de-s%C3%A9curit%C3%A9/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ges-sous-linux/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/eyewitness/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/hdlc/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/idor/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/lab/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/lab-automatis%C3%A9/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/labs/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/redaction-du-rapport/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/reseaux/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/reseaux/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/tmux/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/wan/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/categories/web/</loc>
-    <lastmod>2026-06-02T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/web/</loc>
+    <lastmod>2026-09-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/attaque-par-force-brute/</loc>
+    <lastmod>2026-08-13T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/cpts/</loc>
+    <lastmod>2026-08-13T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/medusa/</loc>
+    <lastmod>2026-08-13T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/htb/</loc>
+    <lastmod>2026-08-12T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/nexus---htb/</loc>
+    <lastmod>2026-08-12T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/pentester/</loc>
+    <lastmod>2026-08-12T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/active-directory/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/ad/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/az-800/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/blue-team/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/chaine-dattaque/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/roadmap/cpts/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/redteam/infrastructure-c2/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/soc/opnsense/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/pivotement-tunnelage-et-redirection-de-ports/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/powerview/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/reconnaissance/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/roadmap/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/roadmap/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/soc/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/soc/</loc>
+    <lastmod>2026-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/ad/</loc>
+    <lastmod>2026-07-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/empoisonnement-llmnr-nbt-ns/</loc>
+    <lastmod>2026-07-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/responder/</loc>
+    <lastmod>2026-07-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/mouvement-lateral/</loc>
+    <lastmod>2026-07-26T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/burpsuite/</loc>
+    <lastmod>2026-06-02T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/cartp/</loc>
+    <lastmod>2026-05-04T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/enum4linux/</loc>
+    <lastmod>2026-05-04T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/scsc03/</loc>
+    <lastmod>2026-05-04T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/tp---iris/</loc>
+    <lastmod>2026-04-20T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/challenge/</loc>
+    <lastmod>2026-04-19T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/ftp/</loc>
+    <lastmod>2026-04-19T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/writeup/</loc>
+    <lastmod>2026-04-19T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/year-of-the-rabbit/</loc>
+    <lastmod>2026-04-19T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/lab---ad/</loc>
+    <lastmod>2026-04-08T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/splunk/</loc>
+    <lastmod>2026-04-08T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/absolute---htb/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/activedirectory/abuse-gpo/</loc>
     <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/soc/gestion-des-incidents/</loc>
+    <loc>https://nyobemichel.me/posts/activedirectory/abusing-active-directory-acls/</loc>
     <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/crtp/</loc>
+    <loc>https://nyobemichel.me/categories/active-directory/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/active-directory-federation-services-ad-fs/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/ad-lab-live---pirates/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/certified-ad-red-team-specialist/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/adcs-attack/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/anonforce---thm/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/appcoursestack/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/appcoursestack/lart-dapprendre-en-travaillant/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/attaquesad/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/attaque-par-mot-de-passe/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/attaquer-les-services-communs/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/les-attaques-web/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/authentification-sans-mot-de-passe-pour-microsoft-entra-id/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/autoapprentissage/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/av/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/aws/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/aws/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/aws/aws-lambda/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/s%C3%A9curiser-la-mise-en-r%C3%A9seau---az-500/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/azure/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/azure-kubernetes-service/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/azure-rbac/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/billing---thm/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/learn/burp-suite-certified-practitioner-bscp/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/bug-bounty/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/vulnerable-canto-wordpress-plugin/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/certified---htb/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/cloud/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/cloud/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/aws/domain-1-concept-du-cloud/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/crta/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/crta----cyberwarfare/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/appcoursestack/cryptologie/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/ctf/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/cwe/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/learn/cyber-kill-chain/</loc>
     <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/activedirectory/dcsync-attaque/</loc>
     <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/methodologie/</loc>
+    <loc>https://nyobemichel.me/posts/activedirectory/delegation-kerberos/</loc>
     <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/attaques-ad/</loc>
-    <lastmod>2026-01-28T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/dfir/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/brute-force/</loc>
-    <lastmod>2026-01-28T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/fondamentaux/dns-inverse/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/kerberos/</loc>
-    <lastmod>2026-01-28T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/documentation-et-de-reportingdocumentation-et-de-reporting/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/activedirectory/as-rep-roasting/</loc>
-    <lastmod>2026-01-28T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/edr/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/s%C3%A9curit%C3%A9/</loc>
-    <lastmod>2026-01-28T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/soc/elk/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/outils/hascat/</loc>
-    <lastmod>2026-01-02T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/entra-id/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/outils/</loc>
-    <lastmod>2026-01-02T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/categories/enumeration/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/outils/</loc>
-    <lastmod>2026-01-02T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/enumeration/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/azure/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/azure/enumeration---azure/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/azure/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/activedirectory/enumeration-linux-ad/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/cloud/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/enumeration/enumeration---oracle-tns/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/cloud-security/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/evasion/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/azure/network-watcher/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/avedrevasion/techniques-pratiques-d%C3%A9vasion-av-edr/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/cybersecurity/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/categories/evasion-av/edr/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/diagnostic/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/learn/exfiltration-de-donn%C3%A9es/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/monitoring/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/categories/fondamentaux/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/network-watcher/</loc>
-    <lastmod>2025-08-18T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/fondamentaux/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/autoapprentissage/</loc>
-    <lastmod>2025-08-13T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/categories/forensic/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/learn/az-500/</loc>
-    <lastmod>2025-08-13T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/forensic/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/certification/</loc>
-    <lastmod>2025-08-13T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/machine/forgotten---htb/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/cybers%C3%A9curit%C3%A9/</loc>
-    <lastmod>2025-08-13T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/formations/formation/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/formation/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/formations/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/soc/gestion-des-incidents/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/gns3/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/golden-ticket/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/gophish/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/gouvernance-de-microsoft-entra-id/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/hackthebox/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/identit%C3%A9s-et-lacc%C3%A8s-avec-microsoft-entra/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/forensic/imagerie-m%C3%A9dico-l%C3%A9gale/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/avedrevasion/introduction-antivirus/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/appcoursestack/introduction-a-active-directory/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/malware/introduction-aux-logiciels-malveillants/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/avedrevasion/introduction-a-edr/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/introduction-active-directory/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/john-the-ripper/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/jwt-attacks/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/kerberoasting-cibl%C3%A9/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/learn-active-directory/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/mailservice/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/malware/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/malware/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/metasploit/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/methode-de-connexion-azure/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/mfa/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/microsoft/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/microsoft/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/microsoft-entra-cloud-sync/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/microsoft-entra-connect/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/microsoft-entra-privileged-identity-management/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/microsoft-entra-verified-id/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/mimikatz/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/mitre/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/mitre-attck/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/microsoft/modele-de-securit%C3%A9/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/netcat/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/avedrevasion/obfuscation-principe/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/odat/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/pass-the-hash/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/pass-the-ticket/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/soc/pfsense/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/soc/phishing/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/pro-lab-mythical-htb/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/fondamentaux/renforcement-des-p%C3%A9riph%C3%A9riques-r%C3%A9seau/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/r%C3%A9seaux/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/categories/resources/</loc>
-    <lastmod>2025-08-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/resources/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/sec1/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/securiser-les-ressources/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/s%C3%A9curit%C3%A9/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/interagir-avec-les-services/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/shells--payloads/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/sliver-c-2/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/soc/soar/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/soupedecode---htm/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/sql-injection/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/summus/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/mitre/t1543-003---create-or-modify-system-process-windows-service/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/thompson/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/learn/threat-hunting/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/penetrationtesting/transferts-de-fichiers/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/trust-bank-breach/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/tryhackme/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/usage---htb/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/principales-vuln%C3%A9rabilit%C3%A9s/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/machine/vulnescape---htb/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/avedrevasion/windows-internal/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/writeup/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/web/xss/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/zero-trust/</loc>
+    <lastmod>2026-03-06T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/black-friday/</loc>
+    <lastmod>2026-01-29T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/blog/</loc>
+    <lastmod>2026-01-29T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/blog/</loc>
+    <lastmod>2026-01-29T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/attaques-ad/</loc>
+    <lastmod>2026-01-28T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/brute-force/</loc>
+    <lastmod>2026-01-28T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/kerberos/</loc>
+    <lastmod>2026-01-28T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/activedirectory/as-rep-roasting/</loc>
+    <lastmod>2026-01-28T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/hascat/</loc>
+    <lastmod>2026-01-02T10:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/formations/liste-des-formations/</loc>
+    <lastmod>2025-10-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/appcoursestack/les-formations/</loc>
+    <lastmod>2025-10-30T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/labs/infrastructure-dentreprise-lab/</loc>
+    <lastmod>2025-08-21T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/cloud-security/</loc>
+    <lastmod>2025-08-18T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/network-watcher/</loc>
+    <lastmod>2025-08-18T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/cybersecurity/</loc>
+    <lastmod>2025-08-18T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/diagnostic/</loc>
+    <lastmod>2025-08-18T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/monitoring/</loc>
+    <lastmod>2025-08-18T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/network-watcher/</loc>
+    <lastmod>2025-08-18T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/learn/az-500/</loc>
+    <lastmod>2025-08-13T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/cybers%C3%A9curit%C3%A9/</loc>
+    <lastmod>2025-08-13T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/implement-multifactor-authentication-mfa/</loc>
+    <lastmod>2025-08-07T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/categories/ad-enumeration/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/bloodhound/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/articles/bloodhound-v8/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/cybersecurity/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/neo4j/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/categories/offensive-security/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/specterops/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/categories/tools/</loc>
-    <lastmod>2025-08-03T00:00:00+00:00</lastmod>
+    <lastmod>2025-08-03T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/formations/active-directory-attack-and-defense/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/formations/aws-attack-and-defense/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/formations/azure-attack-et-defense/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/formations/bug-bounty/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/bug-bounty/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/formation/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/hacking/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/iam/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/formations/penetration-testing/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/s%C3%A9curit%C3%A9-d%C3%A9fensive/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/s%C3%A9curit%C3%A9-offensive/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/web-hacking/</loc>
+    <lastmod>2025-08-01T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/learn/dns/</loc>
     <lastmod>2025-07-20T20:00:00+02:00</lastmod>
@@ -203,71 +770,86 @@
     <loc>https://nyobemichel.me/tags/dns/</loc>
     <lastmod>2025-07-20T20:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/resources/</loc>
-    <lastmod>2025-07-20T20:00:00+02:00</lastmod>
-  </url><url>
     <loc>https://nyobemichel.me/posts/roadmap/azure-hacking/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/hacking/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <lastmod>2025-07-18T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/security/</loc>
-    <lastmod>2025-07-18T00:00:00+00:00</lastmod>
+    <lastmod>2025-07-18T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/outils/whois/</loc>
     <lastmod>2025-07-07T15:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/roadmap/active-directory---hacking/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/categories/cpts-htb/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/tags/cpts-htb/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/azure/key-vault/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/roadmap/aws---hacking/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/posts/roadmap/web-hacking/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/az-500/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/labs/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/azure-managed-identities/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/conditional-access/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/categories/cpts-htb/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/cpts-htb/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/key/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/key-vault/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/key-vault/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/hacking-key-vault/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/labs/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/linux/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/learn/protocoles-de-gestion-%C3%A0-distance/</loc>
-    <lastmod>2025-06-30T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/enumeration/</loc>
-    <lastmod>2025-06-21T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/tags/vault/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/enumeration/</loc>
-    <lastmod>2025-06-21T00:00:00+00:00</lastmod>
+    <loc>https://nyobemichel.me/posts/roadmap/web-hacking/</loc>
+    <lastmod>2025-06-30T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/enumeration/enumeration---snmp/</loc>
+    <lastmod>2025-06-23T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/azure/entra-id/</loc>
+    <lastmod>2025-06-21T20:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/enumeration/enumeration-imap----pop3/</loc>
-    <lastmod>2025-06-21T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-21T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/imap/</loc>
-    <lastmod>2025-06-21T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-21T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/pop3/</loc>
-    <lastmod>2025-06-21T00:00:00+00:00</lastmod>
+    <lastmod>2025-06-21T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/learn/les-liens-essentiels/</loc>
     <lastmod>2025-06-20T20:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/lien/</loc>
     <lastmod>2025-06-20T20:00:00+02:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/categories/blog/</loc>
-    <lastmod>2025-05-12T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/articles/powershell/</loc>
     <lastmod>2025-05-12T10:00:00+02:00</lastmod>
@@ -279,6 +861,9 @@
     <lastmod>2025-05-12T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/outils/bloodhound/</loc>
+    <lastmod>2025-05-07T15:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/outils/bloodyad/</loc>
     <lastmod>2025-05-07T15:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/outils/evil-winrm/</loc>
@@ -362,7 +947,7 @@
     <loc>https://nyobemichel.me/posts/enumeration/enumeration---smtp/</loc>
     <lastmod>2025-05-07T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/ftp/</loc>
+    <loc>https://nyobemichel.me/posts/enumeration/enumeration-ad---externe/</loc>
     <lastmod>2025-05-07T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/nfs/</loc>
@@ -377,7 +962,7 @@
     <loc>https://nyobemichel.me/tags/attaques/</loc>
     <lastmod>2025-05-06T15:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/blog/</loc>
+    <loc>https://nyobemichel.me/categories/methodologie/</loc>
     <lastmod>2025-05-06T15:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/structure-test-penetration/</loc>
@@ -395,12 +980,6 @@
     <loc>https://nyobemichel.me/categories/tryhackme/</loc>
     <lastmod>2025-05-06T10:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/tryhackme/</loc>
-    <lastmod>2025-05-06T10:00:00+02:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/categories/active-directory/</loc>
-    <lastmod>2025-05-05T19:00:00+02:00</lastmod>
-  </url><url>
     <loc>https://nyobemichel.me/posts/activedirectory/kerberoasting/</loc>
     <lastmod>2025-05-05T19:00:00+02:00</lastmod>
   </url><url>
@@ -411,13 +990,16 @@
     <lastmod>2025-05-05T19:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/active/</loc>
-    <lastmod>2025-05-05T00:00:00+00:00</lastmod>
+    <lastmod>2025-05-05T10:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/tags/crtp/</loc>
+    <lastmod>2025-05-05T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/tags/directory/</loc>
-    <lastmod>2025-05-05T00:00:00+00:00</lastmod>
+    <lastmod>2025-05-05T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/activedirectory/enumeration-active-directory/</loc>
-    <lastmod>2025-05-05T00:00:00+00:00</lastmod>
+    <lastmod>2025-05-05T10:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/about/</loc>
     <lastmod>2025-05-04T00:00:00+00:00</lastmod>
@@ -428,19 +1010,22 @@
     <loc>https://nyobemichel.me/posts/goodgame/</loc>
     <lastmod>2025-05-03T20:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/hackthebox/</loc>
-    <lastmod>2025-05-03T20:00:00+02:00</lastmod>
-  </url><url>
     <loc>https://nyobemichel.me/tags/ssti/</loc>
     <lastmod>2025-05-03T20:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/categories/writeup/</loc>
-    <lastmod>2025-05-03T20:00:00+02:00</lastmod>
+    <loc>https://nyobemichel.me/posts/certifications/az500/</loc>
+    <lastmod>2025-04-29T20:00:00+02:00</lastmod>
   </url><url>
-    <loc>https://nyobemichel.me/tags/writeup/</loc>
-    <lastmod>2025-05-03T20:00:00+02:00</lastmod>
+    <loc>https://nyobemichel.me/categories/certification/</loc>
+    <lastmod>2025-04-29T20:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/cpts/</loc>
+    <lastmod>2025-04-29T20:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/eureka/</loc>
+    <lastmod>2025-04-29T20:00:00+02:00</lastmod>
+  </url><url>
+    <loc>https://nyobemichel.me/posts/certifications/oscp/</loc>
     <lastmod>2025-04-29T20:00:00+02:00</lastmod>
   </url><url>
     <loc>https://nyobemichel.me/posts/example/</loc>
@@ -454,86 +1039,6 @@
   </url><url>
     <loc>https://nyobemichel.me/tags/papermod/</loc>
     <lastmod>2025-04-22T20:00:00+02:00</lastmod>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/activedirectory/methodologie/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/articles/php2shell/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/azure/implement-multifactor-authentication-mfa/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/azure/mfa-evasion/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/black-friday/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/certifications/az-800/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/certifications/cartp/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/certifications/sc-200/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/certifications/sc-300/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/certifications/scsc03/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/enumeration/enumeration---snmp/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/labs/ad/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/labs/certified-active-directory-pentest-cadp/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/labs/lab---ad/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/labs/lab-automatis%C3%A9/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/labs/tp---iris/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/mes-courses/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/outils/enum4linux/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/outils/eyewitness/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/outils/splunk/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/outils/tmux/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/outils/zap-fuzzer/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/attacking-common-applications/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/attaques-par-t%C3%A9l%C3%A9chargement-de-fichiers/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/enum%C3%A9ration-des-contr%C3%B4les-de-s%C3%A9curit%C3%A9/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ge-windows/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ges-sous-linux/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/injection-de-commande/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/introduction-a-windows-cli/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/pass-the-ticket-from-linux/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/pivotement-tunnelage-et-redirection-de-ports/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/pivoting-comme-un-pro/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/penetrationtesting/redaction-du-rapport/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/redteam/infrastructure-c2/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/redteam/introduction-au-red-teaming/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/redteam/logiciels-malveillants/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/roadmap/cpts/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/soc/opnsense/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/soc/zabbix/</loc>
-  </url><url>
-    <loc>https://nyobemichel.me/posts/web/idor/</loc>
   </url><url>
     <loc>https://nyobemichel.me/archives/</loc>
   </url><url>

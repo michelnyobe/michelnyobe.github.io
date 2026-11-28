@@ -12,28 +12,157 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Thu, 13 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0100</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/cpts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Escalade de privilège Windows</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ge-windows/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ge-windows/</guid>
+      <description>Dans n&amp;rsquo;importe quelle situation, que ce soit dans notre vie de tous les jours ou au cours d&amp;rsquo;un projet tel qu&amp;rsquo;un test d&amp;rsquo;intrusion réseau, il est toujours…</description>
+    </item>
+    <item>
+      <title>Pass The ticket from Linux</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/pass-the-ticket-from-linux/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/pass-the-ticket-from-linux/</guid>
+      <description>Windows et Linux utilisent le même processus pour demander un Ticket d&amp;rsquo;Octroi de Ticket (TGT) et un Ticket de Service (TGS).</description>
+    </item>
+    <item>
+      <title>Pivoting comme un pro</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/pivoting-comme-un-pro/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/pivoting-comme-un-pro/</guid>
+      <description>Le pivotement est une technique qui consiste à utiliser une machine compromise au sein d&amp;rsquo;un réseau cible comme point de départ pour progresser plus…</description>
+    </item>
+    <item>
+      <title>Attacking Common Applications</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/attacking-common-applications/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/attacking-common-applications/</guid>
+      <description>WPScan est un scanner et un outil d&amp;rsquo;énumération automatisé pour WordPress.</description>
+    </item>
+    <item>
+      <title>Enumération des contrôles de sécurité</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/enum%C3%A9ration-des-contr%C3%B4les-de-s%C3%A9curit%C3%A9/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/enum%C3%A9ration-des-contr%C3%B4les-de-s%C3%A9curit%C3%A9/</guid>
+      <description>« living off the land » (exploiter les ressources locales)</description>
+    </item>
+    <item>
+      <title>escalade de privilèges sous Linux</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ges-sous-linux/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/escalade-de-privil%C3%A8ges-sous-linux/</guid>
+      <description>L&amp;rsquo;énumération est la clé de l&amp;rsquo;escalade de privilèges.</description>
+    </item>
+    <item>
+      <title>Redaction du rapport</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/redaction-du-rapport/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/redaction-du-rapport/</guid>
+      <description>Les évaluations de vulnérabilités (Vulnerability assessments) consistent à exécuter un scan automatisé d&amp;rsquo;un environnement pour énumérer les vulnérabilités.</description>
+    </item>
     <item>
       <title>Attaque par force brute</title>
       <link>https://nyobemichel.me/posts/penetrationtesting/attaque-par-force-brute/</link>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 13 Aug 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/penetrationtesting/attaque-par-force-brute/</guid>
       <description>Atttaque par force brute</description>
     </item>
     <item>
       <title>Medusa</title>
       <link>https://nyobemichel.me/posts/outils/medusa/</link>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 13 Aug 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/outils/medusa/</guid>
       <description>Atttaque par force brute</description>
     </item>
     <item>
+      <title>CHaine d&#39;attaque</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/chaine-dattaque/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/chaine-dattaque/</guid>
+      <description>Utilisation de CrackMapExec avec des identifiants valides</description>
+    </item>
+    <item>
+      <title>Pivotement, tunnelage et redirection de ports</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/pivotement-tunnelage-et-redirection-de-ports/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/pivotement-tunnelage-et-redirection-de-ports/</guid>
+      <description>Il existe de nombreux termes différents pour décrire un hôte compromis que nous pouvons utiliser pour pivoter (pivot) vers un segment de réseau auparavant…</description>
+    </item>
+    <item>
       <title>Empoisonnement LLMNR NBT-NS</title>
       <link>https://nyobemichel.me/posts/activedirectory/empoisonnement-llmnr-nbt-ns/</link>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 30 Jul 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/empoisonnement-llmnr-nbt-ns/</guid>
       <description>LLMNR et NBT-NS n&amp;rsquo;authentifient pas leurs réponses : cette faille de conception permet à un attaquant du réseau local d&amp;rsquo;usurper des hôtes légitimes, de capturer des hachages NTLMv2 avec Responder ou Inveigh, puis de les craquer hors ligne avec Hashcat.</description>
+    </item>
+    <item>
+      <title>Mouvement lateral</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/mouvement-lateral/</link>
+      <pubDate>Sun, 26 Jul 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/mouvement-lateral/</guid>
+      <description>Il s&amp;rsquo;agit de la forme la plus directe de déplacement latéral : l&amp;rsquo;exécution de commandes sur un hôte distant à l&amp;rsquo;aide des protocoles d&amp;rsquo;administration Windows…</description>
+    </item>
+    <item>
+      <title>Attaque par mot de passe</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/attaque-par-mot-de-passe/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/attaque-par-mot-de-passe/</guid>
+      <description>Une brute-forceattaque par force brute consiste à tester toutes les combinaisons possibles de lettres, de chiffres et de symboles jusqu&amp;rsquo;à trouver le bon mot de…</description>
+    </item>
+    <item>
+      <title>Attaquer mes services</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/attaquer-les-services-communs/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/attaquer-les-services-communs/</guid>
+      <description>Le protocole SMB (Server Message Block) est un protocole de communication conçu pour permettre le partage d&amp;rsquo;accès aux fichiers et aux imprimantes entre les…</description>
+    </item>
+    <item>
+      <title>Documentation</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/documentation-et-de-reportingdocumentation-et-de-reporting/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/documentation-et-de-reportingdocumentation-et-de-reporting/</guid>
+      <description>est un excellent choix pour la journalisation des terminaux.</description>
+    </item>
+    <item>
+      <title>services</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/interagir-avec-les-services/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/interagir-avec-les-services/</guid>
+      <description>&lt;h1 id=&#34;bloc-de-messages-du-serveur-smb&#34;&gt;Bloc de messages du serveur (SMB)&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/findstr&#34;&gt;https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/findstr&lt;/a&gt;
+&lt;a href=&#34;https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/gg651155%28v=ws.11%29&#34;&gt;https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/gg651155(v=ws.11)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;New-PSDrive -Name &amp;ldquo;N&amp;rdquo; -Root &amp;ldquo;\192.168.220.129\Finance&amp;rdquo; -PSProvider &amp;ldquo;FileSystem&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;PS C:\htb&amp;gt; $username = &amp;lsquo;plaintext&amp;rsquo;
+PS C:\htb&amp;gt; $password = &amp;lsquo;Password123&amp;rsquo;
+PS C:\htb&amp;gt; $secpassword = ConvertTo-SecureString $password -AsPlainText -Force
+PS C:\htb&amp;gt; $cred = New-Object System.Management.Automation.PSCredential $username, $secpassword
+PS C:\htb&amp;gt; New-PSDrive -Name &amp;ldquo;N&amp;rdquo; -Root &amp;ldquo;\192.168.220.129\Finance&amp;rdquo; -PSProvider &amp;ldquo;FileSystem&amp;rdquo; -Credential $cred&lt;/p&gt;
+&lt;p&gt;bruteforce ftp&lt;/p&gt;
+&lt;p&gt;medusa -u fiona -P /usr/share/wordlists/rockyou.txt -h 10.129.203.7 -M ftp&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Shell et payloads</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/shells--payloads/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/shells--payloads/</guid>
+      <description>Les fonctions d&amp;rsquo;exécution système en PHP , telles que shellexec(), exec(), system()et passthru(), peuvent être utilisées abusivement pour obtenir l&amp;rsquo;exécution…</description>
+    </item>
+    <item>
+      <title>Transferts de fichiers</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/transferts-de-fichiers/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/transferts-de-fichiers/</guid>
+      <description>Comme nous l&amp;rsquo;avons vu précédemment, les attaques sans fichier utilisent certaines fonctions du système d&amp;rsquo;exploitation pour télécharger la charge utile et…</description>
+    </item>
+    <item>
+      <title>Inclusion de Fichier Local</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/inclusion-de-fichier-local/</link>
+      <pubDate>Wed, 07 May 2025 15:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/inclusion-de-fichier-local/</guid>
+      <description>Il existe quatre différents types de filtres disponibles, qui sont</description>
     </item>
   </channel>
 </rss>

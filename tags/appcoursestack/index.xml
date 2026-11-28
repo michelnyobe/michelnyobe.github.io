@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Appcoursestack on larass0x04</title>
+    <link>https://nyobemichel.me/tags/appcoursestack/</link>
+    <description>Recent content in Appcoursestack on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Fri, 06 Mar 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/tags/appcoursestack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Art apprendre</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/lart-dapprendre-en-travaillant/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/lart-dapprendre-en-travaillant/</guid>
+      <description>comprendre qu’apprendre n’est pas une question de quantité de temps, mais de méthode et de régularité</description>
+    </item>
+    <item>
+      <title>cryptologie</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/cryptologie/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/cryptologie/</guid>
+      <description>&lt;h1 id=&#34;sommaire&#34;&gt;sommaire&lt;/h1&gt;
+&lt;h2 id=&#34;1introduction-et-terminologie&#34;&gt;1.introduction et terminologie&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;### qu&#39;est ce que la cryptologie
+### principes de Kerckhofs
+### Qualités d&#39;un crypto système
+### Attaques sur un chiffrement 
+### Différentes notions de sécurité 
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&#34;2historique&#34;&gt;2.Historique&lt;/h2&gt;
+&lt;h2 id=&#34;3-arithmétique&#34;&gt;3. Arithmétique&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;###  Arithmétique de Z
+### Nombres premiers
+### corps finis
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&#34;4-quelque-méthode-de-codage&#34;&gt;4. Quelque méthode de codage&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;### Mode ECB
+### Mode CBC
+### Mode CFB
+### Mode OFB
+### Mode CTR
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&#34;5-la-cryptographie-classique&#34;&gt;5. la cryptographie classique&lt;/h2&gt;
+&lt;h3 id=&#34;quelques-systèmes-simples&#34;&gt;Quelques systèmes simples&lt;/h3&gt;
+&lt;h3 id=&#34;cryptanalyse&#34;&gt;cryptanalyse&lt;/h3&gt;
+&lt;h2 id=&#34;6-la-théorie-de-shannon&#34;&gt;6. La théorie de shannon&lt;/h2&gt;
+&lt;h3 id=&#34;7-le-standard-de-chiffrement-de-données&#34;&gt;7. le standard de chiffrement de données&lt;/h3&gt;
+&lt;h2 id=&#34;8-le-chiffrement-rsa-et-la-factorisation&#34;&gt;8. Le chiffrement RSA et la factorisation&lt;/h2&gt;
+&lt;h2 id=&#34;9-autres-systemes-à-clef-publique&#34;&gt;9. Autres systemes à clef publique&lt;/h2&gt;
+&lt;h2 id=&#34;10-procédés-de-signature&#34;&gt;10. Procédés de signature&lt;/h2&gt;
+&lt;h2 id=&#34;11-fonction-de-hachage&#34;&gt;11. Fonction de hachage&lt;/h2&gt;</description>
+    </item>
+    <item>
+      <title>intro AD</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/introduction-a-active-directory/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/introduction-a-active-directory/</guid>
+      <description>Comprendre ce qu&amp;rsquo;est un annuaire : forêts, domaines, arbres et unités d&amp;rsquo;organisation (OU).</description>
+    </item>
+    <item>
+      <title>Les formations</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/les-formations/</link>
+      <pubDate>Thu, 30 Oct 2025 00:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/les-formations/</guid>
+      <description>Liste des formations proposées</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Formations on larass0x04</title>
+    <link>https://nyobemichel.me/categories/formations/</link>
+    <description>Recent content in Formations on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Fri, 06 Mar 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/categories/formations/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Art apprendre</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/lart-dapprendre-en-travaillant/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/lart-dapprendre-en-travaillant/</guid>
+      <description>comprendre qu’apprendre n’est pas une question de quantité de temps, mais de méthode et de régularité</description>
+    </item>
+    <item>
+      <title>cryptologie</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/cryptologie/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/cryptologie/</guid>
+      <description>&lt;h1 id=&#34;sommaire&#34;&gt;sommaire&lt;/h1&gt;
+&lt;h2 id=&#34;1introduction-et-terminologie&#34;&gt;1.introduction et terminologie&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;### qu&#39;est ce que la cryptologie
+### principes de Kerckhofs
+### Qualités d&#39;un crypto système
+### Attaques sur un chiffrement 
+### Différentes notions de sécurité 
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&#34;2historique&#34;&gt;2.Historique&lt;/h2&gt;
+&lt;h2 id=&#34;3-arithmétique&#34;&gt;3. Arithmétique&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;###  Arithmétique de Z
+### Nombres premiers
+### corps finis
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&#34;4-quelque-méthode-de-codage&#34;&gt;4. Quelque méthode de codage&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;### Mode ECB
+### Mode CBC
+### Mode CFB
+### Mode OFB
+### Mode CTR
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&#34;5-la-cryptographie-classique&#34;&gt;5. la cryptographie classique&lt;/h2&gt;
+&lt;h3 id=&#34;quelques-systèmes-simples&#34;&gt;Quelques systèmes simples&lt;/h3&gt;
+&lt;h3 id=&#34;cryptanalyse&#34;&gt;cryptanalyse&lt;/h3&gt;
+&lt;h2 id=&#34;6-la-théorie-de-shannon&#34;&gt;6. La théorie de shannon&lt;/h2&gt;
+&lt;h3 id=&#34;7-le-standard-de-chiffrement-de-données&#34;&gt;7. le standard de chiffrement de données&lt;/h3&gt;
+&lt;h2 id=&#34;8-le-chiffrement-rsa-et-la-factorisation&#34;&gt;8. Le chiffrement RSA et la factorisation&lt;/h2&gt;
+&lt;h2 id=&#34;9-autres-systemes-à-clef-publique&#34;&gt;9. Autres systemes à clef publique&lt;/h2&gt;
+&lt;h2 id=&#34;10-procédés-de-signature&#34;&gt;10. Procédés de signature&lt;/h2&gt;
+&lt;h2 id=&#34;11-fonction-de-hachage&#34;&gt;11. Fonction de hachage&lt;/h2&gt;</description>
+    </item>
+    <item>
+      <title>Formation</title>
+      <link>https://nyobemichel.me/posts/formations/formation/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/formation/</guid>
+      <description>&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Introduction à la cybersécurité&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Comprendre les bases, les enjeux, les types de cyberattaques et les métiers du domaine.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hygiène numérique et bonnes pratiques&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Gestion des mots de passe, MFA, mises à jour, sauvegardes, phishing et scams courants.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sécurité des réseaux pour débutants&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Notions simples : adresse IP, pare-feu, Wi-Fi sécurisé, VPN, attaques réseau fréquentes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Découverte des systèmes d’exploitation et de leur sécurité&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows, Linux, Android, iOS : comment ils fonctionnent et comment les protéger.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sécurité des emails et lutte contre le phishing&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Identifier les mails frauduleux, analyser les pièces jointes, se protéger contre l’ingénierie sociale.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Introduction à la cryptographie&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Bases : chiffrement, hachage, signatures numériques, certificats SSL.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sécurité des applications web&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Comprendre les failles OWASP Top 10 (XSS, SQL Injection, etc.) avec des exemples simples.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Introduction à l’ethical hacking&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Méthodologie, outils basiques (Nmap, Wireshark, Burp Suite), cadre légal et éthique.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cloud et cybersécurité&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Sensibilisation aux risques dans le cloud (AWS, Azure, GCP) et bonnes pratiques de base.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Construire son premier lab de cybersécurité&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Installer VirtualBox/VMware, créer un petit lab (Windows + Kali Linux), pratiquer en sécurité.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;modules-attaque--défense-cloud-azure&#34;&gt;&lt;strong&gt;Modules Attaque &amp;amp; Défense Cloud Azure&lt;/strong&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Introduction à Azure et à la sécurité cloud&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Comprendre Entra ID (ex-Azure AD), RBAC, ressources de base (VM, Storage, Key Vault).&lt;/li&gt;
+&lt;li&gt;Différence entre sécurité On-Prem et sécurité Cloud.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reconnaissance et cartographie d’un tenant Azure&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : découverte d’utilisateurs, groupes, permissions avec AADInternals, RoadRecon.&lt;/li&gt;
+&lt;li&gt;Défense : journaux de connexion, Azure Monitor, Entra ID Protection.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Exploitation des identités et attaques sur Entra ID&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : password spraying, MFA fatigue, consent phishing.&lt;/li&gt;
+&lt;li&gt;Défense : Conditional Access, MFA renforcé, Identity Protection.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Attaques et défenses sur Azure Key Vault&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : extraction de secrets/keys avec des permissions mal configurées.&lt;/li&gt;
+&lt;li&gt;Défense : RBAC, Key Vault firewall, Managed Identity.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Escalade de privilèges dans Azure&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : exploitation des rôles Contributor, App Owner, Automation Account.&lt;/li&gt;
+&lt;li&gt;Défense : principe du moindre privilège, PIM (Privileged Identity Management).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Persistence dans Azure&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : service principals, applications OAuth, rôles persistants.&lt;/li&gt;
+&lt;li&gt;Défense : détection avec Microsoft Sentinel, audit des objets persistants.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Attaques sur le stockage Azure (Blob, File, Disk)&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : accès anonyme, SAS tokens mal configurés.&lt;/li&gt;
+&lt;li&gt;Défense : Private endpoints, Azure Defender for Storage.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Attaques et défense sur les ressources compute (VM, Containers)&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : récupération de credentials dans une VM, container escape.&lt;/li&gt;
+&lt;li&gt;Défense : Defender for Cloud, Just-In-Time VM Access.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mouvement latéral et pivoting dans Azure&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : abus de managed identities, rôle &amp;ldquo;User Access Administrator&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;Défense : Zero Trust, restriction d’accès réseau, journaux détaillés.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Monitoring et Threat Hunting dans Azure&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Utilisation de &lt;strong&gt;Microsoft Sentinel&lt;/strong&gt; pour détecter les attaques.&lt;/li&gt;
+&lt;li&gt;Création de règles de détection (KQL), tableaux de bord de surveillance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Introduction à Active Directory et à ses composants&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Domaines, forêts, DC, OU, GPO, comptes utilisateurs et machines.&lt;/li&gt;
+&lt;li&gt;Risques liés à une mauvaise configuration.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Reconnaissance Active Directory&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : PowerView, BloodHound, SharpHound pour cartographier un AD.&lt;/li&gt;
+&lt;li&gt;Défense : audits réguliers, visibilité avec Event Logs, Azure ATP/Microsoft Defender for Identity.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Attaques sur les mots de passe&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Attaque : bruteforce, Kerberoasting, AS-REP Roasting, NTLM relay.&lt;/li&gt;
+&lt;li&gt;Défense : MFA, politique de mots de passe robustes, détection via logs d’authentification.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Exploitation de Kerberos&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Attaque : Pass-the-Ticket, Golden Ticket, Silver Ticket.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Défense : KRBTGT reset, monitoring des tickets anormaux, détection des anomalies Kerberos.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Escalade de privilèges&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Attaque : exploitation de GPO, abuse des ACL/ACE, priv-esc via permissions mal configurées.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Défense : principe du moindre privilège, audits BloodHound réguliers, monitoring des délégations.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Mouvement latéral dans un environnement AD&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Attaque : Pass-the-Hash, exploitation de RDP/WinRM, exploitation de PSExec/WMI.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Défense : LAPS (gestion des mots de passe locaux), Credential Guard, restriction des comptes admin.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Persistance dans Active Directory&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Attaque : création d’objets malveillants (backdoor accounts, SIDHistory, DCSync).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Défense : surveillance des modifications AD, alertes Sentinel/Defender, audits ACL.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Attaques sur les contrôleurs de domaine&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Attaque : DCSync, DCShadow, vol de NTDS.dit.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Défense : durcissement des DC, contrôles d’accès, surveillance des requêtes de réplication.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Hardening et bonnes pratiques de défense AD&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Tiering des comptes (Admin/Serveurs/Users).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Séparation des privilèges, audit régulier des droits et GPO.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Détection et réponse aux attaques AD&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>intro AD</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/introduction-a-active-directory/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/introduction-a-active-directory/</guid>
+      <description>Comprendre ce qu&amp;rsquo;est un annuaire : forêts, domaines, arbres et unités d&amp;rsquo;organisation (OU).</description>
+    </item>
+    <item>
+      <title>Liste des formations</title>
+      <link>https://nyobemichel.me/posts/formations/liste-des-formations/</link>
+      <pubDate>Thu, 30 Oct 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/liste-des-formations/</guid>
+      <description>&lt;ul&gt;
+&lt;li&gt;Apprendre a Apprendre&lt;/li&gt;
+&lt;li&gt;Introduction a active directory&lt;/li&gt;
+&lt;li&gt;premier pas dans la securite offensive&lt;/li&gt;
+&lt;li&gt;introduction a l&amp;rsquo;algoritmique&lt;/li&gt;
+&lt;li&gt;introduction au cloud Azure&lt;/li&gt;
+&lt;li&gt;projet 1  :  Devops de l&amp;rsquo;application a l&amp;rsquo;automatisation&lt;/li&gt;
+&lt;li&gt;cryptologie&lt;/li&gt;
+&lt;li&gt;zero trust&lt;/li&gt;
+&lt;li&gt;post exploitation dans les environnement windows&lt;/li&gt;
+&lt;li&gt;comment commencer en pentester sans enfreindre la la loi&lt;/li&gt;
+&lt;li&gt;Gestion des identites et permissions dans le cloud&lt;/li&gt;
+&lt;li&gt;comment creer un honeypot pour attirer le attaquant&lt;/li&gt;
+&lt;li&gt;les etapes pour repondre a un incident de securite&lt;/li&gt;
+&lt;li&gt;l&amp;rsquo;enumeration&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Les formations</title>
+      <link>https://nyobemichel.me/posts/appcoursestack/les-formations/</link>
+      <pubDate>Thu, 30 Oct 2025 00:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/appcoursestack/les-formations/</guid>
+      <description>Liste des formations proposées</description>
+    </item>
+    <item>
+      <title>penetration Testing</title>
+      <link>https://nyobemichel.me/posts/formations/penetration-testing/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/penetration-testing/</guid>
+      <description>Penetration Testing Process Network Enumeration with Nmap Footprinting File Transfers Using the Metasploit Framework SQL Injection Fundamentals Cross-Site…</description>
+    </item>
+  </channel>
+</rss>

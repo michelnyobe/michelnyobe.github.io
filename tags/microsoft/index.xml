@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Microsoft on larass0x04</title>
+    <link>https://nyobemichel.me/tags/microsoft/</link>
+    <description>Recent content in Microsoft on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Fri, 06 Mar 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/tags/microsoft/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modele de securité</title>
+      <link>https://nyobemichel.me/posts/microsoft/modele-de-securit%C3%A9/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/microsoft/modele-de-securit%C3%A9/</guid>
+      <description>c&amp;rsquo;est un systeme d&amp;rsquo;exploitation developpé par microsoft Windows a été lancé le 20 novembre 1985 par Microsoft.</description>
+    </item>
+    <item>
+      <title>Active Directory</title>
+      <link>https://nyobemichel.me/posts/formations/active-directory-attack-and-defense/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/active-directory-attack-and-defense/</guid>
+      <description>Kill chain Active Directory Enumeration &amp;amp; Attacks Active Directory LDAP Active Directory BloodHound Windows Lateral Movement Using CrackMapExec Kerberos…</description>
+    </item>
+    <item>
+      <title>Azure Attack et Defense</title>
+      <link>https://nyobemichel.me/posts/formations/azure-attack-et-defense/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/azure-attack-et-defense/</guid>
+      <description>Découvrez les techniques d&amp;rsquo;attaque et de défense dans Azure, en explorant Entra ID, la sécurité des identités, et les bonnes pratiques pour renforcer votre posture cloud.</description>
+    </item>
+  </channel>
+</rss>

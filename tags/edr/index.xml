@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>EDR on larass0x04</title>
+    <link>https://nyobemichel.me/tags/edr/</link>
+    <description>Recent content in EDR on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Fri, 06 Mar 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/tags/edr/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>evasion AV-EDR</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/techniques-pratiques-d%C3%A9vasion-av-edr/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/techniques-pratiques-d%C3%A9vasion-av-edr/</guid>
+      <description>La détection basée sur les signatures s’appuie sur des modèles connus de code malveillant (chaînes binaires, hachages ou séquences d’instructions spécifiques)…</description>
+    </item>
+    <item>
+      <title>intoduction Antivirus</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/introduction-antivirus/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/introduction-antivirus/</guid>
+      <description>La détection dynamique est une approche plus avancée et plus complexe que la détection statique.</description>
+    </item>
+    <item>
+      <title>Introduction a EDR</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/introduction-a-edr/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/introduction-a-edr/</guid>
+      <description>Endpoint Detection and Response ( EDR ) est une solution de sécurité conçue pour surveiller, détecter et contrer les menaces avancées au niveau des terminaux.</description>
+    </item>
+    <item>
+      <title>Obfuscation principe</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/obfuscation-principe/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/obfuscation-principe/</guid>
+      <description>L&amp;rsquo;obfuscation est largement utilisée dans de nombreux domaines liés aux logiciels pour protéger la propriété intellectuelle ( PI ) et d&amp;rsquo;autres informations…</description>
+    </item>
+    <item>
+      <title>windows internal</title>
+      <link>https://nyobemichel.me/posts/avedrevasion/windows-internal/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/avedrevasion/windows-internal/</guid>
+      <description>La mémoire virtuelle est un élément essentiel du fonctionnement interne de Windows et de ses interactions.</description>
+    </item>
+  </channel>
+</rss>

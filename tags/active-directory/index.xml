@@ -12,12 +12,19 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Thu, 30 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 01 Aug 2026 10:00:00 +0200</lastBuildDate>
     <atom:link href="https://nyobemichel.me/tags/active-directory/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CHaine d&#39;attaque</title>
+      <link>https://nyobemichel.me/posts/penetrationtesting/chaine-dattaque/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/penetrationtesting/chaine-dattaque/</guid>
+      <description>Utilisation de CrackMapExec avec des identifiants valides</description>
+    </item>
     <item>
       <title>Empoisonnement LLMNR NBT-NS</title>
       <link>https://nyobemichel.me/posts/activedirectory/empoisonnement-llmnr-nbt-ns/</link>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 30 Jul 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/empoisonnement-llmnr-nbt-ns/</guid>
       <description>LLMNR et NBT-NS n&amp;rsquo;authentifient pas leurs réponses : cette faille de conception permet à un attaquant du réseau local d&amp;rsquo;usurper des hôtes légitimes, de capturer des hachages NTLMv2 avec Responder ou Inveigh, puis de les craquer hors ligne avec Hashcat.</description>
     </item>
@@ -26,46 +33,212 @@
       <link>https://nyobemichel.me/posts/activedirectory/abuse-gpo/</link>
       <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/abuse-gpo/</guid>
-      <description>&lt;h2 id=&#34;1-introduction&#34;&gt;1. Introduction&lt;/h2&gt;
-&lt;p&gt;Active Directory (AD) reste, en 2026, le pilier de l&amp;rsquo;authentification et de l&amp;rsquo;autorisation dans la majorité des entreprises. Au cœur de cette infrastructure, les &lt;strong&gt;Group Policy Objects (GPO)&lt;/strong&gt; offrent aux administrateurs un mécanisme centralisé pour pousser des configurations à des milliers de machines en quelques minutes : déploiement logiciel, scripts de démarrage, paramètres de sécurité, tâches planifiées, modifications de registre, etc.
-Cette puissance fait des GPO un vecteur d&amp;rsquo;attaque redoutable. Une seule délégation mal configurée , un héritage de helpdesk, un oubli post-migration, un script legacy  peut transformer un compte utilisateur sans aucun privilège apparent en **Domain Admin **. Pire encore : l&amp;rsquo;attaque se déroule via des mécanismes natifs et légitimes du système, ce qui rend la détection extrêmement difficile sans une instrumentation adéquate.&lt;/p&gt;</description>
+      <description>Active Directory (AD) reste, en 2026, le pilier de l&amp;rsquo;authentification et de l&amp;rsquo;autorisation dans la majorité des entreprises.</description>
     </item>
     <item>
-      <title>Abuse GPO</title>
-      <link>https://nyobemichel.me/posts/soc/gestion-des-incidents/</link>
+      <title>Abusing Active Directory ACLs</title>
+      <link>https://nyobemichel.me/posts/activedirectory/abusing-active-directory-acls/</link>
       <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/posts/soc/gestion-des-incidents/</guid>
-      <description>Une vue d&amp;rsquo;ensemble structurée des prérequis et méthodologies à maîtriser avant de réaliser un test d’intrusion.</description>
+      <guid>https://nyobemichel.me/posts/activedirectory/abusing-active-directory-acls/</guid>
+      <description>exploitation des vulnérabilités du contrôle d&amp;rsquo;accès Windows/Active Directory pour l&amp;rsquo;élévation des privilèges, la persistance et les mouvements latéraux.</description>
+    </item>
+    <item>
+      <title>AD Red Team</title>
+      <link>https://nyobemichel.me/posts/activedirectory/certified-ad-red-team-specialist/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/certified-ad-red-team-specialist/</guid>
+      <description>&lt;h1 id=&#34;introduction-ad&#34;&gt;introduction AD&lt;/h1&gt;
+&lt;h1 id=&#34;active-directory-securite&#34;&gt;Active directory securite&lt;/h1&gt;
+&lt;h4 id=&#34;schema--global-catalog-ntds-abuse&#34;&gt;Schema , Global catalog NTDS Abuse&lt;/h4&gt;
+&lt;h1 id=&#34;active-directory-certificate-service&#34;&gt;Active Directory Certificate Service&lt;/h1&gt;
+&lt;h1 id=&#34;exchange-server&#34;&gt;Exchange Server&lt;/h1&gt;
+&lt;h1 id=&#34;lab&#34;&gt;lab&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.cloudns.net/blog/reverse-dns-ptr-record/&#34;&gt;https://www.cloudns.net/blog/reverse-dns-ptr-record/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ADCS Attack</title>
+      <link>https://nyobemichel.me/posts/activedirectory/adcs-attack/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/adcs-attack/</guid>
+      <description>AD CS est un rôle serveur qui fonctionne comme l&amp;rsquo;implémentation de l&amp;rsquo;infrastructure à clés publiques PKI de Microsoft.</description>
+    </item>
+    <item>
+      <title>Attaque AD</title>
+      <link>https://nyobemichel.me/posts/activedirectory/attaquesad/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/attaquesad/</guid>
+      <description>&lt;p&gt;je vais lister quelques attaues AD&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;[[Enumeration Active Directory]]&lt;/li&gt;
+&lt;li&gt;[[Kerberoasting]]&lt;/li&gt;
+&lt;li&gt;[[AS-REP roasting]]&lt;/li&gt;
+&lt;li&gt;[[Overpass-the-Hash]]&lt;/li&gt;
+&lt;li&gt;[[Pass-the-Ticket]]&lt;/li&gt;
+&lt;li&gt;[[Golden Ticket]]&lt;/li&gt;
+&lt;li&gt;[[Silver Ticket]]&lt;/li&gt;
+&lt;li&gt;[[Skeleton Key]]&lt;/li&gt;
+&lt;li&gt;[[Kerberos Delegation Abuse]]
+-[[Unconstrained Delegation]]
+&lt;ul&gt;
+&lt;li&gt;[[Constrained Delegation]]&lt;/li&gt;
+&lt;li&gt;[[Resource-Based Constrained Delegation]] (RBCD)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;[[Pass-The-Hash]]&lt;/li&gt;
+&lt;li&gt;NTLM Relay&lt;/li&gt;
+&lt;li&gt;SMB Relay&lt;/li&gt;
+&lt;li&gt;LDAP Relay&lt;/li&gt;
+&lt;li&gt;HTTP Relay&lt;/li&gt;
+&lt;li&gt;SMB Signing bypass&lt;/li&gt;
+&lt;li&gt;Password spraying&lt;/li&gt;
+&lt;li&gt;Brute force (rare en réel mais conceptuellement)&lt;/li&gt;
+&lt;li&gt;Credential dumping&lt;/li&gt;
+&lt;li&gt;Token impersonation&lt;/li&gt;
+&lt;li&gt;SID History abuse&lt;/li&gt;
+&lt;li&gt;Service Account abuse&lt;/li&gt;
+&lt;li&gt;Local Admin password reuse&lt;/li&gt;
+&lt;li&gt;LAPS misconfiguration abuse&lt;/li&gt;
+&lt;li&gt;DCSync&lt;/li&gt;
+&lt;li&gt;DCShadow&lt;/li&gt;
+&lt;li&gt;NTDS.dit extraction&lt;/li&gt;
+&lt;li&gt;SYSTEM hive abuse&lt;/li&gt;
+&lt;li&gt;SYSVOL abuse&lt;/li&gt;
+&lt;li&gt;GPP Passwords&lt;/li&gt;
+&lt;li&gt;AD database offline extraction&lt;/li&gt;
+&lt;li&gt;GPO abuse&lt;/li&gt;
+&lt;li&gt;Modification de scripts de logon&lt;/li&gt;
+&lt;li&gt;Scheduled tasks via GPO&lt;/li&gt;
+&lt;li&gt;Startup scripts malveillants&lt;/li&gt;
+&lt;li&gt;Abuse des permissions GPO&lt;/li&gt;
+&lt;li&gt;Forest Trust abuse&lt;/li&gt;
+&lt;li&gt;External Trust abuse&lt;/li&gt;
+&lt;li&gt;Child → Parent escalation&lt;/li&gt;
+&lt;li&gt;SID Filtering bypass&lt;/li&gt;
+&lt;li&gt;Trust account compromise&lt;/li&gt;
+&lt;li&gt;SMB lateral movement&lt;/li&gt;
+&lt;li&gt;WMI lateral movement&lt;/li&gt;
+&lt;li&gt;WinRM lateral movement&lt;/li&gt;
+&lt;li&gt;PsExec-like techniques&lt;/li&gt;
+&lt;li&gt;RDP abuse&lt;/li&gt;
+&lt;li&gt;Scheduled Tasks remote&lt;/li&gt;
+&lt;li&gt;Service creation abuse&lt;/li&gt;
+&lt;li&gt;Golden Ticket persistence&lt;/li&gt;
+&lt;li&gt;ACL backdoor&lt;/li&gt;
+&lt;li&gt;GPO persistence&lt;/li&gt;
+&lt;li&gt;AdminSDHolder abuse&lt;/li&gt;
+&lt;li&gt;Shadow Credentials persistence&lt;/li&gt;
+&lt;li&gt;Service account persistence&lt;/li&gt;
+&lt;li&gt;DCShadow persistence&lt;/li&gt;
+&lt;li&gt;Living Off The Land (LOLBins)&lt;/li&gt;
+&lt;li&gt;Bypass AMSI&lt;/li&gt;
+&lt;li&gt;Bypass PowerShell logging&lt;/li&gt;
+&lt;li&gt;Evasion EDR via AD paths&lt;/li&gt;
+&lt;li&gt;Time-based attacks&lt;/li&gt;
+&lt;li&gt;Token manipulation&lt;/li&gt;
+&lt;li&gt;[[BadSuccessor]]&lt;/li&gt;
+&lt;li&gt;[[Bypassing WDECK]]&lt;/li&gt;
+&lt;li&gt;[[DPAPI abuse]]&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Dcsync Attaque</title>
       <link>https://nyobemichel.me/posts/activedirectory/dcsync-attaque/</link>
       <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/dcsync-attaque/</guid>
-      <description>&lt;h3 id=&#34;quest-ce-que-dcsync-&#34;&gt;Qu&amp;rsquo;est-ce que DCSync ?&lt;/h3&gt;
-&lt;p&gt;DCSync est une technique d&amp;rsquo;attaque post-exploitation qui permet à un attaquant de &lt;strong&gt;récupérer les hashes de mots de passe&lt;/strong&gt; (NTLM, Kerberos keys, historiques) de &lt;strong&gt;n&amp;rsquo;importe quel compte&lt;/strong&gt; d&amp;rsquo;un domaine Active Directory — y compris le compte ultime : &lt;strong&gt;krbtgt&lt;/strong&gt; — sans jamais exécuter de code sur un contrôleur de domaine.&lt;/p&gt;
-&lt;p&gt;L&amp;rsquo;attaque a été popularisée par Benjamin Delpy (auteur de Mimikatz) et Vincent Le Toux en 2015. Son originalité : elle ne nécessite &lt;strong&gt;aucun accès physique ou RDP&lt;/strong&gt; sur le DC. L&amp;rsquo;attaquant se fait passer pour un contrôleur de domaine légitime et demande une réplication.&lt;/p&gt;</description>
+      <description>DCSync est une technique d&amp;rsquo;attaque post-exploitation qui permet à un attaquant de récupérer les hashes de mots de passe (NTLM, Kerberos keys, historiques) de…</description>
+    </item>
+    <item>
+      <title>Delegation Kerberos</title>
+      <link>https://nyobemichel.me/posts/activedirectory/delegation-kerberos/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/delegation-kerberos/</guid>
+      <description>La délégation Kerberos est un paramètre de délégation qui permet aux applications de demander des informations d’identification d’accès à l’utilisateur final…</description>
+    </item>
+    <item>
+      <title>Enumeration linux AD</title>
+      <link>https://nyobemichel.me/posts/activedirectory/enumeration-linux-ad/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/enumeration-linux-ad/</guid>
+      <description>Les services de domaine Active Directory (AD DS) et leurs services associés constituent la base des réseaux d&amp;rsquo;entreprise exécutant des systèmes d&amp;rsquo;exploitation…</description>
+    </item>
+    <item>
+      <title>Golden ticket</title>
+      <link>https://nyobemichel.me/posts/activedirectory/golden-ticket/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/golden-ticket/</guid>
+      <description>L&amp;rsquo;attaque Golden Ticket permet aux attaquants de falsifier et de signer des TGT en utilisant le hachage du mot de passe du compte krbtgt.</description>
+    </item>
+    <item>
+      <title>Introduction Active Directory</title>
+      <link>https://nyobemichel.me/posts/activedirectory/introduction-active-directory/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/introduction-active-directory/</guid>
+      <description>Active Directory Domain Services (AD DS) et ses services connexes constituent la base des réseaux d’entreprise qui exécutent des systèmes d’exploitation…</description>
+    </item>
+    <item>
+      <title>kerberoasting ciblé</title>
+      <link>https://nyobemichel.me/posts/activedirectory/kerberoasting-cibl%C3%A9/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/kerberoasting-cibl%C3%A9/</guid>
+      <description>Cet abus peut survenir lors du contrôle d&amp;rsquo;un objet doté d&amp;rsquo;un GenericAll, GenericWrdddtechnique est appelée Kerberoasting ciblé.Cet abus peut survenir lors du…</description>
+    </item>
+    <item>
+      <title>Learn Active directory</title>
+      <link>https://nyobemichel.me/posts/activedirectory/learn-active-directory/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/learn-active-directory/</guid>
+      <description>creer un controller de domaine creer des maitre d&amp;rsquo;operation creation des objets securité dans active directory les forets dans AD creation des certificats</description>
+    </item>
+    <item>
+      <title>pass the hash</title>
+      <link>https://nyobemichel.me/posts/activedirectory/pass-the-hash/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/pass-the-hash/</guid>
+      <description>L&amp;rsquo;attaque « Pass the Hash » est répandue dans les environnements Windows.</description>
+    </item>
+    <item>
+      <title>pass the ticket</title>
+      <link>https://nyobemichel.me/posts/activedirectory/pass-the-ticket/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/activedirectory/pass-the-ticket/</guid>
+      <description>Dans cette attaque, nous utilisons un ticket Kerberos volé pour nous déplacer latéralement au lieu d&amp;rsquo;un hash de mot de passe NTLM.</description>
     </item>
     <item>
       <title>Maîtriser l&#39;AS-REP Roasting : De la Vulnérabilité au Crack de Mot de Passe</title>
       <link>https://nyobemichel.me/posts/activedirectory/as-rep-roasting/</link>
-      <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 28 Jan 2026 10:00:00 +0100</pubDate>
       <guid>https://nyobemichel.me/posts/activedirectory/as-rep-roasting/</guid>
       <description>Découvrez le fonctionnement de l&amp;rsquo;attaque AS-REP Roasting, comment identifier les comptes vulnérables et les méthodes pour s&amp;rsquo;en protéger efficacement.</description>
     </item>
     <item>
       <title>BloodHound v8</title>
       <link>https://nyobemichel.me/posts/articles/bloodhound-v8/</link>
-      <pubDate>Sun, 03 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 03 Aug 2025 10:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/articles/bloodhound-v8/</guid>
       <description>Explore BloodHound v8, an advanced Active Directory mapping tool used by Red Teams to identify attack paths. Discover its setup, graph-based architecture, and new security and management features.</description>
     </item>
     <item>
-      <title>Prérequis pour un test de pénétration part1</title>
-      <link>https://nyobemichel.me/posts/pr%C3%A9requis-pour-un-test-de-p%C3%A9n%C3%A9tration/</link>
-      <pubDate>Tue, 06 May 2025 10:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/posts/pr%C3%A9requis-pour-un-test-de-p%C3%A9n%C3%A9tration/</guid>
-      <description>Une vue d&amp;rsquo;ensemble structurée des prérequis et méthodologies à maîtriser avant de réaliser un test d’intrusion.</description>
+      <title>Active Directory</title>
+      <link>https://nyobemichel.me/posts/formations/active-directory-attack-and-defense/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/active-directory-attack-and-defense/</guid>
+      <description>Kill chain Active Directory Enumeration &amp;amp; Attacks Active Directory LDAP Active Directory BloodHound Windows Lateral Movement Using CrackMapExec Kerberos…</description>
+    </item>
+    <item>
+      <title>Enumeration AD - Externe</title>
+      <link>https://nyobemichel.me/posts/enumeration/enumeration-ad---externe/</link>
+      <pubDate>Wed, 07 May 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/enumeration/enumeration-ad---externe/</guid>
+      <description>&lt;p&gt;Outils&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Crackmapexec&lt;/li&gt;
+&lt;li&gt;netexec&lt;/li&gt;
+&lt;li&gt;smbclient&lt;/li&gt;
+&lt;li&gt;rpcclient&lt;/li&gt;
+&lt;li&gt;ldapsearch&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;ldapsearch -x -H ldap://10.10.11.75 -D &lt;span class=&#34;s1&#34;&gt;&amp;#39;name&amp;#39;&lt;/span&gt; -w &lt;span class=&#34;s1&#34;&gt;&amp;#39;password&amp;#39;&lt;/span&gt; -b &lt;span class=&#34;s2&#34;&gt;&amp;#34;dc=rustykey,dc=htb&amp;#34;&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;(objectClass=user)&amp;#34;&lt;/span&gt; userPrincipalName
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
     </item>
     <item>
       <title>Kerberoasting : Attaque d&#39;Active Directory via Kerberos</title>

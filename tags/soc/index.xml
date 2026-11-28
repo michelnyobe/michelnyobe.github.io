@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>SOC on larass0x04</title>
+    <link>https://nyobemichel.me/tags/soc/</link>
+    <description>Recent content in SOC on larass0x04</description>
+    <image>
+      <title>larass0x04</title>
+      <url>https://nyobemichel.me/images/papermod-cover.png</url>
+      <link>https://nyobemichel.me/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>fr-fr</language>
+    <copyright>PaperMod Contributors</copyright>
+    <lastBuildDate>Sat, 01 Aug 2026 10:00:00 +0200</lastBuildDate>
+    <atom:link href="https://nyobemichel.me/tags/soc/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OPNsense</title>
+      <link>https://nyobemichel.me/posts/soc/opnsense/</link>
+      <pubDate>Sat, 01 Aug 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/soc/opnsense/</guid>
+      <description>Décrire le contexte du déploiement réseau au sein de l&amp;rsquo;agence : besoins, situation existante, raisons du projet.</description>
+    </item>
+    <item>
+      <title>ELK</title>
+      <link>https://nyobemichel.me/posts/soc/elk/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/soc/elk/</guid>
+      <description>je travaille sur unbuntu server Ubuntu 24.04.3 LTS (4g RAM 2 CPU) windows server 2022 microsoft.com/en-us/evalcenter/download-windows-server-2022 et window 10</description>
+    </item>
+    <item>
+      <title>Gestion des incidents</title>
+      <link>https://nyobemichel.me/posts/soc/gestion-des-incidents/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/soc/gestion-des-incidents/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf&#34;&gt;https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pfsense</title>
+      <link>https://nyobemichel.me/posts/soc/pfsense/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/soc/pfsense/</guid>
+      <description>Le projet pfSense est une distribution gratuite de pare-feu réseau, basée sur le système d&amp;rsquo;exploitation FreeBSD avec un noyau personnalisé et intégrant des…</description>
+    </item>
+    <item>
+      <title>Phishing</title>
+      <link>https://nyobemichel.me/posts/soc/phishing/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/soc/phishing/</guid>
+      <description>Le Sender Policy Framework ( SPF ) sert à authentifier l&amp;rsquo;expéditeur d&amp;rsquo;un courriel.</description>
+    </item>
+    <item>
+      <title>SOAR</title>
+      <link>https://nyobemichel.me/posts/soc/soar/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/soc/soar/</guid>
+      <description>SOAR (Security Orchestration, Automation, and Response) La principale force d&amp;rsquo;un outil SOAR réside dans les trois capacités principales suivantes</description>
+    </item>
+  </channel>
+</rss>

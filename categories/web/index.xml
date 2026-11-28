@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>WEB on larass0x04</title>
+    <title>Web on larass0x04</title>
     <link>https://nyobemichel.me/categories/web/</link>
-    <description>Recent content in WEB on larass0x04</description>
+    <description>Recent content in Web on larass0x04</description>
     <image>
       <title>larass0x04</title>
       <url>https://nyobemichel.me/images/papermod-cover.png</url>
@@ -12,15 +12,128 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Tue, 02 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Sep 2026 10:00:00 +0200</lastBuildDate>
     <atom:link href="https://nyobemichel.me/categories/web/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Burpsuite</title>
-      <link>https://nyobemichel.me/posts/outils/burpsuite/</link>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://nyobemichel.me/posts/outils/burpsuite/</guid>
-      <description>&lt;h1 id=&#34;web-fuzzer&#34;&gt;Web fuzzer&lt;/h1&gt;
-&lt;h2 id=&#34;burp-intruder&#34;&gt;Burp Intruder&lt;/h2&gt;</description>
+      <title>IDOR</title>
+      <link>https://nyobemichel.me/posts/web/idor/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/idor/</guid>
+      <description>Les vulnérabilités de type Références directes d&amp;rsquo;objet non sécurisées (IDOR - Insecure Direct Object References) comptent parmi les vulnérabilités web les plus…</description>
+    </item>
+    <item>
+      <title>Attaques web</title>
+      <link>https://nyobemichel.me/posts/web/les-attaques-web/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/les-attaques-web/</guid>
+      <description>&lt;p&gt;[[JWT attacks]] :  JWTs  ( JSON Web Token )&lt;/p&gt;
+&lt;h3 id=&#34;input-validation-mechanisms&#34;&gt;Input Validation Mechanisms&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Blacklisting&lt;/li&gt;
+&lt;li&gt;Whitelisting&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;cross-site-scripting&#34;&gt;Cross-Site Scripting&lt;/h3&gt;
+&lt;h3 id=&#34;sql-injection&#34;&gt;SQL Injection&lt;/h3&gt;
+&lt;h3 id=&#34;xml-external-entity-attack&#34;&gt;XML External Entity Attack&lt;/h3&gt;
+&lt;h3 id=&#34;cross-site-request-forgery&#34;&gt;Cross-Site Request Forgery&lt;/h3&gt;
+&lt;h3 id=&#34;encoding-encryption-and-hashing&#34;&gt;Encoding, Encryption and Hashing&lt;/h3&gt;
+&lt;h3 id=&#34;authentication-related-vulnerabilities&#34;&gt;Authentication Related Vulnerabilities&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Brute force Attacks&lt;/li&gt;
+&lt;li&gt;Password Storage and Password Policy&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;understanding-of-owasp-top-10-vulnerabilities&#34;&gt;Understanding of OWASP Top 10 Vulnerabilities&lt;/h3&gt;
+&lt;h3 id=&#34;security-best-practices-and-hardening-mechanisms&#34;&gt;Security Best Practices and Hardening Mechanisms&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Same Origin Policy&lt;/li&gt;
+&lt;li&gt;Security Headers&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;tls-security&#34;&gt;TLS security&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;TLS Certificate Misconfiguration&lt;/li&gt;
+&lt;li&gt;Symmetric and Asymmetric Ciphers&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;server-side-request-forgery&#34;&gt;Server-Side Request Forgery&lt;/h3&gt;
+&lt;h3 id=&#34;authorization-and-session-management-related-flaws-&#34;&gt;Authorization and Session Management Related Flaws –&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Insecure Direct Object Reference (IDOR)&lt;/li&gt;
+&lt;li&gt;Privilege Escalation&lt;/li&gt;
+&lt;li&gt;Parameter Manipulation attacks&lt;/li&gt;
+&lt;li&gt;Securing Cookies&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;insecure-file-uploads&#34;&gt;Insecure File Uploads&lt;/h3&gt;
+&lt;h3 id=&#34;code-injection-vulnerabilities&#34;&gt;Code Injection Vulnerabilities&lt;/h3&gt;
+&lt;h3 id=&#34;business-logic-flaws&#34;&gt;Business Logic Flaws&lt;/h3&gt;
+&lt;h3 id=&#34;directory-traversal-vulnerabilities&#34;&gt;Directory Traversal Vulnerabilities&lt;/h3&gt;
+&lt;h3 id=&#34;security-misconfigurations&#34;&gt;Security Misconfigurations&lt;/h3&gt;
+&lt;h3 id=&#34;information-disclosure&#34;&gt;Information Disclosure&lt;/h3&gt;
+&lt;h3 id=&#34;vulnerable-and-outdated-components&#34;&gt;Vulnerable and Outdated Components&lt;/h3&gt;
+&lt;h3 id=&#34;common-supply-chain-attacks-and-prevention-methods&#34;&gt;Common Supply Chain Attacks and Prevention Methods&lt;/h3&gt;</description>
+    </item>
+    <item>
+      <title>Bug bounty</title>
+      <link>https://nyobemichel.me/posts/web/bug-bounty/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/bug-bounty/</guid>
+      <description>Un programme de prime aux bugs est un programme proposé par les organisations pour inciter les hackers éthiques à identifier et à divulguer de manière…</description>
+    </item>
+    <item>
+      <title>JWT attack</title>
+      <link>https://nyobemichel.me/posts/web/jwt-attacks/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/jwt-attacks/</guid>
+      <description>Les JWT étant principalement utilisés dans les mécanismes d&amp;rsquo;authentification, de gestion de session et de contrôle d&amp;rsquo;accès</description>
+    </item>
+    <item>
+      <title>MFA</title>
+      <link>https://nyobemichel.me/posts/web/mfa/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/mfa/</guid>
+      <description>Multi-Factor Authentication désigne tout processus d&amp;rsquo;authentification nécessitant au moins deux facteurs pour vérifier l&amp;rsquo;identité d&amp;rsquo;un utilisateur.</description>
+    </item>
+    <item>
+      <title>SQL injection</title>
+      <link>https://nyobemichel.me/posts/web/sql-injection/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/sql-injection/</guid>
+      <description>Elle consiste à utiliser le même canal de communication pour l&amp;rsquo;injection et la récupération des données.</description>
+    </item>
+    <item>
+      <title>vulnerabilités web</title>
+      <link>https://nyobemichel.me/posts/web/principales-vuln%C3%A9rabilit%C3%A9s/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/principales-vuln%C3%A9rabilit%C3%A9s/</guid>
+      <description>&lt;ol&gt;
+&lt;li&gt;XSS&lt;/li&gt;
+&lt;li&gt;Improper Access Control - Generic&lt;/li&gt;
+&lt;li&gt;Information Disclosure&lt;/li&gt;
+&lt;li&gt;Insecure Direct Object Reference&lt;/li&gt;
+&lt;li&gt;Misconfiguration&lt;/li&gt;
+&lt;li&gt;Privillege Escalation&lt;/li&gt;
+&lt;li&gt;Improper Authentification - Generic&lt;/li&gt;
+&lt;li&gt;Business Logic Errors&lt;/li&gt;
+&lt;li&gt;Open Redirect&lt;/li&gt;
+&lt;li&gt;Improper Authorization&lt;/li&gt;
+&lt;li&gt;Using Components with Known vulnerabilities&lt;/li&gt;
+&lt;li&gt;Insufficient session Expiration&lt;/li&gt;
+&lt;li&gt;Cryptographic&lt;/li&gt;
+&lt;li&gt;Violation of secure Design Principles&lt;/li&gt;
+&lt;li&gt;Lack of Binary Hardening&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>XSS</title>
+      <link>https://nyobemichel.me/posts/web/xss/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/web/xss/</guid>
+      <description>Qu&amp;rsquo;est-ce que le cross-site scripting (XSS) ?</description>
+    </item>
+    <item>
+      <title>Bug Bounty</title>
+      <link>https://nyobemichel.me/posts/formations/bug-bounty/</link>
+      <pubDate>Fri, 01 Aug 2025 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/formations/bug-bounty/</guid>
+      <description>Attaue Web</description>
     </item>
   </channel>
 </rss>

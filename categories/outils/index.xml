@@ -12,12 +12,115 @@
     <generator>Hugo -- 0.170.1</generator>
     <language>fr-fr</language>
     <copyright>PaperMod Contributors</copyright>
-    <lastBuildDate>Fri, 02 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0100</lastBuildDate>
     <atom:link href="https://nyobemichel.me/categories/outils/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ZAP Fuzzer</title>
+      <link>https://nyobemichel.me/posts/outils/zap-fuzzer/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0100</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/zap-fuzzer/</guid>
+      <description>Le Fuzzer de ZAP s&amp;rsquo;appelle (ZAP Fuzzer).</description>
+    </item>
+    <item>
+      <title>EyeWitness</title>
+      <link>https://nyobemichel.me/posts/outils/eyewitness/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/eyewitness/</guid>
+      <description>EyeWitness peut prendre la sortie XML de Nmap et de Nessus et créer un rapport avec des captures d&amp;rsquo;écran de chaque application web présente sur les différents…</description>
+    </item>
+    <item>
+      <title>tmux</title>
+      <link>https://nyobemichel.me/posts/outils/tmux/</link>
+      <pubDate>Wed, 02 Sep 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/tmux/</guid>
+      <description>Il est essentiel que nous journalisions toutes les tentatives de scan et d&amp;rsquo;attaque et que nous conservions les sorties brutes des outils autant que possible.</description>
+    </item>
+    <item>
+      <title>Burpsuite</title>
+      <link>https://nyobemichel.me/posts/outils/burpsuite/</link>
+      <pubDate>Tue, 02 Jun 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/burpsuite/</guid>
+      <description>&lt;h1 id=&#34;web-fuzzer&#34;&gt;Web fuzzer&lt;/h1&gt;
+&lt;h2 id=&#34;burp-intruder&#34;&gt;Burp Intruder&lt;/h2&gt;</description>
+    </item>
+    <item>
+      <title>Enum4linux</title>
+      <link>https://nyobemichel.me/posts/outils/enum4linux/</link>
+      <pubDate>Mon, 04 May 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/enum4linux/</guid>
+      <description>Enum4linux est un outil open source permettant d&amp;rsquo;énumérer des informations sur les systèmes Windows et Samba.</description>
+    </item>
+    <item>
+      <title>Splunk</title>
+      <link>https://nyobemichel.me/posts/outils/splunk/</link>
+      <pubDate>Wed, 08 Apr 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/splunk/</guid>
+      <description>&lt;p&gt;sudo /opt/splunk/bin/splunk start &amp;ndash;accept-license &amp;ndash;run-as-root&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GNS3</title>
+      <link>https://nyobemichel.me/posts/outils/gns3/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/gns3/</guid>
+      <description>NM-1FE-TX (FastEthernet, 1 port) NM-4T (Serial, 4 ports) NM-16ESW (Ethernet switch module, 16 ports) GT96100-FE (2 integrated ports, automatically used)…</description>
+    </item>
+    <item>
+      <title>Gophish</title>
+      <link>https://nyobemichel.me/posts/outils/gophish/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/gophish/</guid>
+      <description>Qu&amp;rsquo;est-ce que Gophish ? Gophish est un framework de phishing qui simplifie la simulation d&amp;rsquo;attaques réelles. L&amp;rsquo;idée derrière Gophish est simple : offrir une…</description>
+    </item>
+    <item>
+      <title>john the riper</title>
+      <link>https://nyobemichel.me/posts/outils/john-the-ripper/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/john-the-ripper/</guid>
+      <description>est un outil de test d&amp;rsquo;intrusion réputé, utilisé pour casser les mots de passe grâce à diverses attaques, notamment par force brute et par dictionnaire.</description>
+    </item>
+    <item>
+      <title>Metasploit</title>
+      <link>https://nyobemichel.me/posts/outils/metasploit/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/metasploit/</guid>
+      <description>Pour commencer à utiliser Metasploit Framework, il suffit de saisir la commande msfconsoledans le terminal de votre choix.</description>
+    </item>
+    <item>
+      <title>mimikatz</title>
+      <link>https://nyobemichel.me/posts/outils/mimikatz/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/mimikatz/</guid>
+      <description>Mimikatz est un outil de post-exploitation très populaire et puissant, le plus souvent utilisé pour vider les informations d&amp;rsquo;identification des utilisateurs à…</description>
+    </item>
+    <item>
+      <title>netcat</title>
+      <link>https://nyobemichel.me/posts/outils/netcat/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/netcat/</guid>
+      <description>&lt;p&gt;Example d&amp;rsquo;un écouteur Netcat&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt; nc -lvnp &lt;span class=&#34;m&#34;&gt;7777&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;connexion&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-Bash&#34; data-lang=&#34;Bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;nc -nv 10.129.41.200 &lt;span class=&#34;m&#34;&gt;7777&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>odat</title>
+      <link>https://nyobemichel.me/posts/outils/odat/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/odat/</guid>
+      <description>un outil de test de pénétration open source qui teste la sécurité des bases de données Oracle à distance.</description>
+    </item>
+    <item>
+      <title>sliver C2</title>
+      <link>https://nyobemichel.me/posts/outils/sliver-c-2/</link>
+      <pubDate>Fri, 06 Mar 2026 10:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/sliver-c-2/</guid>
+      <description>A Attention: Je suis un étudiant en cybersécurité.</description>
+    </item>
     <item>
       <title>hascat</title>
       <link>https://nyobemichel.me/posts/outils/hascat/</link>
-      <pubDate>Fri, 02 Jan 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 02 Jan 2026 10:00:00 +0100</pubDate>
       <guid>https://nyobemichel.me/posts/outils/hascat/</guid>
       <description>hascat</description>
     </item>
@@ -34,6 +137,13 @@
       <pubDate>Wed, 07 May 2025 15:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/outils/bloodhound/</guid>
       <description>Bloodhound</description>
+    </item>
+    <item>
+      <title>BloodyAD</title>
+      <link>https://nyobemichel.me/posts/outils/bloodyad/</link>
+      <pubDate>Wed, 07 May 2025 15:00:00 +0200</pubDate>
+      <guid>https://nyobemichel.me/posts/outils/bloodyad/</guid>
+      <description>BloodyAD</description>
     </item>
     <item>
       <title>Evil-WinRM</title>
@@ -76,13 +186,6 @@
       <pubDate>Wed, 07 May 2025 15:00:00 +0200</pubDate>
       <guid>https://nyobemichel.me/posts/outils/hydra/</guid>
       <description>Hydra</description>
-    </item>
-    <item>
-      <title>Inclusion de Fichier Local</title>
-      <link>https://nyobemichel.me/posts/penetrationtesting/inclusion-de-fichier-local/</link>
-      <pubDate>Wed, 07 May 2025 15:00:00 +0200</pubDate>
-      <guid>https://nyobemichel.me/posts/penetrationtesting/inclusion-de-fichier-local/</guid>
-      <description>SQLMAp</description>
     </item>
     <item>
       <title>kerbrute</title>
