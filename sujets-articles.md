@@ -4,7 +4,7 @@ Format : `- [ ] Titre | dossier` (dossier = sous-dossier de content/posts/).
 La tâche planifiée prend chaque jour le premier sujet non coché, rédige l'article en brouillon et coche la ligne.
 Ajoute, retire ou réordonne les lignes librement.
 
-- [ ] Microsoft Sentinel : premiers pas avec le SIEM cloud d'Azure | soc
+- [x] Microsoft Sentinel : premiers pas avec le SIEM cloud d'Azure | soc (2026-11-29)
 - [ ] Les journaux d'événements Windows essentiels pour un SOC | soc
 - [ ] Sysmon : installation et configuration pour la détection | soc
 - [ ] Azure Policy : gouverner et auditer ses ressources | azure
