@@ -5,7 +5,7 @@ La tâche planifiée prend chaque jour le premier sujet non coché, rédige l'ar
 Ajoute, retire ou réordonne les lignes librement.
 
 - [x] Microsoft Sentinel : premiers pas avec le SIEM cloud d'Azure | soc (2026-11-29)
-- [ ] Les journaux d'événements Windows essentiels pour un SOC | soc
+- [x] Les journaux d'événements Windows essentiels pour un SOC | soc (2026-11-30)
 - [ ] Sysmon : installation et configuration pour la détection | soc
 - [ ] Azure Policy : gouverner et auditer ses ressources | azure
 - [ ] Microsoft Defender for Cloud : posture de sécurité et recommandations | azure
