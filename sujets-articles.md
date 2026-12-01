@@ -6,7 +6,7 @@ Ajoute, retire ou réordonne les lignes librement.
 
 - [x] Microsoft Sentinel : premiers pas avec le SIEM cloud d'Azure | soc (2026-11-29)
 - [x] Les journaux d'événements Windows essentiels pour un SOC | soc (2026-11-30)
-- [ ] Sysmon : installation et configuration pour la détection | soc
+- [x] Sysmon : installation et configuration pour la détection | soc (2026-12-01)
 - [ ] Azure Policy : gouverner et auditer ses ressources | azure
 - [ ] Microsoft Defender for Cloud : posture de sécurité et recommandations | azure
 - [ ] AWS IAM : utilisateurs, rôles et politiques expliqués | AWS
