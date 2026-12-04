@@ -9,7 +9,7 @@ Ajoute, retire ou réordonne les lignes librement.
 - [x] Sysmon : installation et configuration pour la détection | soc (2026-12-01)
 - [x] Azure Policy : gouverner et auditer ses ressources | azure 2026-12-02
 - [x] Microsoft Defender for Cloud : posture de sécurité et recommandations | azure — 2026-12-03
-- [ ] AWS IAM : utilisateurs, rôles et politiques expliqués | AWS
+- [x] AWS IAM : utilisateurs, rôles et politiques expliqués | AWS 2026-12-04
 - [ ] AWS CloudTrail et GuardDuty : journaliser et détecter dans AWS | AWS
 - [ ] Le modèle OSI et TCP/IP pour les pentesteurs | fondamentaux
 - [ ] VLAN et segmentation réseau : principes et bonnes pratiques | fondamentaux
