@@ -10,7 +10,7 @@ Ajoute, retire ou réordonne les lignes librement.
 - [x] Azure Policy : gouverner et auditer ses ressources | azure 2026-12-02
 - [x] Microsoft Defender for Cloud : posture de sécurité et recommandations | azure — 2026-12-03
 - [x] AWS IAM : utilisateurs, rôles et politiques expliqués | AWS 2026-12-04
-- [ ] AWS CloudTrail et GuardDuty : journaliser et détecter dans AWS | AWS
+- [x] AWS CloudTrail et GuardDuty : journaliser et détecter dans AWS | AWS 2026-12-05
 - [ ] Le modèle OSI et TCP/IP pour les pentesteurs | fondamentaux
 - [ ] VLAN et segmentation réseau : principes et bonnes pratiques | fondamentaux
 - [ ] Durcir un contrôleur de domaine Active Directory | ActiveDirectory
