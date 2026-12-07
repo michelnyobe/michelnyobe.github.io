@@ -12,7 +12,7 @@ Ajoute, retire ou réordonne les lignes librement.
 - [x] AWS IAM : utilisateurs, rôles et politiques expliqués | AWS 2026-12-04
 - [x] AWS CloudTrail et GuardDuty : journaliser et détecter dans AWS | AWS 2026-12-05
 - [x] Le modèle OSI et TCP/IP pour les pentesteurs | fondamentaux — 2026-12-06
-- [ ] VLAN et segmentation réseau : principes et bonnes pratiques | fondamentaux
+- [x] VLAN et segmentation réseau : principes et bonnes pratiques | fondamentaux 2026-12-07
 - [ ] Durcir un contrôleur de domaine Active Directory | ActiveDirectory
 - [ ] Le modèle d'administration en tiers (Tiering) dans Active Directory | ActiveDirectory
 - [ ] Détecter le Kerberoasting avec les journaux Windows | ActiveDirectory
