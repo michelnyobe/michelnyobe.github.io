@@ -13,7 +13,7 @@ Ajoute, retire ou réordonne les lignes librement.
 - [x] AWS CloudTrail et GuardDuty : journaliser et détecter dans AWS | AWS 2026-12-05
 - [x] Le modèle OSI et TCP/IP pour les pentesteurs | fondamentaux — 2026-12-06
 - [x] VLAN et segmentation réseau : principes et bonnes pratiques | fondamentaux 2026-12-07
-- [ ] Durcir un contrôleur de domaine Active Directory | ActiveDirectory
+- [x] Durcir un contrôleur de domaine Active Directory | ActiveDirectory (2026-12-08)
 - [ ] Le modèle d'administration en tiers (Tiering) dans Active Directory | ActiveDirectory
 - [ ] Détecter le Kerberoasting avec les journaux Windows | ActiveDirectory
 - [ ] OWASP Top 10 : vue d'ensemble pour débutants | web
