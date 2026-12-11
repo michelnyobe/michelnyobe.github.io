@@ -16,7 +16,7 @@ Ajoute, retire ou réordonne les lignes librement.
 - [x] Durcir un contrôleur de domaine Active Directory | ActiveDirectory (2026-12-08)
 - [x] Le modèle d'administration en tiers (Tiering) dans Active Directory | ActiveDirectory 2026-12-09
 - [x] Détecter le Kerberoasting avec les journaux Windows | ActiveDirectory 2026-12-10
-- [ ] OWASP Top 10 : vue d'ensemble pour débutants | web
+- [x] OWASP Top 10 : vue d'ensemble pour débutants | web  2026-12-11
 - [ ] Les en-têtes de sécurité HTTP (CSP, HSTS, X-Frame-Options) | web
 - [ ] Rédiger un rapport de test d'intrusion clair et actionnable | PenetrationTesting
 - [ ] Wireshark : analyser le trafic réseau pas à pas | Outils
